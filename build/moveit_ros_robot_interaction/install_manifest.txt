@@ -1,0 +1,4 @@
+/home/kyy/ws_moveit/install/moveit_ros_robot_interaction/lib/libmoveit_robot_interaction.so.2.14.0
+/home/kyy/ws_moveit/install/moveit_ros_robot_interaction/lib/libmoveit_robot_interaction.so
+/home/kyy/ws_moveit/install/moveit_ros_robot_interaction/share/moveit_ros_robot_interaction/cmake/moveit_ros_robot_interactionTargetsExport.cmake
+/home/kyy/ws_moveit/install/moveit_ros_robot_interaction/share/moveit_ros_robot_interaction/cmake/moveit_ros_robot_interactionTargetsExport-release.cmake

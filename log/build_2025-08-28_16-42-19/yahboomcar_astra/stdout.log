@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing yahboomcar_astra.egg-info/PKG-INFO
+writing dependency_links to yahboomcar_astra.egg-info/dependency_links.txt
+writing entry points to yahboomcar_astra.egg-info/entry_points.txt
+writing requirements to yahboomcar_astra.egg-info/requires.txt
+writing top-level names to yahboomcar_astra.egg-info/top_level.txt
+reading manifest file 'yahboomcar_astra.egg-info/SOURCES.txt'
+writing manifest file 'yahboomcar_astra.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/kyy/ws_moveit/install/yahboomcar_astra/lib/python3.10/site-packages/yahboomcar-astra.egg-link (link to .)
+Installing colorHSV script to /home/kyy/ws_moveit/install/yahboomcar_astra/lib/yahboomcar_astra
+Installing colorTracker script to /home/kyy/ws_moveit/install/yahboomcar_astra/lib/yahboomcar_astra
+Installing color_depth_tracker script to /home/kyy/ws_moveit/install/yahboomcar_astra/lib/yahboomcar_astra
+
+Installed /home/kyy/ws_moveit/build/yahboomcar_astra
+running symlink_data
+symbolically linking /home/kyy/ws_moveit/build/yahboomcar_astra/resource/yahboomcar_astra -> /home/kyy/ws_moveit/install/yahboomcar_astra/share/ament_index/resource_index/packages
+symbolically linking /home/kyy/ws_moveit/build/yahboomcar_astra/package.xml -> /home/kyy/ws_moveit/install/yahboomcar_astra/share/yahboomcar_astra

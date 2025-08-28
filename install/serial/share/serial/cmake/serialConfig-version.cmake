@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/serial/ament_cmake_core/serialConfig-version.cmake

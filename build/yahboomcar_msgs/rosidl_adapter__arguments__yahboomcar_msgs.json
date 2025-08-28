@@ -1,0 +1,10 @@
+{
+  "package_name": "yahboomcar_msgs",
+  "non_idl_tuples": [
+    "/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_msgs:msg/ImageMsg.msg",
+    "/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_msgs:msg/PointArray.msg",
+    "/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_msgs:msg/Position.msg",
+    "/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_msgs:msg/Target.msg",
+    "/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_msgs:msg/TargetArray.msg"
+  ]
+}

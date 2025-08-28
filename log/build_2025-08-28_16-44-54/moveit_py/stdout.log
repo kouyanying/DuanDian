@@ -1,0 +1,86 @@
+[  0%] Built target ament_cmake_python_symlink_moveit
+[ 12%] Built target moveit_py_utils
+[35m[1mConsolidate compiler generated dependencies of target planning[0m
+[35m[1mConsolidate compiler generated dependencies of target core[0m
+[ 16%] [32m[1mLinking CXX shared module test_moveit/planning.cpython-310-x86_64-linux-gnu.so[0m
+[ 20%] [32m[1mLinking CXX shared module test_moveit/core.cpython-310-x86_64-linux-gnu.so[0m
+running egg_info
+writing moveit.egg-info/PKG-INFO
+writing dependency_links to moveit.egg-info/dependency_links.txt
+writing top-level names to moveit.egg-info/top_level.txt
+reading manifest file 'moveit.egg-info/SOURCES.txt'
+writing manifest file 'moveit.egg-info/SOURCES.txt'
+[ 20%] Built target ament_cmake_python_build_moveit_egg
+[ 41%] Built target planning
+[100%] Built target core
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/include/moveit_py/moveit_py/moveit_py_utils/copy_ros_msg.h
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/include/moveit_py/moveit_py/moveit_py_utils/copy_ros_msg.hpp
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/include/moveit_py/moveit_py/moveit_py_utils/rclpy_time_typecaster.hpp
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/include/moveit_py/moveit_py/moveit_py_utils/ros_msg_typecasters.h
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/include/moveit_py/moveit_py/moveit_py_utils/ros_msg_typecasters.hpp
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/environment/pythonpath.sh
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/environment/pythonpath.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit-2.14.0-py3.10.egg-info/PKG-INFO
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit-2.14.0-py3.10.egg-info/SOURCES.txt
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit-2.14.0-py3.10.egg-info/dependency_links.txt
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit-2.14.0-py3.10.egg-info/top_level.txt
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/README.md
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/__init__.py
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/core/__init__.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/core/collision_detection.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/core/controller_manager.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/core/kinematic_constraints.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/core/planning_interface.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/core/planning_scene.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/core/robot_model.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/core/robot_state.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/core/robot_trajectory.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/planning.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/policies/__init__.py
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/policies/__init__.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/policies/policy.py
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/policies/policy.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/py.typed
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/servo_client/README.md
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/servo_client/__init__.py
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/servo_client/__init__.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/servo_client/devices/__init__.py
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/servo_client/devices/__init__.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/servo_client/devices/ps4_dualshock.py
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/servo_client/devices/ps4_dualshock.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/servo_client/teleop.py
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/servo_client/teleop.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/utils.py
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/utils.pyi
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/core.cpython-310-x86_64-linux-gnu.so
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/planning.cpython-310-x86_64-linux-gnu.so
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/environment/library_path.sh
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/environment/library_path.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/ament_index/resource_index/package_run_dependencies/moveit_py
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/ament_index/resource_index/parent_prefix_path/moveit_py
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/environment/ament_prefix_path.sh
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/environment/ament_prefix_path.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/environment/path.sh
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/environment/path.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/local_setup.bash
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/local_setup.sh
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/local_setup.zsh
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/local_setup.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/package.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/ament_index/resource_index/packages/moveit_py
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/cmake/moveit_pyConfig.cmake
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/cmake/moveit_pyConfig-version.cmake
+-- Symlinking: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/package.xml
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit_py/lib/libmoveit_py_utils.so.
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit_py/lib/libmoveit_py_utils.so
+Listing '/home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit'...
+Listing '/home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/core'...
+Listing '/home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/policies'...
+Listing '/home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/servo_client'...
+Listing '/home/kyy/ws_moveit/install/moveit_py/local/lib/python3.10/dist-packages/moveit/servo_client/devices'...
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/cmake/moveit_py_utilsTargetsExport.cmake
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit_py/share/moveit_py/cmake/moveit_py_utilsTargetsExport-release.cmake

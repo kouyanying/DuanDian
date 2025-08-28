@@ -1,0 +1,509 @@
+[0.064s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--cmake-args', '-DCROSS_COMPILE=x86_64-linux-gnu']
+[0.064s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=['-DCROSS_COMPILE=x86_64-linux-gnu'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7ea3ce4479d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7ea3ce4473d0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7ea3ce4473d0>>)
+[0.155s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.156s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.156s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.156s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.156s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.156s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.156s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/kyy/ws_moveit/src/ascam_ros2_ws'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/ascamera) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/ascamera) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/ascamera) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/ascamera) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/ascamera) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/ascamera) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/ascamera) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/ascamera) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/ascamera) by extension 'ros'
+[0.165s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ascamera' with type 'ros.ament_cmake' and name 'ascamera'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_astra) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_astra) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_astra) by extension 'ignore_ament_install'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_astra) by extensions ['colcon_pkg']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_astra) by extension 'colcon_pkg'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_astra) by extensions ['colcon_meta']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_astra) by extension 'colcon_meta'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_astra) by extensions ['ros']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_astra) by extension 'ros'
+[0.165s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboomcar_astra' with type 'ros.ament_python' and name 'yahboomcar_astra'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_kcftracker) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_kcftracker) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_kcftracker) by extension 'ignore_ament_install'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_kcftracker) by extensions ['colcon_pkg']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_kcftracker) by extension 'colcon_pkg'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_kcftracker) by extensions ['colcon_meta']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_kcftracker) by extension 'colcon_meta'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_kcftracker) by extensions ['ros']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_kcftracker) by extension 'ros'
+[0.166s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboomcar_kcftracker' with type 'ros.ament_cmake' and name 'yahboomcar_kcftracker'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_mediapipe) by extensions ['ignore', 'ignore_ament_install']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_mediapipe) by extension 'ignore'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_mediapipe) by extension 'ignore_ament_install'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_mediapipe) by extensions ['colcon_pkg']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_mediapipe) by extension 'colcon_pkg'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_mediapipe) by extensions ['colcon_meta']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_mediapipe) by extension 'colcon_meta'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_mediapipe) by extensions ['ros']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_mediapipe) by extension 'ros'
+[0.166s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboomcar_mediapipe' with type 'ros.ament_python' and name 'yahboomcar_mediapipe'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_msgs) by extension 'ignore'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_msgs) by extension 'ignore_ament_install'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_msgs) by extensions ['colcon_pkg']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_msgs) by extension 'colcon_pkg'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_msgs) by extensions ['colcon_meta']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_msgs) by extension 'colcon_meta'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_msgs) by extensions ['ros']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_msgs) by extension 'ros'
+[0.167s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboomcar_msgs' with type 'ros.ament_cmake' and name 'yahboomcar_msgs'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_slam) by extensions ['ignore', 'ignore_ament_install']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_slam) by extension 'ignore'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_slam) by extension 'ignore_ament_install'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_slam) by extensions ['colcon_pkg']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_slam) by extension 'colcon_pkg'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_slam) by extensions ['colcon_meta']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_slam) by extension 'colcon_meta'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_slam) by extensions ['ros']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_slam) by extension 'ros'
+[0.168s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboomcar_slam' with type 'ros.ament_cmake' and name 'yahboomcar_slam'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_visual) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_visual) by extension 'ignore'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_visual) by extension 'ignore_ament_install'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_visual) by extensions ['colcon_pkg']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_visual) by extension 'colcon_pkg'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_visual) by extensions ['colcon_meta']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_visual) by extension 'colcon_meta'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_visual) by extensions ['ros']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboomcar_visual) by extension 'ros'
+[0.169s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboomcar_visual' with type 'ros.ament_python' and name 'yahboomcar_visual'
+[0.169s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.169s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.169s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.169s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.169s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.189s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 95 installed packages in /home/kyy/ws_moveit/install
+[0.191s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 384 installed packages in /opt/ros/humble
+[0.192s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'ascamera' build argument 'cmake_args' from command line to '['-DCROSS_COMPILE=x86_64-linux-gnu']'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'ascamera' build argument 'cmake_target' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'ascamera' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'ascamera' build argument 'cmake_clean_cache' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'ascamera' build argument 'cmake_clean_first' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'ascamera' build argument 'cmake_force_configure' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'ascamera' build argument 'ament_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'ascamera' build argument 'catkin_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'ascamera' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.229s] DEBUG:colcon.colcon_core.verb:Building package 'ascamera' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCROSS_COMPILE=x86_64-linux-gnu'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera', 'merge_install': False, 'path': '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/ascamera', 'symlink_install': True, 'test_result_base': None}
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_astra' build argument 'cmake_args' from command line to '['-DCROSS_COMPILE=x86_64-linux-gnu']'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_astra' build argument 'cmake_target' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_astra' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_astra' build argument 'cmake_clean_cache' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_astra' build argument 'cmake_clean_first' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_astra' build argument 'cmake_force_configure' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_astra' build argument 'ament_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_astra' build argument 'catkin_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_astra' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.229s] DEBUG:colcon.colcon_core.verb:Building package 'yahboomcar_astra' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCROSS_COMPILE=x86_64-linux-gnu'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra', 'merge_install': False, 'path': '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_astra', 'symlink_install': True, 'test_result_base': None}
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_kcftracker' build argument 'cmake_args' from command line to '['-DCROSS_COMPILE=x86_64-linux-gnu']'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_kcftracker' build argument 'cmake_target' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_kcftracker' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_kcftracker' build argument 'cmake_clean_cache' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_kcftracker' build argument 'cmake_clean_first' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_kcftracker' build argument 'cmake_force_configure' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_kcftracker' build argument 'ament_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_kcftracker' build argument 'catkin_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_kcftracker' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.229s] DEBUG:colcon.colcon_core.verb:Building package 'yahboomcar_kcftracker' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_kcftracker', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCROSS_COMPILE=x86_64-linux-gnu'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker', 'merge_install': False, 'path': '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_kcftracker', 'symlink_install': True, 'test_result_base': None}
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_mediapipe' build argument 'cmake_args' from command line to '['-DCROSS_COMPILE=x86_64-linux-gnu']'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_mediapipe' build argument 'cmake_target' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_mediapipe' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_mediapipe' build argument 'cmake_clean_cache' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_mediapipe' build argument 'cmake_clean_first' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_mediapipe' build argument 'cmake_force_configure' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_mediapipe' build argument 'ament_cmake_args' from command line to 'None'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_mediapipe' build argument 'catkin_cmake_args' from command line to 'None'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_mediapipe' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.230s] DEBUG:colcon.colcon_core.verb:Building package 'yahboomcar_mediapipe' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCROSS_COMPILE=x86_64-linux-gnu'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe', 'merge_install': False, 'path': '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_mediapipe', 'symlink_install': True, 'test_result_base': None}
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_msgs' build argument 'cmake_args' from command line to '['-DCROSS_COMPILE=x86_64-linux-gnu']'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_msgs' build argument 'cmake_target' from command line to 'None'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.230s] DEBUG:colcon.colcon_core.verb:Building package 'yahboomcar_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCROSS_COMPILE=x86_64-linux-gnu'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs', 'merge_install': False, 'path': '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_slam' build argument 'cmake_args' from command line to '['-DCROSS_COMPILE=x86_64-linux-gnu']'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_slam' build argument 'cmake_target' from command line to 'None'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_slam' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_slam' build argument 'cmake_clean_cache' from command line to 'False'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_slam' build argument 'cmake_clean_first' from command line to 'False'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_slam' build argument 'cmake_force_configure' from command line to 'False'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_slam' build argument 'ament_cmake_args' from command line to 'None'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_slam' build argument 'catkin_cmake_args' from command line to 'None'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_slam' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.230s] DEBUG:colcon.colcon_core.verb:Building package 'yahboomcar_slam' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_slam', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCROSS_COMPILE=x86_64-linux-gnu'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam', 'merge_install': False, 'path': '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_slam', 'symlink_install': True, 'test_result_base': None}
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_visual' build argument 'cmake_args' from command line to '['-DCROSS_COMPILE=x86_64-linux-gnu']'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_visual' build argument 'cmake_target' from command line to 'None'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_visual' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_visual' build argument 'cmake_clean_cache' from command line to 'False'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_visual' build argument 'cmake_clean_first' from command line to 'False'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_visual' build argument 'cmake_force_configure' from command line to 'False'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_visual' build argument 'ament_cmake_args' from command line to 'None'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_visual' build argument 'catkin_cmake_args' from command line to 'None'
+[0.230s] Level 5:colcon.colcon_core.verb:set package 'yahboomcar_visual' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.230s] DEBUG:colcon.colcon_core.verb:Building package 'yahboomcar_visual' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCROSS_COMPILE=x86_64-linux-gnu'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual', 'merge_install': False, 'path': '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_visual', 'symlink_install': True, 'test_result_base': None}
+[0.230s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.231s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.231s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/ascamera' with build type 'ament_cmake'
+[0.231s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/ascamera'
+[0.233s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.233s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.233s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.237s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_astra' with build type 'ament_python'
+[0.237s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_astra', 'ament_prefix_path')
+[0.237s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/share/yahboomcar_astra/hook/ament_prefix_path.ps1'
+[0.238s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/share/yahboomcar_astra/hook/ament_prefix_path.dsv'
+[0.238s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/share/yahboomcar_astra/hook/ament_prefix_path.sh'
+[0.238s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.238s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.243s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_kcftracker' with build type 'ament_cmake'
+[0.243s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_kcftracker'
+[0.243s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.243s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.248s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_mediapipe' with build type 'ament_python'
+[0.248s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_mediapipe', 'ament_prefix_path')
+[0.248s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/hook/ament_prefix_path.ps1'
+[0.248s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/hook/ament_prefix_path.dsv'
+[0.248s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/hook/ament_prefix_path.sh'
+[0.249s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.249s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.253s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_msgs' with build type 'ament_cmake'
+[0.253s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_msgs'
+[0.253s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.253s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.258s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_slam' with build type 'ament_cmake'
+[0.258s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_slam'
+[0.258s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.258s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.263s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_visual' with build type 'ament_python'
+[0.263s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_visual', 'ament_prefix_path')
+[0.263s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/yahboomcar_visual/hook/ament_prefix_path.ps1'
+[0.264s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/yahboomcar_visual/hook/ament_prefix_path.dsv'
+[0.264s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/yahboomcar_visual/hook/ament_prefix_path.sh'
+[0.264s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.264s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.272s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake /home/kyy/ws_moveit/src/ascam_ros2_ws/src/ascamera -DCROSS_COMPILE=x86_64-linux-gnu -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera
+[0.429s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_astra'
+[0.430s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.430s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.437s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_kcftracker': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake /home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_kcftracker -DCROSS_COMPILE=x86_64-linux-gnu -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker
+[0.601s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_mediapipe'
+[0.601s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.601s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.608s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake /home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_msgs -DCROSS_COMPILE=x86_64-linux-gnu -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs
+[0.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_slam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake /home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_slam -DCROSS_COMPILE=x86_64-linux-gnu -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam
+[0.797s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_visual'
+[0.798s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.798s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.067s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe': PYTHONPATH=/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe/build --no-deps symlink_data
+[1.070s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra': PYTHONPATH=/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra/build --no-deps symlink_data
+[1.120s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual': PYTHONPATH=/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual/build --no-deps symlink_data
+[1.379s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_mediapipe', 'pythonpath_develop')
+[1.379s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe/share/yahboomcar_mediapipe/hook/pythonpath_develop.ps1'
+[1.380s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe' returned '0': PYTHONPATH=/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe/build --no-deps symlink_data
+[1.380s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe/share/yahboomcar_mediapipe/hook/pythonpath_develop.dsv'
+[1.380s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe/share/yahboomcar_mediapipe/hook/pythonpath_develop.sh'
+[1.383s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe' for CMake module files
+[1.384s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe' for CMake config files
+[1.384s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib'
+[1.385s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/bin'
+[1.385s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/pkgconfig/yahboomcar_mediapipe.pc'
+[1.385s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/python3.10/site-packages'
+[1.385s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_mediapipe', 'pythonpath')
+[1.385s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/hook/pythonpath.ps1'
+[1.386s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/hook/pythonpath.dsv'
+[1.386s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/hook/pythonpath.sh'
+[1.386s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/bin'
+[1.386s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboomcar_mediapipe)
+[1.387s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/package.ps1'
+[1.389s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/package.dsv'
+[1.390s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/package.sh'
+[1.391s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/package.bash'
+[1.394s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/package.zsh'
+[1.395s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/share/colcon-core/packages/yahboomcar_mediapipe)
+[1.426s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_visual', 'pythonpath_develop')
+[1.427s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual/share/yahboomcar_visual/hook/pythonpath_develop.ps1'
+[1.427s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual' returned '0': PYTHONPATH=/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual/build --no-deps symlink_data
+[1.428s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual/share/yahboomcar_visual/hook/pythonpath_develop.dsv'
+[1.428s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual/share/yahboomcar_visual/hook/pythonpath_develop.sh'
+[1.429s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual' for CMake module files
+[1.429s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual' for CMake config files
+[1.429s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/lib'
+[1.430s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/bin'
+[1.430s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/lib/pkgconfig/yahboomcar_visual.pc'
+[1.430s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/lib/python3.10/site-packages'
+[1.430s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_visual', 'pythonpath')
+[1.431s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/yahboomcar_visual/hook/pythonpath.ps1'
+[1.431s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/yahboomcar_visual/hook/pythonpath.dsv'
+[1.431s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/yahboomcar_visual/hook/pythonpath.sh'
+[1.432s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/bin'
+[1.432s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboomcar_visual)
+[1.433s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/yahboomcar_visual/package.ps1'
+[1.433s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/yahboomcar_visual/package.dsv'
+[1.434s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/yahboomcar_visual/package.sh'
+[1.434s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/yahboomcar_visual/package.bash'
+[1.435s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/yahboomcar_visual/package.zsh'
+[1.435s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/colcon-core/packages/yahboomcar_visual)
+[1.436s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_astra', 'pythonpath_develop')
+[1.436s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra/share/yahboomcar_astra/hook/pythonpath_develop.ps1'
+[1.437s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra' returned '0': PYTHONPATH=/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra/build --no-deps symlink_data
+[1.437s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra/share/yahboomcar_astra/hook/pythonpath_develop.dsv'
+[1.437s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra/share/yahboomcar_astra/hook/pythonpath_develop.sh'
+[1.438s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra' for CMake module files
+[1.438s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra' for CMake config files
+[1.439s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/lib'
+[1.439s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/bin'
+[1.439s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/lib/pkgconfig/yahboomcar_astra.pc'
+[1.439s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/lib/python3.10/site-packages'
+[1.439s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_astra', 'pythonpath')
+[1.440s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/share/yahboomcar_astra/hook/pythonpath.ps1'
+[1.440s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/share/yahboomcar_astra/hook/pythonpath.dsv'
+[1.440s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/share/yahboomcar_astra/hook/pythonpath.sh'
+[1.441s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/bin'
+[1.441s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboomcar_astra)
+[1.441s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/share/yahboomcar_astra/package.ps1'
+[1.442s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/share/yahboomcar_astra/package.dsv'
+[1.442s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/share/yahboomcar_astra/package.sh'
+[1.442s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/share/yahboomcar_astra/package.bash'
+[1.443s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/share/yahboomcar_astra/package.zsh'
+[1.443s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/share/colcon-core/packages/yahboomcar_astra)
+[1.844s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_kcftracker' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake /home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_kcftracker -DCROSS_COMPILE=x86_64-linux-gnu -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker
+[1.846s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_kcftracker': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_kcftracker -- -j16 -l16
+[2.152s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_slam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake /home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_slam -DCROSS_COMPILE=x86_64-linux-gnu -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam
+[2.155s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_slam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_slam -- -j16 -l16
+[2.208s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_slam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_slam -- -j16 -l16
+[2.221s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_slam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_slam
+[2.654s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboomcar_slam)
+[2.654s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam' for CMake module files
+[2.655s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_slam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_slam
+[2.655s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam' for CMake config files
+[2.656s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_slam', 'cmake_prefix_path')
+[2.656s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/hook/cmake_prefix_path.ps1'
+[2.657s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/hook/cmake_prefix_path.dsv'
+[2.658s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/hook/cmake_prefix_path.sh'
+[2.658s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/bin'
+[2.659s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/lib/pkgconfig/yahboomcar_slam.pc'
+[2.659s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/lib/python3.10/site-packages'
+[2.659s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/bin'
+[2.660s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/package.ps1'
+[2.660s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/package.dsv'
+[2.661s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/package.sh'
+[2.662s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/package.bash'
+[2.662s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/package.zsh'
+[2.662s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/colcon-core/packages/yahboomcar_slam)
+[2.663s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboomcar_slam)
+[2.663s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam' for CMake module files
+[2.664s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam' for CMake config files
+[2.664s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_slam', 'cmake_prefix_path')
+[2.664s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/hook/cmake_prefix_path.ps1'
+[2.665s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/hook/cmake_prefix_path.dsv'
+[2.666s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/hook/cmake_prefix_path.sh'
+[2.666s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/bin'
+[2.667s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/lib/pkgconfig/yahboomcar_slam.pc'
+[2.667s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/lib/python3.10/site-packages'
+[2.667s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/bin'
+[2.668s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/package.ps1'
+[2.669s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/package.dsv'
+[2.669s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/package.sh'
+[2.670s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/package.bash'
+[2.671s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/yahboomcar_slam/package.zsh'
+[2.671s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_slam/share/colcon-core/packages/yahboomcar_slam)
+[2.685s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake /home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_msgs -DCROSS_COMPILE=x86_64-linux-gnu -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs
+[2.687s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs -- -j16 -l16
+[5.047s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake /home/kyy/ws_moveit/src/ascam_ros2_ws/src/ascamera -DCROSS_COMPILE=x86_64-linux-gnu -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera
+[5.048s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera -- -j16 -l16
+[5.647s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs -- -j16 -l16
+[5.650s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs
+[7.325s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboomcar_msgs)
+[7.326s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs' for CMake module files
+[7.327s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs
+[7.327s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs' for CMake config files
+[7.329s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_msgs', 'cmake_prefix_path')
+[7.329s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/hook/cmake_prefix_path.ps1'
+[7.330s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/hook/cmake_prefix_path.dsv'
+[7.330s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/hook/cmake_prefix_path.sh'
+[7.331s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/lib'
+[7.331s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_msgs', 'ld_library_path_lib')
+[7.331s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/hook/ld_library_path_lib.ps1'
+[7.332s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/hook/ld_library_path_lib.dsv'
+[7.332s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/hook/ld_library_path_lib.sh'
+[7.333s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/bin'
+[7.333s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/lib/pkgconfig/yahboomcar_msgs.pc'
+[7.333s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/lib/python3.10/site-packages'
+[7.333s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/bin'
+[7.334s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/package.ps1'
+[7.334s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/package.dsv'
+[7.335s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/package.sh'
+[7.335s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/package.bash'
+[7.336s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/package.zsh'
+[7.336s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/colcon-core/packages/yahboomcar_msgs)
+[7.337s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboomcar_msgs)
+[7.337s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs' for CMake module files
+[7.338s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs' for CMake config files
+[7.339s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_msgs', 'cmake_prefix_path')
+[7.339s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/hook/cmake_prefix_path.ps1'
+[7.340s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/hook/cmake_prefix_path.dsv'
+[7.340s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/hook/cmake_prefix_path.sh'
+[7.341s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/lib'
+[7.341s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_msgs', 'ld_library_path_lib')
+[7.342s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/hook/ld_library_path_lib.ps1'
+[7.342s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/hook/ld_library_path_lib.dsv'
+[7.342s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/hook/ld_library_path_lib.sh'
+[7.343s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/bin'
+[7.343s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/lib/pkgconfig/yahboomcar_msgs.pc'
+[7.343s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/lib/python3.10/site-packages'
+[7.343s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/bin'
+[7.344s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/package.ps1'
+[7.344s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/package.dsv'
+[7.345s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/package.sh'
+[7.345s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/package.bash'
+[7.346s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/yahboomcar_msgs/package.zsh'
+[7.346s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_msgs/share/colcon-core/packages/yahboomcar_msgs)
+[13.065s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_kcftracker' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_kcftracker -- -j16 -l16
+[13.066s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_kcftracker': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_kcftracker
+[13.201s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboomcar_kcftracker)
+[13.201s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker' for CMake module files
+[13.201s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_kcftracker' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_kcftracker
+[13.201s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker' for CMake config files
+[13.202s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_kcftracker', 'cmake_prefix_path')
+[13.202s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/hook/cmake_prefix_path.ps1'
+[13.202s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/hook/cmake_prefix_path.dsv'
+[13.202s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/hook/cmake_prefix_path.sh'
+[13.202s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/lib'
+[13.203s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/bin'
+[13.203s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/lib/pkgconfig/yahboomcar_kcftracker.pc'
+[13.203s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/lib/python3.10/site-packages'
+[13.203s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/bin'
+[13.203s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/package.ps1'
+[13.203s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/package.dsv'
+[13.203s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/package.sh'
+[13.204s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/package.bash'
+[13.204s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/package.zsh'
+[13.204s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/colcon-core/packages/yahboomcar_kcftracker)
+[13.204s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboomcar_kcftracker)
+[13.204s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker' for CMake module files
+[13.205s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker' for CMake config files
+[13.205s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboomcar_kcftracker', 'cmake_prefix_path')
+[13.205s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/hook/cmake_prefix_path.ps1'
+[13.205s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/hook/cmake_prefix_path.dsv'
+[13.205s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/hook/cmake_prefix_path.sh'
+[13.205s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/lib'
+[13.206s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/bin'
+[13.206s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/lib/pkgconfig/yahboomcar_kcftracker.pc'
+[13.206s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/lib/python3.10/site-packages'
+[13.206s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/bin'
+[13.206s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/package.ps1'
+[13.206s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/package.dsv'
+[13.206s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/package.sh'
+[13.207s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/package.bash'
+[13.207s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/package.zsh'
+[13.207s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_kcftracker/share/colcon-core/packages/yahboomcar_kcftracker)
+[15.139s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera -- -j16 -l16
+[15.140s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera
+[15.443s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ascamera)
+[15.443s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera
+[15.444s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera' for CMake module files
+[15.444s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera' for CMake config files
+[15.444s] Level 1:colcon.colcon_core.shell:create_environment_hook('ascamera', 'cmake_prefix_path')
+[15.445s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/hook/cmake_prefix_path.ps1'
+[15.445s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/hook/cmake_prefix_path.dsv'
+[15.446s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/hook/cmake_prefix_path.sh'
+[15.446s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/lib'
+[15.446s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/bin'
+[15.446s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/lib/pkgconfig/ascamera.pc'
+[15.447s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/lib/python3.10/site-packages'
+[15.447s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/bin'
+[15.447s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/package.ps1'
+[15.448s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/package.dsv'
+[15.448s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/package.sh'
+[15.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/package.bash'
+[15.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/package.zsh'
+[15.449s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/colcon-core/packages/ascamera)
+[15.449s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ascamera)
+[15.449s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera' for CMake module files
+[15.450s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera' for CMake config files
+[15.450s] Level 1:colcon.colcon_core.shell:create_environment_hook('ascamera', 'cmake_prefix_path')
+[15.450s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/hook/cmake_prefix_path.ps1'
+[15.450s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/hook/cmake_prefix_path.dsv'
+[15.450s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/hook/cmake_prefix_path.sh'
+[15.451s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/lib'
+[15.451s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/bin'
+[15.451s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/lib/pkgconfig/ascamera.pc'
+[15.451s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/lib/python3.10/site-packages'
+[15.451s] Level 1:colcon.colcon_core.environment:checking '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/bin'
+[15.451s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/package.ps1'
+[15.451s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/package.dsv'
+[15.452s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/package.sh'
+[15.452s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/package.bash'
+[15.452s] INFO:colcon.colcon_core.shell:Creating package script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/package.zsh'
+[15.452s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/colcon-core/packages/ascamera)
+[15.453s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[15.453s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[15.453s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[15.453s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[15.458s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[15.458s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[15.458s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[15.474s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[15.474s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/local_setup.ps1'
+[15.475s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/_local_setup_util_ps1.py'
+[15.476s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/setup.ps1'
+[15.479s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/local_setup.sh'
+[15.480s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/_local_setup_util_sh.py'
+[15.481s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/setup.sh'
+[15.487s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/local_setup.bash'
+[15.487s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/setup.bash'
+[15.489s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/local_setup.zsh'
+[15.489s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kyy/ws_moveit/src/ascam_ros2_ws/install/setup.zsh'

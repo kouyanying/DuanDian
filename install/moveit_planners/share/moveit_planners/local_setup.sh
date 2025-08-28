@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_planners/ament_cmake_environment_hooks/local_setup.sh

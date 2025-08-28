@@ -1,0 +1,43 @@
+[0.050s] Invoking command in '/home/kyy/ws_moveit/build/moveit_resources_panda_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/moveit_resources_panda_description -- -j16 -l16
+[0.582s] Invoked command in '/home/kyy/ws_moveit/build/moveit_resources_panda_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/moveit_resources_panda_description -- -j16 -l16
+[0.584s] Invoking command in '/home/kyy/ws_moveit/build/moveit_resources_panda_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/moveit_resources_panda_description
+[0.648s] -- Install configuration: "Release"
+[0.648s] -- Execute custom install script
+[0.649s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/ament_index/resource_index/package_run_dependencies/moveit_resources_panda_description
+[0.649s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/ament_index/resource_index/parent_prefix_path/moveit_resources_panda_description
+[0.649s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/environment/ament_prefix_path.sh
+[0.649s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/environment/ament_prefix_path.dsv
+[0.653s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/environment/path.sh
+[0.678s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/environment/path.dsv
+[0.692s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/local_setup.bash
+[0.706s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/local_setup.sh
+[0.718s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/local_setup.zsh
+[0.732s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/local_setup.dsv
+[0.747s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/package.dsv
+[0.766s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/ament_index/resource_index/packages/moveit_resources_panda_description
+[0.777s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/cmake/moveit_resources_panda_descriptionConfig.cmake
+[0.800s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/cmake/moveit_resources_panda_descriptionConfig-version.cmake
+[0.810s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/package.xml
+[0.821s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/collision/finger.stl
+[0.834s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/collision/hand.stl
+[0.855s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/collision/link0.stl
+[0.859s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/collision/link1.stl
+[0.878s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/collision/link2.stl
+[0.893s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/collision/link3.stl
+[0.913s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/collision/link4.stl
+[0.928s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/collision/link5.stl
+[0.941s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/collision/link6.stl
+[0.963s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/collision/link7.stl
+[0.988s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/visual/finger.dae
+[1.010s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/visual/hand.dae
+[1.027s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/visual/link0.dae
+[1.045s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/visual/link1.dae
+[1.052s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/visual/link2.dae
+[1.067s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/visual/link3.dae
+[1.079s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/visual/link4.dae
+[1.097s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/visual/link5.dae
+[1.108s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/visual/link6.dae
+[1.122s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/meshes/visual/link7.dae
+[1.134s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/urdf/panda.urdf
+[1.155s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_panda_description/share/moveit_resources_panda_description/urdf/panda.urdf.xacro
+[1.211s] Invoked command in '/home/kyy/ws_moveit/build/moveit_resources_panda_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/moveit_resources_panda_description

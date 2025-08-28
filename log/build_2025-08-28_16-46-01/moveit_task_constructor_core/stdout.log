@@ -1,0 +1,10 @@
+[35m[1mConsolidate compiler generated dependencies of target gmock_main[0m
+[35m[1mConsolidate compiler generated dependencies of target gmock[0m
+[35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[  2%] Built target gmock_main
+[  4%] Built target gtest_main
+[  6%] Built target gtest
+[ 10%] Built target gmock
+[35m[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core[0m
+[ 28%] Built target moveit_task_constructor_core

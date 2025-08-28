@@ -1,0 +1,5 @@
+[console_scripts]
+colorHSV = yahboomcar_astra.colorHSV:main
+colorTracker = yahboomcar_astra.colorTracker:main
+color_depth_tracker = yahboomcar_astra.color_depth_tracker:main
+

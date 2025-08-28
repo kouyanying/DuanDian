@@ -1,0 +1,17 @@
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/ament_index/resource_index/package_run_dependencies/piper_humble
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/ament_index/resource_index/parent_prefix_path/piper_humble
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/piper_humble/environment/ament_prefix_path.sh
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/piper_humble/environment/ament_prefix_path.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/piper_humble/environment/path.sh
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/piper_humble/environment/path.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/piper_humble/local_setup.bash
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/piper_humble/local_setup.sh
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/piper_humble/local_setup.zsh
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/piper_humble/local_setup.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/piper_humble/package.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/ament_index/resource_index/packages/piper_humble
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/piper_humble/cmake/piper_humbleConfig.cmake
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/piper_humble/cmake/piper_humbleConfig-version.cmake
+-- Symlinking: /home/kyy/ws_moveit/install/piper_humble/share/piper_humble/package.xml

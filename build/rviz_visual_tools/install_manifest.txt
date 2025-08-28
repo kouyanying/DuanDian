@@ -1,0 +1,6 @@
+/home/kyy/ws_moveit/install/rviz_visual_tools/lib/librviz_visual_tools.so
+/home/kyy/ws_moveit/install/rviz_visual_tools/lib/librviz_visual_tools_remote_control.so
+/home/kyy/ws_moveit/install/rviz_visual_tools/lib/librviz_visual_tools_gui.so
+/home/kyy/ws_moveit/install/rviz_visual_tools/lib/librviz_visual_tools_imarker_simple.so
+/home/kyy/ws_moveit/install/rviz_visual_tools/share/rviz_visual_tools/cmake/export_rviz_visual_toolsExport.cmake
+/home/kyy/ws_moveit/install/rviz_visual_tools/share/rviz_visual_tools/cmake/export_rviz_visual_toolsExport-release.cmake

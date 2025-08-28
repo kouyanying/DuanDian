@@ -1,0 +1,28 @@
+[1.139s] Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_mediapipe': PYTHONPATH=/home/kyy/ws_moveit/build/yahboomcar_mediapipe/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/yahboomcar_mediapipe build --build-base /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build install --record /home/kyy/ws_moveit/build/yahboomcar_mediapipe/install.log --install-scripts $base/lib/yahboomcar_mediapipe --single-version-externally-managed install_data
+[1.360s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[1.360s]   warnings.warn(
+[1.371s] running egg_info
+[1.371s] writing ../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/PKG-INFO
+[1.372s] writing dependency_links to ../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/dependency_links.txt
+[1.372s] writing entry points to ../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/entry_points.txt
+[1.372s] writing requirements to ../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/requires.txt
+[1.372s] writing top-level names to ../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/top_level.txt
+[1.373s] reading manifest file '../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/SOURCES.txt'
+[1.374s] writing manifest file '../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/SOURCES.txt'
+[1.374s] running build
+[1.374s] running build_py
+[1.375s] running install
+[1.376s] running install_lib
+[1.378s] running install_data
+[1.378s] running install_egg_info
+[1.378s] removing '/home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe-0.0.0-py3.10.egg-info' (and everything under it)
+[1.379s] Copying ../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe-0.0.0-py3.10.egg-info
+[1.386s] running install_scripts
+[1.403s] Installing 01_HandDetector script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.403s] Installing 02_PoseDetector script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.403s] Installing 03_Holistic script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.403s] Installing 04_FaceMesh script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.403s] Installing 05_FaceEyeDetection script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.403s] Installing test_msg script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.403s] writing list of installed files to '/home/kyy/ws_moveit/build/yahboomcar_mediapipe/install.log'
+[1.428s] Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_mediapipe' returned '0': PYTHONPATH=/home/kyy/ws_moveit/build/yahboomcar_mediapipe/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/yahboomcar_mediapipe build --build-base /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build install --record /home/kyy/ws_moveit/build/yahboomcar_mediapipe/install.log --install-scripts $base/lib/yahboomcar_mediapipe --single-version-externally-managed install_data

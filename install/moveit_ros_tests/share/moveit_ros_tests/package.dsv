@@ -1,0 +1,5 @@
+source;share/moveit_ros_tests/local_setup.bash
+source;share/moveit_ros_tests/local_setup.dsv
+source;share/moveit_ros_tests/local_setup.ps1
+source;share/moveit_ros_tests/local_setup.sh
+source;share/moveit_ros_tests/local_setup.zsh

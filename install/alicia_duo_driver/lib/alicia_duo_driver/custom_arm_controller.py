@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/src/Alicia_duo_ros2/alicia_duo_driver/scripts/custom_arm_controller.py

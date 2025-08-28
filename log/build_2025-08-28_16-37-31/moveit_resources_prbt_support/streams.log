@@ -1,0 +1,42 @@
+[0.237s] Invoking command in '/home/kyy/ws_moveit/build/moveit_resources_prbt_support': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/moveit_resources_prbt_support -- -j16 -l16
+[0.576s] Invoked command in '/home/kyy/ws_moveit/build/moveit_resources_prbt_support' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/moveit_resources_prbt_support -- -j16 -l16
+[0.578s] Invoking command in '/home/kyy/ws_moveit/build/moveit_resources_prbt_support': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/moveit_resources_prbt_support
+[0.643s] -- Install configuration: "Release"
+[0.643s] -- Execute custom install script
+[0.643s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/ament_index/resource_index/package_run_dependencies/moveit_resources_prbt_support
+[0.643s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/ament_index/resource_index/parent_prefix_path/moveit_resources_prbt_support
+[0.643s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/environment/ament_prefix_path.sh
+[0.643s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/environment/ament_prefix_path.dsv
+[0.664s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/environment/path.sh
+[0.683s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/environment/path.dsv
+[0.694s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/local_setup.bash
+[0.704s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/local_setup.sh
+[0.716s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/local_setup.zsh
+[0.731s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/local_setup.dsv
+[0.739s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/package.dsv
+[0.750s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/ament_index/resource_index/packages/moveit_resources_prbt_support
+[0.762s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/cmake/moveit_resources_prbt_supportConfig.cmake
+[0.779s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/cmake/moveit_resources_prbt_supportConfig-version.cmake
+[0.801s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/package.xml
+[0.818s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/urdf/prbt.ros2_control.xacro
+[0.840s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/urdf/prbt.xacro
+[0.844s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/urdf/prbt_macro.xacro
+[0.856s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/urdf/simple_gripper_brackets.urdf.xacro
+[0.868s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/flange.dae
+[0.883s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/flange.stl
+[0.897s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/foot.dae
+[0.905s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/foot.stl
+[0.921s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/link_1.dae
+[0.938s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/link_1.stl
+[0.966s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/link_2.dae
+[0.983s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/link_2.stl
+[0.998s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/link_3.dae
+[1.011s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/link_3.stl
+[1.023s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/link_4.dae
+[1.040s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/link_4.stl
+[1.058s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/link_5.dae
+[1.071s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/meshes/link_5.stl
+[1.086s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/config/manipulator_controller.yaml
+[1.102s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/config/manipulator_driver.yaml
+[1.111s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/config/prbt_0_1.dcf
+[1.146s] Invoked command in '/home/kyy/ws_moveit/build/moveit_resources_prbt_support' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/moveit_resources_prbt_support

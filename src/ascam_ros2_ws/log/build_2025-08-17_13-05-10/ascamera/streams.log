@@ -1,0 +1,32 @@
+[0.043s] Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera -- -j16 -l16
+[0.381s] [35m[1mConsolidate compiler generated dependencies of target ascamera_node[0m
+[0.381s] [100%] Built target ascamera_node
+[0.382s] Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera -- -j16 -l16
+[0.391s] Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera
+[0.588s] -- Install configuration: ""
+[0.588s] -- Execute custom install script
+[0.588s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/lib/ascamera/ascamera_node
+[0.588s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/launch/ascamera.launch.py
+[0.588s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/launch/changA.launch.py
+[0.588s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/launch/hp60c.launch.py
+[0.588s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/launch/hp60cn.launch.py
+[0.588s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/launch/kondyor.launch.py
+[0.588s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/launch/kunlun_a.launch.py
+[0.589s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/launch/kunlun_c.launch.py
+[0.589s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/launch/nuwa.launch.py
+[0.589s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ament_index/resource_index/package_run_dependencies/ascamera
+[0.589s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ament_index/resource_index/parent_prefix_path/ascamera
+[0.589s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/environment/ament_prefix_path.sh
+[0.589s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/environment/ament_prefix_path.dsv
+[0.589s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/environment/path.sh
+[0.589s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/environment/path.dsv
+[0.589s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/local_setup.bash
+[0.589s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/local_setup.sh
+[0.589s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/local_setup.zsh
+[0.589s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/local_setup.dsv
+[0.589s] -- Symlinking: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/package.dsv
+[0.590s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ament_index/resource_index/packages/ascamera
+[0.590s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/cmake/ascameraConfig.cmake
+[0.590s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/cmake/ascameraConfig-version.cmake
+[0.590s] -- Up-to-date symlink: /home/kyy/ws_moveit/src/ascam_ros2_ws/install/ascamera/share/ascamera/package.xml
+[0.594s] Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyy/ws_moveit/install/yahboomcar_visual:/home/kyy/ws_moveit/install/yahboomcar_mediapipe:/home/kyy/ws_moveit/install/yahboomcar_astra:/home/kyy/ws_moveit/install/piper:/home/kyy/ws_moveit/install/moveit_configs_utils:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera

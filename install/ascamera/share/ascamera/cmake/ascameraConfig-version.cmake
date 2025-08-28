@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/ascamera/ament_cmake_core/ascameraConfig-version.cmake

@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_plugins/ament_cmake_core/moveit_pluginsConfig-version.cmake

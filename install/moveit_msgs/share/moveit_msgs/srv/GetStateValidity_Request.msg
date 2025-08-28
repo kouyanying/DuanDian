@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_msgs/rosidl_cmake/srv/GetStateValidity_Request.msg

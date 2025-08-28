@@ -1,0 +1,32 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/kyy/ws_moveit/build/kortex_bringup
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/lib/kortex_bringup/test_huge_joint_space_jump.py
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/config/servo.yaml
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/config/test_huge_joint_space_jump_config.yaml
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/config/test_trajectory_goal_publishers_config.yaml
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/launch/gen3.launch.py
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/launch/gen3_lite.launch.py
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/launch/kortex_control.launch.py
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/launch/kortex_sim_control.launch.py
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/launch/test_huge_joint_space_jump.launch.py
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/launch/test_joint_trajectory_controller.launch.py
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/ament_index/resource_index/package_run_dependencies/kortex_bringup
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/ament_index/resource_index/parent_prefix_path/kortex_bringup
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/environment/ament_prefix_path.sh
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/environment/ament_prefix_path.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/environment/path.sh
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/environment/path.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/local_setup.bash
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/local_setup.sh
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/local_setup.zsh
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/local_setup.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/package.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/ament_index/resource_index/packages/kortex_bringup
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/cmake/kortex_bringupConfig.cmake
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/cmake/kortex_bringupConfig-version.cmake
+-- Symlinking: /home/kyy/ws_moveit/install/kortex_bringup/share/kortex_bringup/package.xml

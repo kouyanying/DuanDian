@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/kortex_api/ament_cmake_core/kortex_apiConfig-version.cmake

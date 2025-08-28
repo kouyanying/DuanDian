@@ -1,0 +1,23 @@
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/launch/piper_no_gripper/piper_no_gripper_gazebo.launch.py
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/launch/piper_with_gripper/piper_gazebo.launch.py
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/config/ros2_controllers.yaml
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/config/ros2_no_gripper_controllers.yaml
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/scripts/joint8_ctrl.py
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/lib/piper_gazebo/joint8_ctrl.py
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/ament_index/resource_index/package_run_dependencies/piper_gazebo
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/ament_index/resource_index/parent_prefix_path/piper_gazebo
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/environment/ament_prefix_path.sh
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/environment/ament_prefix_path.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/environment/path.sh
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/environment/path.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/local_setup.bash
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/local_setup.sh
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/local_setup.zsh
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/local_setup.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/package.dsv
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/ament_index/resource_index/packages/piper_gazebo
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/cmake/piper_gazeboConfig.cmake
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/cmake/piper_gazeboConfig-version.cmake
+-- Symlinking: /home/kyy/ws_moveit/install/piper_gazebo/share/piper_gazebo/package.xml

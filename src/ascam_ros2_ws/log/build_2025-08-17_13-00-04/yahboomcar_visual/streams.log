@@ -1,0 +1,27 @@
+[0.856s] Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual': PYTHONPATH=/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual/build --no-deps symlink_data
+[1.025s] running develop
+[1.124s] running egg_info
+[1.124s] creating yahboomcar_visual.egg-info
+[1.125s] writing yahboomcar_visual.egg-info/PKG-INFO
+[1.125s] writing dependency_links to yahboomcar_visual.egg-info/dependency_links.txt
+[1.125s] writing entry points to yahboomcar_visual.egg-info/entry_points.txt
+[1.125s] writing requirements to yahboomcar_visual.egg-info/requires.txt
+[1.125s] writing top-level names to yahboomcar_visual.egg-info/top_level.txt
+[1.125s] writing manifest file 'yahboomcar_visual.egg-info/SOURCES.txt'
+[1.126s] reading manifest file 'yahboomcar_visual.egg-info/SOURCES.txt'
+[1.127s] writing manifest file 'yahboomcar_visual.egg-info/SOURCES.txt'
+[1.128s] running build_ext
+[1.128s] Creating /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/lib/python3.10/site-packages/yahboomcar-visual.egg-link (link to .)
+[1.128s] Installing QRcode_Parsing script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/lib/yahboomcar_visual
+[1.128s] Installing ascam_depth_image script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/lib/yahboomcar_visual
+[1.128s] Installing ascam_rgb_image script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/lib/yahboomcar_visual
+[1.128s] Installing simple_AR script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/lib/yahboomcar_visual
+[1.129s] 
+[1.129s] Installed /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual
+[1.129s] running symlink_data
+[1.129s] creating /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/ament_index
+[1.129s] creating /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/ament_index/resource_index
+[1.129s] creating /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/ament_index/resource_index/packages
+[1.129s] symbolically linking /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual/resource/yahboomcar_visual -> /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/ament_index/resource_index/packages
+[1.129s] symbolically linking /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual/package.xml -> /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/share/yahboomcar_visual
+[1.164s] Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual' returned '0': PYTHONPATH=/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_visual/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_visual/build --no-deps symlink_data

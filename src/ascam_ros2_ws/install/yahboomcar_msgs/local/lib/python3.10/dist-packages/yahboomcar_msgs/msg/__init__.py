@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs/rosidl_generator_py/yahboomcar_msgs/msg/__init__.py

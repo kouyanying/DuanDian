@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_planners_stomp/include/moveit_planners_stomp/stomp_moveit_parameters.hpp

@@ -1,0 +1,290 @@
+[0.026s] Invoking command in '/home/kyy/ws_moveit/build/pilz_industrial_motion_planner': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_move_group/lib:/home/kyy/ws_moveit/install/moveit_kinematics/lib:/home/kyy/ws_moveit/install/moveit_ros_planning/lib:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils/lib:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/build/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/kyy/ws_moveit/src/moveit2/moveit_planners/pilz_industrial_motion_planner -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/install/pilz_industrial_motion_planner
+[0.034s] -- Found moveit_common: 2.14.0 (/home/kyy/ws_moveit/install/moveit_common/share/moveit_common/cmake)
+[0.034s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.126s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.180s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.181s] -- Found generate_parameter_library: 0.5.0 (/opt/ros/humble/share/generate_parameter_library/cmake)
+[0.182s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.201s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.203s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.206s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.213s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.220s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.240s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.241s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.323s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.358s] -- Found rclcpp_lifecycle: 16.0.14 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[0.369s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.377s] -- Found moveit_core: 2.14.0 (/home/kyy/ws_moveit/install/moveit_core/share/moveit_core/cmake)
+[0.387s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[0.405s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[0.431s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[0.468s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.604s] -- Found moveit_ros_move_group: 2.14.0 (/home/kyy/ws_moveit/install/moveit_ros_move_group/share/moveit_ros_move_group/cmake)
+[0.608s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[0.622s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[0.645s] -- Found tf2_eigen_kdl: 0.25.15 (/opt/ros/humble/share/tf2_eigen_kdl/cmake)
+[0.651s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")  
+[0.710s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[0.710s] -- Found ament_cmake_gmock: 1.3.12 (/opt/ros/humble/share/ament_cmake_gmock/cmake)
+[0.710s] -- Found ros_testing: 0.4.0 (/opt/ros/humble/share/ros_testing/cmake)
+[0.710s] -- Found launch_testing_ament_cmake: 1.0.10 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)
+[0.711s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.729s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.729s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.729s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.729s] -- Found moveit_resources_prbt_support: 2.14.0 (/home/kyy/ws_moveit/install/moveit_resources_prbt_support/share/moveit_resources_prbt_support/cmake)
+[0.729s] -- Found moveit_resources_prbt_moveit_config: 2.14.0 (/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config/share/moveit_resources_prbt_moveit_config/cmake)
+[0.733s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread 
+[0.733s] -- Found pilz_industrial_motion_planner_testutils: 2.14.0 (/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils/share/pilz_industrial_motion_planner_testutils/cmake)
+[0.746s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.772s] -- Found gmock sources under '/opt/ros/humble/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[0.781s] -- Configuring done
+[1.069s] -- Generating done
+[1.152s] -- Build files have been written to: /home/kyy/ws_moveit/build/pilz_industrial_motion_planner
+[1.173s] Invoked command in '/home/kyy/ws_moveit/build/pilz_industrial_motion_planner' returned '0': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_move_group/lib:/home/kyy/ws_moveit/install/moveit_kinematics/lib:/home/kyy/ws_moveit/install/moveit_ros_planning/lib:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils/lib:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/build/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/kyy/ws_moveit/src/moveit2/moveit_planners/pilz_industrial_motion_planner -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/install/pilz_industrial_motion_planner
+[1.174s] Invoking command in '/home/kyy/ws_moveit/build/pilz_industrial_motion_planner': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_move_group/lib:/home/kyy/ws_moveit/install/moveit_kinematics/lib:/home/kyy/ws_moveit/install/moveit_ros_planning/lib:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils/lib:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/build/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kyy/ws_moveit/build/pilz_industrial_motion_planner -- -j16 -l16
+[1.214s] [35m[1mConsolidate compiler generated dependencies of target gmock_main[0m
+[1.215s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[1.215s] [35m[1mConsolidate compiler generated dependencies of target gmock[0m
+[1.215s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[1.227s] [  2%] Built target gtest_main
+[1.227s] [  4%] Built target gtest
+[1.227s] [  7%] Built target gmock_main
+[1.228s] [ 11%] Built target gmock
+[1.229s] [ 13%] Built target cartesian_limits_parameters
+[1.239s] [35m[1mConsolidate compiler generated dependencies of target planning_context_loader_base[0m
+[1.242s] [35m[1mConsolidate compiler generated dependencies of target joint_limits_common[0m
+[1.242s] [35m[1mConsolidate compiler generated dependencies of target trajectory_generation_common[0m
+[1.255s] [ 16%] Built target planning_context_loader_base
+[1.262s] [ 22%] Built target joint_limits_common
+[1.272s] [35m[1mConsolidate compiler generated dependencies of target unittest_joint_limits_container[0m
+[1.272s] [35m[1mConsolidate compiler generated dependencies of target unittest_joint_limit[0m
+[1.272s] [35m[1mConsolidate compiler generated dependencies of target unittest_joint_limits_aggregator[0m
+[1.273s] [35m[1mConsolidate compiler generated dependencies of target unittest_joint_limits_validator[0m
+[1.274s] [35m[1mConsolidate compiler generated dependencies of target pilz_industrial_motion_planner[0m
+[1.282s] [ 27%] Built target trajectory_generation_common
+[1.288s] [ 29%] [32m[1mLinking CXX executable unittest_joint_limits_validator[0m
+[1.288s] [ 29%] [32m[1mLinking CXX executable unittest_joint_limits_container[0m
+[1.293s] [ 30%] [32m[1mLinking CXX executable unittest_joint_limit[0m
+[1.297s] [35m[1mConsolidate compiler generated dependencies of target pilz_industrial_motion_planner_test_utils[0m
+[1.300s] [35m[1mConsolidate compiler generated dependencies of target planning_context_loader_ptp[0m
+[1.300s] [ 32%] [32m[1mLinking CXX executable unittest_joint_limits_aggregator[0m
+[1.301s] [35m[1mConsolidate compiler generated dependencies of target planning_context_loader_lin[0m
+[1.301s] [ 34%] Built target pilz_industrial_motion_planner
+[1.301s] [35m[1mConsolidate compiler generated dependencies of target command_list_manager[0m
+[1.301s] [35m[1mConsolidate compiler generated dependencies of target planning_context_loader_circ[0m
+[1.315s] [35m[1mConsolidate compiler generated dependencies of target unittest_velocity_profile_atrap[0m
+[1.318s] [35m[1mConsolidate compiler generated dependencies of target unittest_trajectory_generator[0m
+[1.321s] [35m[1mConsolidate compiler generated dependencies of target unittest_pilz_industrial_motion_planner[0m
+[1.340s] [ 37%] Built target pilz_industrial_motion_planner_test_utils
+[1.340s] [ 46%] Built target planning_context_loader_circ
+[1.340s] [ 46%] Built target planning_context_loader_ptp
+[1.342s] [ 53%] [32m[1mLinking CXX executable unittest_velocity_profile_atrap[0m
+[1.343s] [ 51%] Built target planning_context_loader_lin
+[1.344s] [35m[1mConsolidate compiler generated dependencies of target unittest_get_solver_tip_frame[0m
+[1.350s] [ 56%] Built target command_list_manager
+[1.359s] [35m[1mConsolidate compiler generated dependencies of target unittest_pilz_industrial_motion_planner_direct[0m
+[1.359s] [35m[1mConsolidate compiler generated dependencies of target unittest_trajectory_functions[0m
+[1.360s] [35m[1mConsolidate compiler generated dependencies of target unittest_trajectory_generator_circ[0m
+[1.363s] [ 58%] [32m[1mLinking CXX executable unittest_pilz_industrial_motion_planner[0m
+[1.366s] [ 59%] [32m[1mLinking CXX executable unittest_trajectory_generator[0m
+[1.378s] [35m[1mConsolidate compiler generated dependencies of target unittest_planning_context_loaders[0m
+[1.378s] [35m[1mConsolidate compiler generated dependencies of target unittest_trajectory_generator_ptp[0m
+[1.379s] [35m[1mConsolidate compiler generated dependencies of target unittest_trajectory_generator_lin[0m
+[1.386s] [35m[1mConsolidate compiler generated dependencies of target unittest_planning_context[0m
+[1.397s] [ 60%] [32m[1mLinking CXX executable unittest_trajectory_functions[0m
+[1.397s] [ 61%] [32m[1mLinking CXX executable unittest_get_solver_tip_frame[0m
+[1.424s] [ 62%] [32m[1mLinking CXX executable unittest_trajectory_generator_circ[0m
+[1.453s] [ 65%] [32m[1mLinking CXX executable unittest_trajectory_generator_ptp[0m
+[1.454s] [ 65%] [32m[1mLinking CXX executable unittest_planning_context_loaders[0m
+[1.462s] [ 67%] [32m[1mLinking CXX executable unittest_planning_context[0m
+[1.465s] [ 67%] [32m[1mLinking CXX executable unittest_trajectory_generator_lin[0m
+[1.468s] [ 69%] [32m[1mLinking CXX executable unittest_pilz_industrial_motion_planner_direct[0m
+[2.064s] [ 70%] Built target unittest_joint_limits_validator
+[2.099s] [ 71%] Built target unittest_joint_limits_container
+[2.106s] [35m[1mConsolidate compiler generated dependencies of target unittest_trajectory_blender_transition_window[0m
+[2.116s] [35m[1mConsolidate compiler generated dependencies of target sequence_capability[0m
+[2.136s] [35m[1mConsolidate compiler generated dependencies of target unittest_trajectory_generator_common[0m
+[2.157s] [ 72%] Built target unittest_joint_limit
+[2.183s] [ 74%] [32m[1mLinking CXX executable unittest_trajectory_blender_transition_window[0m
+[2.206s] [ 75%] Built target unittest_joint_limits_aggregator
+[2.225s] [ 77%] [32m[1mLinking CXX executable unittest_trajectory_generator_common[0m
+[2.226s] [ 80%] Built target sequence_capability
+[2.385s] [ 81%] Built target unittest_pilz_industrial_motion_planner
+[2.463s] [ 82%] Built target unittest_trajectory_generator_lin
+[2.475s] [ 83%] Built target unittest_trajectory_generator_ptp
+[2.482s] [ 85%] Built target unittest_trajectory_functions
+[2.560s] [ 87%] Built target unittest_trajectory_generator
+[2.681s] [ 88%] Built target unittest_trajectory_generator_circ
+[2.689s] [ 90%] Built target unittest_pilz_industrial_motion_planner_direct
+[2.712s] [ 91%] Built target unittest_planning_context_loaders
+[2.722s] [ 92%] Built target unittest_planning_context
+[2.835s] [ 93%] Built target unittest_trajectory_generator_common
+[2.943s] [ 96%] Built target unittest_trajectory_blender_transition_window
+[3.235s] [ 98%] Built target unittest_velocity_profile_atrap
+[3.483s] [100%] Built target unittest_get_solver_tip_frame
+[3.495s] Invoked command in '/home/kyy/ws_moveit/build/pilz_industrial_motion_planner' returned '0': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_move_group/lib:/home/kyy/ws_moveit/install/moveit_kinematics/lib:/home/kyy/ws_moveit/install/moveit_ros_planning/lib:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils/lib:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/build/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kyy/ws_moveit/build/pilz_industrial_motion_planner -- -j16 -l16
+[3.497s] Invoking command in '/home/kyy/ws_moveit/build/pilz_industrial_motion_planner': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_move_group/lib:/home/kyy/ws_moveit/install/moveit_kinematics/lib:/home/kyy/ws_moveit/install/moveit_ros_planning/lib:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils/lib:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/build/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/kyy/ws_moveit/build/pilz_industrial_motion_planner
+[3.506s] -- Install configuration: "Release"
+[3.506s] -- Execute custom install script
+[3.506s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/cartesian_limits_parameters.hpp
+[3.517s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/plugins/pilz_industrial_motion_planner_plugin_description.xml
+[3.526s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/plugins/sequence_capability_plugin_description.xml
+[3.537s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/plugins/planning_context_plugin_description.xml
+[3.549s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/joint_limits_copy/joint_limits.h
+[3.559s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/joint_limits_copy/joint_limits.hpp
+[3.569s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/joint_limits_copy/joint_limits_rosparam.h
+[3.576s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/joint_limits_copy/joint_limits_rosparam.hpp
+[3.586s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/capability_names.h
+[3.593s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/capability_names.hpp
+[3.602s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/cartesian_trajectory.h
+[3.612s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/cartesian_trajectory.hpp
+[3.622s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/cartesian_trajectory_point.h
+[3.630s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/cartesian_trajectory_point.hpp
+[3.638s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/command_list_manager.h
+[3.646s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/command_list_manager.hpp
+[3.656s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/joint_limits_aggregator.h
+[3.664s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/joint_limits_aggregator.hpp
+[3.671s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/joint_limits_container.h
+[3.678s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/joint_limits_container.hpp
+[3.686s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/joint_limits_extension.h
+[3.695s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/joint_limits_extension.hpp
+[3.705s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/joint_limits_interface_extension.h
+[3.714s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/joint_limits_interface_extension.hpp
+[3.724s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/joint_limits_validator.h
+[3.734s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/joint_limits_validator.hpp
+[3.742s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/limits_container.h
+[3.753s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/limits_container.hpp
+[3.764s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/move_group_sequence_action.h
+[3.772s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/move_group_sequence_action.hpp
+[3.782s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/move_group_sequence_service.h
+[3.789s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/move_group_sequence_service.hpp
+[3.798s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/path_circle_generator.h
+[3.807s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/path_circle_generator.hpp
+[3.815s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/pilz_industrial_motion_planner.h
+[3.822s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/pilz_industrial_motion_planner.hpp
+[3.831s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/plan_components_builder.h
+[3.838s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/plan_components_builder.hpp
+[3.846s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_base.h
+[3.855s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_base.hpp
+[3.862s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_circ.h
+[3.871s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_circ.hpp
+[3.879s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_lin.h
+[3.887s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_lin.hpp
+[3.894s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_loader.h
+[3.903s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_loader.hpp
+[3.911s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_loader_circ.h
+[3.921s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_loader_circ.hpp
+[3.929s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_loader_lin.h
+[3.937s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_loader_lin.hpp
+[3.947s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_loader_ptp.h
+[3.958s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_loader_ptp.hpp
+[3.967s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_ptp.h
+[3.976s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_context_ptp.hpp
+[3.984s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_exceptions.h
+[3.992s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/planning_exceptions.hpp
+[3.999s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/tip_frame_getter.h
+[4.006s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/tip_frame_getter.hpp
+[4.014s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_blend_request.h
+[4.023s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_blend_request.hpp
+[4.033s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_blend_response.h
+[4.040s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_blend_response.hpp
+[4.048s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_blender.h
+[4.059s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_blender.hpp
+[4.066s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_blender_transition_window.h
+[4.074s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_blender_transition_window.hpp
+[4.081s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_functions.h
+[4.088s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_functions.hpp
+[4.098s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_generation_exceptions.h
+[4.107s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_generation_exceptions.hpp
+[4.118s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_generator.h
+[4.125s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_generator.hpp
+[4.135s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_generator_circ.h
+[4.143s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_generator_circ.hpp
+[4.151s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_generator_lin.h
+[4.158s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_generator_lin.hpp
+[4.169s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_generator_ptp.h
+[4.176s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/trajectory_generator_ptp.hpp
+[4.185s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/velocity_profile_atrap.h
+[4.194s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/include/pilz_industrial_motion_planner/pilz_industrial_motion_planner/velocity_profile_atrap.hpp
+[4.201s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/environment/library_path.sh
+[4.210s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/environment/library_path.dsv
+[4.220s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_pilz_industrial_motion_planner_direct
+[4.230s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_velocity_profile_atrap
+[4.240s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_trajectory_generator
+[4.249s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_trajectory_functions
+[4.260s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_trajectory_blender_transition_window
+[4.267s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_trajectory_generator_common
+[4.277s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_trajectory_generator_circ
+[4.284s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_trajectory_generator_lin
+[4.291s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_trajectory_generator_ptp
+[4.301s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_pilz_industrial_motion_planner
+[4.310s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_joint_limit
+[4.319s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_joint_limits_aggregator
+[4.328s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_joint_limits_container
+[4.337s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_joint_limits_validator
+[4.344s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_planning_context_loaders
+[4.353s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_planning_context
+[4.360s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/pilz_industrial_motion_planner/unittest_get_solver_tip_frame
+[4.368s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/config/unittest_joint_limit_config.yaml
+[4.377s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/config/unittest_joint_limits_aggregator.yaml
+[4.387s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/config/unittest_trajectory_blender_transition_window.yaml
+[4.394s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/config/unittest_trajectory_functions.yaml
+[4.404s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/config/unittest_trajectory_generator_circ.yaml
+[4.413s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/config/unittest_trajectory_generator_common.yaml
+[4.423s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/config/unittest_trajectory_generator_lin.yaml
+[4.431s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/config/unittest_trajectory_generator_ptp.yaml
+[4.441s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/launch/common_parameters.py
+[4.450s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/launch/unittest_cartesian_limits_aggregator.test.py
+[4.457s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/launch/unittest_joint_limit.test.py
+[4.465s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/launch/unittest_joint_limits_aggregator.test.py
+[4.475s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/launch/unittest_pilz_industrial_motion_planner.test.py
+[4.485s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/launch/unittest_planning_context.test.py
+[4.493s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/launch/unittest_planning_context_loaders.test.py
+[4.502s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/launch/unittest_trajectory_blender_transition_window.test.py
+[4.511s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/launch/unittest_trajectory_functions.test.py
+[4.521s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/launch/unittest_trajectory_generator_circ.test.py
+[4.527s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/launch/unittest_trajectory_generator_common.test.py
+[4.536s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/launch/unittest_trajectory_generator_lin.test.py
+[4.546s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/launch/unittest_trajectory_generator_ptp.test.py
+[4.554s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/test_data/concept_testdata.odp
+[4.564s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/test_data/concept_testdata.png
+[4.574s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/test_data/frankaemika_panda/testdata_sequence.xml
+[4.583s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/test_data/prbt/testdata_deprecated.xml
+[4.590s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/test_data/prbt/testdata_sequence.xml
+[4.596s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/test_data/prbt/testdata_with_gripper.xml
+[4.603s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/test_data/testpoints.py
+[4.610s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/ament_index/resource_index/package_run_dependencies/pilz_industrial_motion_planner
+[4.617s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/ament_index/resource_index/parent_prefix_path/pilz_industrial_motion_planner
+[4.624s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/environment/ament_prefix_path.sh
+[4.632s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/environment/ament_prefix_path.dsv
+[4.639s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/environment/path.sh
+[4.646s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/environment/path.dsv
+[4.654s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/local_setup.bash
+[4.663s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/local_setup.sh
+[4.673s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/local_setup.zsh
+[4.682s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/local_setup.dsv
+[4.690s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/package.dsv
+[4.696s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/ament_index/resource_index/packages/pilz_industrial_motion_planner
+[4.706s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/ament_index/resource_index/moveit_core__pluginlib__plugin/pilz_industrial_motion_planner
+[4.715s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/ament_index/resource_index/moveit_ros_move_group__pluginlib__plugin/pilz_industrial_motion_planner
+[4.724s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/ament_index/resource_index/pilz_industrial_motion_planner__pluginlib__plugin/pilz_industrial_motion_planner
+[4.731s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.740s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.747s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/cmake/ament_cmake_export_targets-extras.cmake
+[4.757s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/cmake/pilz_industrial_motion_plannerConfig.cmake
+[4.764s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/cmake/pilz_industrial_motion_plannerConfig-version.cmake
+[4.773s] -- Symlinking: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/package.xml
+[4.783s] -- Up-to-date: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/libpilz_industrial_motion_planner.so
+[4.784s] -- Up-to-date: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/libjoint_limits_common.so
+[4.784s] -- Up-to-date: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/libplanning_context_loader_base.so
+[4.784s] -- Up-to-date: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/libplanning_context_loader_ptp.so
+[4.785s] -- Up-to-date: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/libplanning_context_loader_lin.so
+[4.785s] -- Up-to-date: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/libplanning_context_loader_circ.so
+[4.786s] -- Up-to-date: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/libcommand_list_manager.so
+[4.786s] -- Up-to-date: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/libsequence_capability.so
+[4.787s] -- Up-to-date: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib/libtrajectory_generation_common.so
+[4.787s] -- Up-to-date: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/cmake/pilz_industrial_motion_plannerTargetsExport.cmake
+[4.787s] -- Up-to-date: /home/kyy/ws_moveit/install/pilz_industrial_motion_planner/share/pilz_industrial_motion_planner/cmake/pilz_industrial_motion_plannerTargetsExport-release.cmake
+[4.790s] Invoked command in '/home/kyy/ws_moveit/build/pilz_industrial_motion_planner' returned '0': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_move_group/lib:/home/kyy/ws_moveit/install/moveit_kinematics/lib:/home/kyy/ws_moveit/install/moveit_ros_planning/lib:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils/lib:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/build/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/kyy/ws_moveit/build/pilz_industrial_motion_planner

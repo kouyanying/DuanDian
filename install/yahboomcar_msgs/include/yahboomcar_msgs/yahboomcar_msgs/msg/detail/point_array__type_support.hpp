@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/yahboomcar_msgs/rosidl_generator_cpp/yahboomcar_msgs/msg/detail/point_array__type_support.hpp

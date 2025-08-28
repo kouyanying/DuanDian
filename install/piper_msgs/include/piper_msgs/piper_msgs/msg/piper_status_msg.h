@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/piper_msgs/rosidl_generator_c/piper_msgs/msg/piper_status_msg.h

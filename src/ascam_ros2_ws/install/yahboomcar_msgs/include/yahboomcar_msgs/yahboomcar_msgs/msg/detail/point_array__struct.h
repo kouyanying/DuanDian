@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs/rosidl_generator_c/yahboomcar_msgs/msg/detail/point_array__struct.h

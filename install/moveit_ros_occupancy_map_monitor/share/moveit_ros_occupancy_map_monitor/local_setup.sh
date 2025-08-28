@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_ros_occupancy_map_monitor/ament_cmake_environment_hooks/local_setup.sh

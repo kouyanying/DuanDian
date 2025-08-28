@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/pilz_industrial_motion_planner/ament_cmake_environment_hooks/local_setup.bash

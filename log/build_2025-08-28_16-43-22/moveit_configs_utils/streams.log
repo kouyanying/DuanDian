@@ -1,0 +1,44 @@
+[1.081s] Invoking command in '/home/kyy/ws_moveit/build/moveit_configs_utils': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kyy/ws_moveit/build/moveit_configs_utils/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/kyy/ws_moveit/build/moveit_configs_utils/build
+[1.422s] running develop
+[1.677s] Removing /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit-configs-utils.egg-link (link to .)
+[2.089s] Invoked command in '/home/kyy/ws_moveit/build/moveit_configs_utils' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kyy/ws_moveit/build/moveit_configs_utils/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/kyy/ws_moveit/build/moveit_configs_utils/build
+[2.090s] Invoking command in '/home/kyy/ws_moveit/src/moveit2/moveit_configs_utils': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kyy/ws_moveit/build/moveit_configs_utils/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/moveit_configs_utils build --build-base /home/kyy/ws_moveit/build/moveit_configs_utils/build install --record /home/kyy/ws_moveit/build/moveit_configs_utils/install.log --single-version-externally-managed install_data --force
+[2.543s] running egg_info
+[2.544s] writing ../../../build/moveit_configs_utils/moveit_configs_utils.egg-info/PKG-INFO
+[2.545s] writing dependency_links to ../../../build/moveit_configs_utils/moveit_configs_utils.egg-info/dependency_links.txt
+[2.545s] writing entry points to ../../../build/moveit_configs_utils/moveit_configs_utils.egg-info/entry_points.txt
+[2.545s] writing requirements to ../../../build/moveit_configs_utils/moveit_configs_utils.egg-info/requires.txt
+[2.545s] writing top-level names to ../../../build/moveit_configs_utils/moveit_configs_utils.egg-info/top_level.txt
+[2.550s] reading manifest file '../../../build/moveit_configs_utils/moveit_configs_utils.egg-info/SOURCES.txt'
+[2.550s] writing manifest file '../../../build/moveit_configs_utils/moveit_configs_utils.egg-info/SOURCES.txt'
+[2.550s] running build
+[2.550s] running build_py
+[2.551s] running install
+[2.551s] running install_lib
+[2.553s] creating /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils
+[2.553s] copying /home/kyy/ws_moveit/build/moveit_configs_utils/build/lib/moveit_configs_utils/moveit_configs_builder.py -> /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils
+[2.557s] copying /home/kyy/ws_moveit/build/moveit_configs_utils/build/lib/moveit_configs_utils/__init__.py -> /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils
+[2.557s] copying /home/kyy/ws_moveit/build/moveit_configs_utils/build/lib/moveit_configs_utils/launch_utils.py -> /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils
+[2.558s] copying /home/kyy/ws_moveit/build/moveit_configs_utils/build/lib/moveit_configs_utils/launches.py -> /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils
+[2.558s] creating /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils/substitutions
+[2.558s] copying /home/kyy/ws_moveit/build/moveit_configs_utils/build/lib/moveit_configs_utils/substitutions/__init__.py -> /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils/substitutions
+[2.558s] copying /home/kyy/ws_moveit/build/moveit_configs_utils/build/lib/moveit_configs_utils/substitutions/xacro.py -> /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils/substitutions
+[2.559s] byte-compiling /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils/moveit_configs_builder.py to moveit_configs_builder.cpython-310.pyc
+[2.565s] byte-compiling /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils/__init__.py to __init__.cpython-310.pyc
+[2.566s] byte-compiling /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils/launch_utils.py to launch_utils.cpython-310.pyc
+[2.566s] byte-compiling /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils/launches.py to launches.cpython-310.pyc
+[2.567s] byte-compiling /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils/substitutions/__init__.py to __init__.cpython-310.pyc
+[2.573s] byte-compiling /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils/substitutions/xacro.py to xacro.cpython-310.pyc
+[2.573s] running install_data
+[2.573s] copying resource/moveit_configs_utils -> /home/kyy/ws_moveit/install/moveit_configs_utils/share/ament_index/resource_index/packages
+[2.573s] copying package.xml -> /home/kyy/ws_moveit/install/moveit_configs_utils/share/moveit_configs_utils
+[2.573s] copying default_configs/pilz_industrial_motion_planner_planning.yaml -> /home/kyy/ws_moveit/install/moveit_configs_utils/share/moveit_configs_utils/default_configs
+[2.576s] copying default_configs/ompl_defaults.yaml -> /home/kyy/ws_moveit/install/moveit_configs_utils/share/moveit_configs_utils/default_configs
+[2.576s] copying default_configs/stomp_planning.yaml -> /home/kyy/ws_moveit/install/moveit_configs_utils/share/moveit_configs_utils/default_configs
+[2.576s] copying default_configs/chomp_planning.yaml -> /home/kyy/ws_moveit/install/moveit_configs_utils/share/moveit_configs_utils/default_configs
+[2.576s] copying default_configs/ompl_planning.yaml -> /home/kyy/ws_moveit/install/moveit_configs_utils/share/moveit_configs_utils/default_configs
+[2.577s] running install_egg_info
+[2.580s] Copying ../../../build/moveit_configs_utils/moveit_configs_utils.egg-info to /home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages/moveit_configs_utils-2.14.0-py3.10.egg-info
+[2.581s] running install_scripts
+[2.619s] writing list of installed files to '/home/kyy/ws_moveit/build/moveit_configs_utils/install.log'
+[2.793s] Invoked command in '/home/kyy/ws_moveit/src/moveit2/moveit_configs_utils' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kyy/ws_moveit/build/moveit_configs_utils/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/moveit_configs_utils build --build-base /home/kyy/ws_moveit/build/moveit_configs_utils/build install --record /home/kyy/ws_moveit/build/moveit_configs_utils/install.log --single-version-externally-managed install_data --force

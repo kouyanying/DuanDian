@@ -1,0 +1,21 @@
+[1.355s] Invoking command in '/home/kyy/ws_moveit/build/yahboomcar_astra': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kyy/ws_moveit/build/yahboomcar_astra/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/yahboomcar_astra/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/build/yahboomcar_astra/build --no-deps symlink_data --force
+[1.637s] running develop
+[1.767s] running egg_info
+[1.767s] writing yahboomcar_astra.egg-info/PKG-INFO
+[1.767s] writing dependency_links to yahboomcar_astra.egg-info/dependency_links.txt
+[1.767s] writing entry points to yahboomcar_astra.egg-info/entry_points.txt
+[1.767s] writing requirements to yahboomcar_astra.egg-info/requires.txt
+[1.767s] writing top-level names to yahboomcar_astra.egg-info/top_level.txt
+[1.768s] reading manifest file 'yahboomcar_astra.egg-info/SOURCES.txt'
+[1.768s] writing manifest file 'yahboomcar_astra.egg-info/SOURCES.txt'
+[1.770s] running build_ext
+[1.770s] Creating /home/kyy/ws_moveit/install/yahboomcar_astra/lib/python3.10/site-packages/yahboomcar-astra.egg-link (link to .)
+[1.770s] Installing colorHSV script to /home/kyy/ws_moveit/install/yahboomcar_astra/lib/yahboomcar_astra
+[1.770s] Installing colorTracker script to /home/kyy/ws_moveit/install/yahboomcar_astra/lib/yahboomcar_astra
+[1.770s] Installing color_depth_tracker script to /home/kyy/ws_moveit/install/yahboomcar_astra/lib/yahboomcar_astra
+[1.770s] 
+[1.770s] Installed /home/kyy/ws_moveit/build/yahboomcar_astra
+[1.770s] running symlink_data
+[1.770s] symbolically linking /home/kyy/ws_moveit/build/yahboomcar_astra/resource/yahboomcar_astra -> /home/kyy/ws_moveit/install/yahboomcar_astra/share/ament_index/resource_index/packages
+[1.771s] symbolically linking /home/kyy/ws_moveit/build/yahboomcar_astra/package.xml -> /home/kyy/ws_moveit/install/yahboomcar_astra/share/yahboomcar_astra
+[1.802s] Invoked command in '/home/kyy/ws_moveit/build/yahboomcar_astra' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kyy/ws_moveit/build/yahboomcar_astra/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/yahboomcar_astra/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/build/yahboomcar_astra/build --no-deps symlink_data --force

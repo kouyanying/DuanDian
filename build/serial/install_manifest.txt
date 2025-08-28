@@ -1,0 +1,3 @@
+/home/kyy/ws_moveit/install/serial/lib/libserial.a
+/home/kyy/ws_moveit/install/serial/share/serial/cmake/export_serialExport.cmake
+/home/kyy/ws_moveit/install/serial/share/serial/cmake/export_serialExport-release.cmake

@@ -1,0 +1,36 @@
+[0.944s] Invoking command in '/home/kyy/ws_moveit/build/piper': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kyy/ws_moveit/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/kyy/ws_moveit/build/piper/build
+[1.299s] running develop
+[1.565s] Removing /home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages/piper.egg-link (link to .)
+[2.049s] Invoked command in '/home/kyy/ws_moveit/build/piper' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kyy/ws_moveit/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/kyy/ws_moveit/build/piper/build
+[2.049s] Invoking command in '/home/kyy/ws_moveit/src/piper_ros/src/piper': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kyy/ws_moveit/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/piper build --build-base /home/kyy/ws_moveit/build/piper/build install --record /home/kyy/ws_moveit/build/piper/install.log --single-version-externally-managed install_data --force
+[2.465s] running egg_info
+[2.466s] writing ../../../../build/piper/piper.egg-info/PKG-INFO
+[2.466s] writing dependency_links to ../../../../build/piper/piper.egg-info/dependency_links.txt
+[2.466s] writing entry points to ../../../../build/piper/piper.egg-info/entry_points.txt
+[2.467s] writing requirements to ../../../../build/piper/piper.egg-info/requires.txt
+[2.467s] writing top-level names to ../../../../build/piper/piper.egg-info/top_level.txt
+[2.469s] reading manifest file '../../../../build/piper/piper.egg-info/SOURCES.txt'
+[2.469s] adding license file 'LICENSE'
+[2.470s] writing manifest file '../../../../build/piper/piper.egg-info/SOURCES.txt'
+[2.472s] running build
+[2.472s] running build_py
+[2.472s] running install
+[2.472s] running install_lib
+[2.472s] creating /home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages/piper
+[2.473s] copying /home/kyy/ws_moveit/build/piper/build/lib/piper/piper_ctrl_single_node.py -> /home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages/piper
+[2.473s] copying /home/kyy/ws_moveit/build/piper/build/lib/piper/__init__.py -> /home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages/piper
+[2.474s] byte-compiling /home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages/piper/piper_ctrl_single_node.py to piper_ctrl_single_node.cpython-310.pyc
+[2.477s] byte-compiling /home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages/piper/__init__.py to __init__.cpython-310.pyc
+[2.477s] running install_data
+[2.478s] copying resource/piper -> /home/kyy/ws_moveit/install/piper/share/ament_index/resource_index/packages
+[2.478s] copying package.xml -> /home/kyy/ws_moveit/install/piper/share/piper
+[2.478s] copying launch/start_single_piper.launch.py -> /home/kyy/ws_moveit/install/piper/share/piper/launch
+[2.478s] copying launch/start_single_piper_rviz.launch.py -> /home/kyy/ws_moveit/install/piper/share/piper/launch
+[2.480s] running install_egg_info
+[2.481s] Copying ../../../../build/piper/piper.egg-info to /home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages/piper-0.0.0-py3.10.egg-info
+[2.483s] running install_scripts
+[2.508s] Installing piper_ms_ctrl script to /home/kyy/ws_moveit/install/piper/lib/piper
+[2.512s] Installing piper_read_master script to /home/kyy/ws_moveit/install/piper/lib/piper
+[2.513s] Installing piper_single_ctrl script to /home/kyy/ws_moveit/install/piper/lib/piper
+[2.513s] writing list of installed files to '/home/kyy/ws_moveit/build/piper/install.log'
+[2.758s] Invoked command in '/home/kyy/ws_moveit/src/piper_ros/src/piper' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kyy/ws_moveit/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/piper build --build-base /home/kyy/ws_moveit/build/piper/build install --record /home/kyy/ws_moveit/build/piper/install.log --single-version-externally-managed install_data --force

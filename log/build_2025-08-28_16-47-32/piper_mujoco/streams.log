@@ -1,0 +1,23 @@
+[0.096s] Invoking command in '/home/kyy/ws_moveit/build/piper_mujoco': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/piper_mujoco -- -j16 -l16
+[0.356s] Invoked command in '/home/kyy/ws_moveit/build/piper_mujoco' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/piper_mujoco -- -j16 -l16
+[0.361s] Invoking command in '/home/kyy/ws_moveit/build/piper_mujoco': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/piper_mujoco
+[0.406s] -- Install configuration: "Release"
+[0.407s] -- Execute custom install script
+[0.407s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/lib/piper_mujoco/piper_mujoco_ctrl.py
+[0.407s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/lib/piper_mujoco/piper_no_gripper_mujoco_ctrl.py
+[0.407s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/ament_index/resource_index/package_run_dependencies/piper_mujoco
+[0.408s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/ament_index/resource_index/parent_prefix_path/piper_mujoco
+[0.408s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/piper_mujoco/environment/ament_prefix_path.sh
+[0.408s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/piper_mujoco/environment/ament_prefix_path.dsv
+[0.408s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/piper_mujoco/environment/path.sh
+[0.408s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/piper_mujoco/environment/path.dsv
+[0.408s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/piper_mujoco/local_setup.bash
+[0.408s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/piper_mujoco/local_setup.sh
+[0.408s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/piper_mujoco/local_setup.zsh
+[0.408s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/piper_mujoco/local_setup.dsv
+[0.408s] -- Symlinking: /home/kyy/ws_moveit/install/piper_mujoco/share/piper_mujoco/package.dsv
+[0.409s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/ament_index/resource_index/packages/piper_mujoco
+[0.409s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/piper_mujoco/cmake/piper_mujocoConfig.cmake
+[0.409s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/piper_mujoco/cmake/piper_mujocoConfig-version.cmake
+[0.409s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/piper_mujoco/share/piper_mujoco/package.xml
+[0.489s] Invoked command in '/home/kyy/ws_moveit/build/piper_mujoco' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/piper_mujoco

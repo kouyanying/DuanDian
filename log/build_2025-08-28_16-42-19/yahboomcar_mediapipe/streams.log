@@ -1,0 +1,28 @@
+[1.256s] Invoking command in '/home/kyy/ws_moveit/build/yahboomcar_mediapipe': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kyy/ws_moveit/build/yahboomcar_mediapipe/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build --no-deps symlink_data --force
+[1.459s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[1.459s]   warnings.warn(
+[1.480s] running develop
+[1.617s] running egg_info
+[1.618s] writing yahboomcar_mediapipe.egg-info/PKG-INFO
+[1.618s] writing dependency_links to yahboomcar_mediapipe.egg-info/dependency_links.txt
+[1.618s] writing entry points to yahboomcar_mediapipe.egg-info/entry_points.txt
+[1.618s] writing requirements to yahboomcar_mediapipe.egg-info/requires.txt
+[1.618s] writing top-level names to yahboomcar_mediapipe.egg-info/top_level.txt
+[1.619s] reading manifest file 'yahboomcar_mediapipe.egg-info/SOURCES.txt'
+[1.620s] writing manifest file 'yahboomcar_mediapipe.egg-info/SOURCES.txt'
+[1.621s] running build_ext
+[1.621s] Creating /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar-mediapipe.egg-link (link to .)
+[1.622s] Installing 01_HandDetector script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.622s] Installing 02_PoseDetector script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.622s] Installing 03_Holistic script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.622s] Installing 04_FaceMesh script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.622s] Installing 05_FaceEyeDetection script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.622s] Installing test_msg script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.622s] 
+[1.622s] Installed /home/kyy/ws_moveit/build/yahboomcar_mediapipe
+[1.622s] running symlink_data
+[1.623s] symbolically linking /home/kyy/ws_moveit/build/yahboomcar_mediapipe/resource/yahboomcar_mediapipe -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/share/ament_index/resource_index/packages
+[1.623s] symbolically linking /home/kyy/ws_moveit/build/yahboomcar_mediapipe/package.xml -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe
+[1.623s] symbolically linking /home/kyy/ws_moveit/build/yahboomcar_mediapipe/rviz/mediapipe_points.rviz -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/rviz
+[1.623s] symbolically linking /home/kyy/ws_moveit/build/yahboomcar_mediapipe/launch/mediapipe_points.launch.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/launch
+[1.648s] Invoked command in '/home/kyy/ws_moveit/build/yahboomcar_mediapipe' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/kyy/ws_moveit/build/yahboomcar_mediapipe/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build --no-deps symlink_data --force

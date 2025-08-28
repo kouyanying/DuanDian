@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_resources_prbt_support/ament_cmake_environment_hooks/local_setup.bash

@@ -1,0 +1,221 @@
+[35m[1mConsolidate compiler generated dependencies of target robot_model_and_robot_state_tutorial[0m
+[35m[1mConsolidate compiler generated dependencies of target planning_scene_tutorial[0m
+[  7%] [32mBuilding CXX object doc/examples/collision_environments/CMakeFiles/collision_scene_example.dir/src/collision_scene_example.cpp.o[0m
+[  7%] [32mBuilding CXX object doc/how_to_guides/pilz_industrial_motion_planner/CMakeFiles/pilz_mtc.dir/src/pilz_mtc.cpp.o[0m
+[  7%] [32mBuilding CXX object doc/examples/planning_scene_ros_api/CMakeFiles/planning_scene_ros_api_tutorial.dir/src/planning_scene_ros_api_tutorial.cpp.o[0m
+[  9%] [32mBuilding CXX object doc/examples/realtime_servo/CMakeFiles/pose_tracking_tutorial.dir/src/pose_tracking_tutorial.cpp.o[0m
+[ 11%] [32mBuilding CXX object doc/examples/motion_planning_api/CMakeFiles/motion_planning_api_tutorial.dir/src/motion_planning_api_tutorial.cpp.o[0m
+[ 14%] [32mBuilding CXX object doc/examples/move_group_interface/CMakeFiles/move_group_interface_tutorial.dir/src/move_group_interface_tutorial.cpp.o[0m
+[ 16%] [32mBuilding CXX object doc/examples/moveit_cpp/CMakeFiles/moveit_cpp_tutorial.dir/src/moveit_cpp_tutorial.cpp.o[0m
+[ 19%] [32mBuilding CXX object doc/examples/motion_planning_pipeline/CMakeFiles/motion_planning_pipeline_tutorial.dir/src/motion_planning_pipeline_tutorial.cpp.o[0m
+[ 21%] [32mBuilding CXX object doc/how_to_guides/pilz_industrial_motion_planner/CMakeFiles/pilz_move_group.dir/src/pilz_move_group.cpp.o[0m
+[ 23%] [32m[1mLinking CXX executable planning_scene_tutorial[0m
+[ 26%] [32m[1mLinking CXX executable robot_model_and_robot_state_tutorial[0m
+[ 28%] [32mBuilding CXX object doc/how_to_guides/parallel_planning/CMakeFiles/parallel_planning_example.dir/src/parallel_planning_main.cpp.o[0m
+[ 30%] [32mBuilding CXX object doc/how_to_guides/using_ompl_constrained_planning/CMakeFiles/ompl_constrained_planning.dir/src/ompl_constrained_planning_tutorial.cpp.o[0m
+[ 33%] [32mBuilding CXX object doc/how_to_guides/kinematics_cost_function/CMakeFiles/kinematics_cost_function_tutorial.dir/src/kinematics_cost_function_tutorial.cpp.o[0m
+[ 35%] [32mBuilding CXX object doc/how_to_guides/trajectory_cache/CMakeFiles/trajectory_cache_demo.dir/src/trajectory_cache_demo.cpp.o[0m
+[ 38%] [32mBuilding CXX object doc/how_to_guides/pilz_industrial_motion_planner/CMakeFiles/pilz_sequence.dir/src/pilz_sequence.cpp.o[0m
+[ 40%] Built target robot_model_and_robot_state_tutorial
+[ 42%] [32mBuilding CXX object doc/tutorials/pick_and_place_with_moveit_task_constructor/CMakeFiles/mtc_tutorial.dir/src/mtc_node.cpp.o[0m
+[ 45%] Built target planning_scene_tutorial
+[35m[1mConsolidate compiler generated dependencies of target minimal_mtc_tutorial[0m
+[ 47%] [32mBuilding CXX object doc/tutorials/pick_and_place_with_moveit_task_constructor/CMakeFiles/minimal_mtc_tutorial.dir/src/minimal.cpp.o[0m
+[ 50%] [32m[1mLinking CXX executable collision_scene_example[0m
+[ 50%] Built target collision_scene_example
+[35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[ 54%] Built target gtest_main
+[35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[ 59%] Built target gtest
+[35m[1mConsolidate compiler generated dependencies of target bringup_test[0m
+[ 61%] [32mBuilding CXX object doc/tutorials/quickstart_in_rviz/CMakeFiles/bringup_test.dir/test/bringup_test.cpp.o[0m
+[ 64%] [32m[1mLinking CXX executable planning_scene_ros_api_tutorial[0m
+[ 66%] [32m[1mLinking CXX executable pilz_mtc[0m
+[ 69%] [32m[1mLinking CXX executable kinematics_cost_function_tutorial[0m
+[ 71%] [32m[1mLinking CXX executable ompl_constrained_planning[0m
+[ 73%] [32m[1mLinking CXX executable minimal_mtc_tutorial[0m
+[ 73%] Built target planning_scene_ros_api_tutorial
+[ 76%] [32m[1mLinking CXX executable pilz_move_group[0m
+[ 76%] Built target pilz_mtc
+[ 78%] [32m[1mLinking CXX executable moveit_cpp_tutorial[0m
+[ 78%] Built target ompl_constrained_planning
+[ 78%] Built target kinematics_cost_function_tutorial
+[ 78%] Built target minimal_mtc_tutorial
+[ 78%] Built target pilz_move_group
+[ 80%] [32m[1mLinking CXX executable move_group_interface_tutorial[0m
+[ 80%] Built target moveit_cpp_tutorial
+[ 80%] Built target move_group_interface_tutorial
+[ 83%] [32m[1mLinking CXX executable mtc_tutorial[0m
+[ 85%] [32m[1mLinking CXX executable trajectory_cache_demo[0m
+[ 85%] Built target mtc_tutorial
+[ 85%] Built target trajectory_cache_demo
+[ 88%] [32m[1mLinking CXX executable pilz_sequence[0m
+[ 88%] Built target pilz_sequence
+[ 90%] [32m[1mLinking CXX executable parallel_planning_example[0m
+[ 90%] Built target parallel_planning_example
+[ 92%] [32m[1mLinking CXX executable bringup_test[0m
+[ 92%] Built target bringup_test
+[ 95%] [32m[1mLinking CXX executable pose_tracking_tutorial[0m
+[ 97%] [32m[1mLinking CXX executable motion_planning_api_tutorial[0m
+[ 97%] Built target pose_tracking_tutorial
+[ 97%] Built target motion_planning_api_tutorial
+[100%] [32m[1mLinking CXX executable motion_planning_pipeline_tutorial[0m
+[100%] Built target motion_planning_pipeline_tutorial
+-- Install configuration: "Release"
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/collision_scene_example
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/collision_scene_example" to ""
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/urdf
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/urdf/realsense_d435
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/urdf/realsense_d435/macros.xacro
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/urdf/realsense_d435/camera.urdf.xacro
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/depth_camera_environment.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/perception_pipeline_demo.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/meshes
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/meshes/d435.dae
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/sensors_3d.yaml
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/worlds
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/worlds/perception_pipeline_demo.world
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/rviz2
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/rviz2/depth_camera_environment.rviz
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/jupyter_notebook_prototyping.yaml
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/jupyter_notebook_prototyping.rviz
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/jupyter_notebook_prototyping.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/src
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/src/moveit_notebook_tutorial.ipynb
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/motion_planning_api_tutorial
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/motion_planning_api_tutorial" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/motion_planning_api_tutorial.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/motion_planning_pipeline_tutorial
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/motion_planning_pipeline_tutorial" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/motion_planning_pipeline_tutorial.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/motion_planning_python_api_tutorial.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/motion_planning_python_api_planning_scene.py
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/motion_planning_python_api_tutorial.yaml
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/motion_planning_python_api_tutorial.rviz
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/motion_planning_python_api_tutorial.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/move_group_interface_tutorial
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/move_group_interface_tutorial" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/move_group.rviz
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/move_group_interface_tutorial.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/move_group.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/moveit_cpp_tutorial
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/moveit_cpp_tutorial" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/moveit_cpp_tutorial.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/moveit_cpp_tutorial.rviz
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/moveit_cpp.yaml
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/planning_scene_tutorial
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/planning_scene_tutorial" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/planning_scene_tutorial.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/planning_scene_ros_api_tutorial
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/planning_scene_ros_api_tutorial" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/planning_scene_ros_api_tutorial.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/pose_tracking_tutorial
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/pose_tracking_tutorial" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/pose_tracking_tutorial.launch.py
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/demo_rviz_config.rviz
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/panda_simulated_config.yaml
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/robot_model_and_robot_state_tutorial
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/robot_model_and_robot_state_tutorial" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/robot_model_and_robot_state_tutorial.launch.py
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/run_benchmarks.launch.py
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/benchmarking_moveit_cpp.yaml
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/benchmarks.yaml
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/python.sh
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/isaac_moveit.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/isaac_demo.launch.py
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/panda_moveit_config.rviz
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/kinematics_cost_function_tutorial
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/kinematics_cost_function_tutorial" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/kinematics_cost_function_tutorial.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/parallel_planning_example
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/parallel_planning_example" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/parallel_planning_example.launch.py
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/parallel_planning_moveit_cpp.yaml
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/parallel_planning_config.rviz
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/panda_test_db.sqlite
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/chomp_demo.launch.py
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/moveit_chomp.rviz
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/persistent_scenes_demo.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/pilz_move_group
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/pilz_move_group" to ""
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/pilz_mtc
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/pilz_mtc" to ""
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/pilz_sequence
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/pilz_sequence" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/pilz_moveit.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/pilz_mtc.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/trajectory_cache_demo
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/trajectory_cache_demo" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/trajectory_cache_demo.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/trajectory_cache_move_group.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/trajectory_cache.rviz
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/trajectory_cache_joint_limits.yaml
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/ompl_constrained_planning
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/ompl_constrained_planning" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/ompl_constrained_planning.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/ompl_constrained_planning.rviz
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/mtc_tutorial
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/mtc_tutorial" to ""
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/minimal_mtc_tutorial
+-- Set runtime path of "/home/kyy/ws_moveit/install/moveit2_tutorials/lib/moveit2_tutorials/minimal_mtc_tutorial" to ""
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/mtc.rviz
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/mtc_demo.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/pick_place_demo.launch.py
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/mtc_demo_minimal.launch.py
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/kinova_moveit_config_demo_empty.rviz
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/kinova_moveit_config_demo.rviz
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/kinova_hello_moveit.rviz
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/demo.launch.py
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/launch/demo_pick_ik.launch.py
+-- Up-to-date: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/config/kinematics_pick_ik.yaml
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/ament_index/resource_index/package_run_dependencies/moveit2_tutorials
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/ament_index/resource_index/parent_prefix_path/moveit2_tutorials
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/environment/ament_prefix_path.sh
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/environment/ament_prefix_path.dsv
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/environment/path.sh
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/environment/path.dsv
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/local_setup.bash
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/local_setup.sh
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/local_setup.zsh
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/local_setup.dsv
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/package.dsv
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/ament_index/resource_index/packages/moveit2_tutorials
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/cmake/moveit2_tutorialsConfig.cmake
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/cmake/moveit2_tutorialsConfig-version.cmake
+-- Installing: /home/kyy/ws_moveit/install/moveit2_tutorials/share/moveit2_tutorials/package.xml

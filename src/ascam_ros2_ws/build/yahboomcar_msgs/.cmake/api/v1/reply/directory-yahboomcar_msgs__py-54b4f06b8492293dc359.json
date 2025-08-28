@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "yahboomcar_msgs__py",
+		"source" : "/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_msgs/yahboomcar_msgs__py"
+	}
+}

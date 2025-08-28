@@ -1,0 +1,90 @@
+[0.027s] Invoking command in '/home/kyy/ws_moveit/build/moveit_ros_visualization': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_planning_interface:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_ros_warehouse:/home/kyy/ws_moveit/install/moveit_ros_robot_interaction:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/moveit_simple_controller_manager:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_planning_interface:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_ros_warehouse:/home/kyy/ws_moveit/install/moveit_ros_robot_interaction:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/moveit_simple_controller_manager:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_planning_interface/lib:/home/kyy/ws_moveit/install/moveit_ros_move_group/lib:/home/kyy/ws_moveit/install/moveit_ros_warehouse/lib:/home/kyy/ws_moveit/install/moveit_ros_robot_interaction/lib:/home/kyy/ws_moveit/install/moveit_kinematics/lib:/home/kyy/ws_moveit/install/moveit_ros_planning/lib:/home/kyy/ws_moveit/install/moveit_simple_controller_manager/lib:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/kyy/ws_moveit/src/moveit2/moveit_ros/visualization -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/install/moveit_ros_visualization
+[0.035s] -- Found moveit_common: 2.14.0 (/home/kyy/ws_moveit/install/moveit_common/share/moveit_common/cmake)
+[0.035s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.132s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.187s] -- Found class_loader: 2.2.0 (/opt/ros/humble/share/class_loader/cmake)
+[0.197s] -- Found geometric_shapes: 2.3.2 (/opt/ros/humble/share/geometric_shapes/cmake)
+[0.201s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[0.213s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.214s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.218s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.224s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.230s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.271s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.272s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.356s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.409s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[0.450s] -- Found interactive_markers: 2.3.2 (/opt/ros/humble/share/interactive_markers/cmake)
+[0.454s] -- Found moveit_ros_planning: 2.14.0 (/home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/cmake)
+[0.463s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[0.467s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.471s] -- Found rclcpp_lifecycle: 16.0.14 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[0.489s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[0.505s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.645s] -- Found moveit_ros_planning_interface: 2.14.0 (/home/kyy/ws_moveit/install/moveit_ros_planning_interface/share/moveit_ros_planning_interface/cmake)
+[0.649s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[0.657s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[0.669s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[0.683s] -- Found moveit_ros_robot_interaction: 2.14.0 (/home/kyy/ws_moveit/install/moveit_ros_robot_interaction/share/moveit_ros_robot_interaction/cmake)
+[0.688s] -- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)
+[0.688s] -- Found rviz2: 11.2.19 (/opt/ros/humble/share/rviz2/cmake)
+[0.689s] -- Found rviz_common: 11.2.19 (/opt/ros/humble/share/rviz_common/cmake)
+[0.695s] -- Setting assimp_DIR to: '/opt/ros/humble/share/rviz_assimp_vendor/cmake/../../../opt/rviz_assimp_vendor/lib/cmake/assimp-4.1'
+[0.699s] -- Setting OGRE_DIR to: '/opt/ros/humble/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[0.700s] -- Found OGRE
+[0.700s] --   static     : OFF
+[0.700s] --   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[0.700s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[0.700s] --   media      : /opt/ros/humble/opt/rviz_ogre_vendor/share/OGRE/Media
+[0.700s] -- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[0.700s] -- OGRE_LIBRARY_DIRS: /opt/ros/humble/opt/rviz_ogre_vendor/lib
+[0.700s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[0.700s] -- OGRE_PLUGIN_DIR: /opt/ros/humble/opt/rviz_ogre_vendor/lib/OGRE
+[0.700s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[0.700s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[0.700s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[0.700s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[0.701s] -- Could not find freeimage library
+[0.743s] -- Found rviz_default_plugins: 11.2.19 (/opt/ros/humble/share/rviz_default_plugins/cmake)
+[0.784s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread date_time system filesystem 
+[0.839s] -- Configuring done
+[1.078s] -- Generating done
+[1.116s] -- Build files have been written to: /home/kyy/ws_moveit/build/moveit_ros_visualization
+[1.141s] Invoked command in '/home/kyy/ws_moveit/build/moveit_ros_visualization' returned '0': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_planning_interface:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_ros_warehouse:/home/kyy/ws_moveit/install/moveit_ros_robot_interaction:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/moveit_simple_controller_manager:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_planning_interface:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_ros_warehouse:/home/kyy/ws_moveit/install/moveit_ros_robot_interaction:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/moveit_simple_controller_manager:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_planning_interface/lib:/home/kyy/ws_moveit/install/moveit_ros_move_group/lib:/home/kyy/ws_moveit/install/moveit_ros_warehouse/lib:/home/kyy/ws_moveit/install/moveit_ros_robot_interaction/lib:/home/kyy/ws_moveit/install/moveit_kinematics/lib:/home/kyy/ws_moveit/install/moveit_ros_planning/lib:/home/kyy/ws_moveit/install/moveit_simple_controller_manager/lib:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/kyy/ws_moveit/src/moveit2/moveit_ros/visualization -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/install/moveit_ros_visualization
+[1.143s] Invoking command in '/home/kyy/ws_moveit/build/moveit_ros_visualization': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_planning_interface:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_ros_warehouse:/home/kyy/ws_moveit/install/moveit_ros_robot_interaction:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/moveit_simple_controller_manager:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_planning_interface:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_ros_warehouse:/home/kyy/ws_moveit/install/moveit_ros_robot_interaction:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/moveit_simple_controller_manager:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_planning_interface/lib:/home/kyy/ws_moveit/install/moveit_ros_move_group/lib:/home/kyy/ws_moveit/install/moveit_ros_warehouse/lib:/home/kyy/ws_moveit/install/moveit_ros_robot_interaction/lib:/home/kyy/ws_moveit/install/moveit_kinematics/lib:/home/kyy/ws_moveit/install/moveit_ros_planning/lib:/home/kyy/ws_moveit/install/moveit_simple_controller_manager/lib:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kyy/ws_moveit/build/moveit_ros_visualization -- -j16 -l16
+[1.183s] [  1%] [34m[1mAutomatic MOC for target moveit_rviz_plugin_render_tools[0m
+[1.199s] [  1%] Built target moveit_rviz_plugin_render_tools_autogen
+[1.214s] [35m[1mConsolidate compiler generated dependencies of target moveit_rviz_plugin_render_tools[0m
+[1.254s] [ 18%] Built target moveit_rviz_plugin_render_tools
+[1.268s] [ 20%] [34m[1mAutomatic MOC for target moveit_planning_scene_rviz_plugin_core[0m
+[1.268s] [ 22%] [34m[1mAutomatic MOC for target moveit_robot_state_rviz_plugin_core[0m
+[1.281s] [ 22%] Built target moveit_planning_scene_rviz_plugin_core_autogen
+[1.284s] [ 22%] Built target moveit_robot_state_rviz_plugin_core_autogen
+[1.296s] [35m[1mConsolidate compiler generated dependencies of target moveit_robot_state_rviz_plugin_core[0m
+[1.298s] [35m[1mConsolidate compiler generated dependencies of target moveit_planning_scene_rviz_plugin_core[0m
+[1.323s] [ 27%] Built target moveit_robot_state_rviz_plugin_core
+[1.341s] [ 34%] Built target moveit_planning_scene_rviz_plugin_core
+[1.342s] [ 36%] [34m[1mAutomatic MOC for target moveit_robot_state_rviz_plugin[0m
+[1.358s] [ 39%] [34m[1mAutomatic MOC for target moveit_trajectory_rviz_plugin_core[0m
+[1.358s] [ 39%] [34m[1mAutomatic MOC for target moveit_planning_scene_rviz_plugin[0m
+[1.359s] [ 39%] Built target moveit_robot_state_rviz_plugin_autogen
+[1.372s] [35m[1mConsolidate compiler generated dependencies of target moveit_robot_state_rviz_plugin[0m
+[1.375s] [ 39%] Built target moveit_planning_scene_rviz_plugin_autogen
+[1.377s] [ 39%] Built target moveit_trajectory_rviz_plugin_core_autogen
+[1.385s] [35m[1mConsolidate compiler generated dependencies of target moveit_planning_scene_rviz_plugin[0m
+[1.387s] [35m[1mConsolidate compiler generated dependencies of target moveit_trajectory_rviz_plugin_core[0m
+[1.394s] [ 44%] Built target moveit_robot_state_rviz_plugin
+[1.410s] [ 50%] Built target moveit_trajectory_rviz_plugin_core
+[1.413s] [ 55%] Built target moveit_planning_scene_rviz_plugin
+[1.429s] [ 56%] [34m[1mAutomatic MOC for target moveit_trajectory_rviz_plugin[0m
+[1.438s] [ 58%] [34m[1mAutomatic MOC for target moveit_motion_planning_rviz_plugin_core[0m
+[1.448s] [ 58%] Built target moveit_trajectory_rviz_plugin_autogen
+[1.458s] [35m[1mConsolidate compiler generated dependencies of target moveit_trajectory_rviz_plugin[0m
+[1.460s] [ 58%] Built target moveit_motion_planning_rviz_plugin_core_autogen
+[1.476s] [ 63%] Built target moveit_trajectory_rviz_plugin
+[1.494s] [35m[1mConsolidate compiler generated dependencies of target moveit_motion_planning_rviz_plugin_core[0m
+[1.565s] [ 93%] Built target moveit_motion_planning_rviz_plugin_core
+[1.582s] [ 94%] [34m[1mAutomatic MOC for target moveit_motion_planning_rviz_plugin[0m
+[1.604s] [ 94%] Built target moveit_motion_planning_rviz_plugin_autogen
+[1.614s] [35m[1mConsolidate compiler generated dependencies of target moveit_motion_planning_rviz_plugin[0m
+[1.637s] [100%] Built target moveit_motion_planning_rviz_plugin

@@ -1,0 +1,23 @@
+[1.103s] Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_astra': PYTHONPATH=/home/kyy/ws_moveit/build/yahboomcar_astra/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/yahboomcar_astra/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/yahboomcar_astra build --build-base /home/kyy/ws_moveit/build/yahboomcar_astra/build install --record /home/kyy/ws_moveit/build/yahboomcar_astra/install.log --single-version-externally-managed install_data
+[1.300s] running egg_info
+[1.301s] writing ../../../../build/yahboomcar_astra/yahboomcar_astra.egg-info/PKG-INFO
+[1.301s] writing dependency_links to ../../../../build/yahboomcar_astra/yahboomcar_astra.egg-info/dependency_links.txt
+[1.302s] writing entry points to ../../../../build/yahboomcar_astra/yahboomcar_astra.egg-info/entry_points.txt
+[1.302s] writing requirements to ../../../../build/yahboomcar_astra/yahboomcar_astra.egg-info/requires.txt
+[1.302s] writing top-level names to ../../../../build/yahboomcar_astra/yahboomcar_astra.egg-info/top_level.txt
+[1.304s] reading manifest file '../../../../build/yahboomcar_astra/yahboomcar_astra.egg-info/SOURCES.txt'
+[1.304s] writing manifest file '../../../../build/yahboomcar_astra/yahboomcar_astra.egg-info/SOURCES.txt'
+[1.304s] running build
+[1.304s] running build_py
+[1.304s] running install
+[1.305s] running install_lib
+[1.305s] running install_data
+[1.306s] running install_egg_info
+[1.307s] removing '/home/kyy/ws_moveit/install/yahboomcar_astra/lib/python3.10/site-packages/yahboomcar_astra-0.0.0-py3.10.egg-info' (and everything under it)
+[1.307s] Copying ../../../../build/yahboomcar_astra/yahboomcar_astra.egg-info to /home/kyy/ws_moveit/install/yahboomcar_astra/lib/python3.10/site-packages/yahboomcar_astra-0.0.0-py3.10.egg-info
+[1.308s] running install_scripts
+[1.326s] Installing colorHSV script to /home/kyy/ws_moveit/install/yahboomcar_astra/lib/yahboomcar_astra
+[1.326s] Installing colorTracker script to /home/kyy/ws_moveit/install/yahboomcar_astra/lib/yahboomcar_astra
+[1.326s] Installing color_depth_tracker script to /home/kyy/ws_moveit/install/yahboomcar_astra/lib/yahboomcar_astra
+[1.326s] writing list of installed files to '/home/kyy/ws_moveit/build/yahboomcar_astra/install.log'
+[1.410s] Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_astra' returned '0': PYTHONPATH=/home/kyy/ws_moveit/build/yahboomcar_astra/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/yahboomcar_astra/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/yahboomcar_astra build --build-base /home/kyy/ws_moveit/build/yahboomcar_astra/build install --record /home/kyy/ws_moveit/build/yahboomcar_astra/install.log --single-version-externally-managed install_data

@@ -1,0 +1,19 @@
+[0.821s] Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra': PYTHONPATH=/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra/build --no-deps symlink_data
+[0.985s] running develop
+[1.079s] running egg_info
+[1.079s] writing yahboomcar_astra.egg-info/PKG-INFO
+[1.080s] writing dependency_links to yahboomcar_astra.egg-info/dependency_links.txt
+[1.080s] writing entry points to yahboomcar_astra.egg-info/entry_points.txt
+[1.080s] writing requirements to yahboomcar_astra.egg-info/requires.txt
+[1.080s] writing top-level names to yahboomcar_astra.egg-info/top_level.txt
+[1.081s] reading manifest file 'yahboomcar_astra.egg-info/SOURCES.txt'
+[1.081s] writing manifest file 'yahboomcar_astra.egg-info/SOURCES.txt'
+[1.082s] running build_ext
+[1.082s] Creating /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/lib/python3.10/site-packages/yahboomcar-astra.egg-link (link to .)
+[1.083s] Installing colorHSV script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/lib/yahboomcar_astra
+[1.083s] Installing colorTracker script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/lib/yahboomcar_astra
+[1.083s] Installing color_depth_tracker script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/lib/yahboomcar_astra
+[1.083s] 
+[1.083s] Installed /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra
+[1.083s] running symlink_data
+[1.113s] Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra' returned '0': PYTHONPATH=/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_astra/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_astra/build --no-deps symlink_data

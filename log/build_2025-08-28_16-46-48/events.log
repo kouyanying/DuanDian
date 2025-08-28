@@ -1,0 +1,707 @@
+[0.000000] (-) TimerEvent: {}
+[0.000243] (-) JobUnselected: {'identifier': 'alicia_duo_descriptions'}
+[0.000618] (-) JobUnselected: {'identifier': 'alicia_duo_driver'}
+[0.000644] (-) JobUnselected: {'identifier': 'alicia_duo_moveit'}
+[0.000672] (-) JobUnselected: {'identifier': 'ascamera'}
+[0.000744] (-) JobUnselected: {'identifier': 'chomp_motion_planner'}
+[0.000765] (-) JobUnselected: {'identifier': 'dual_arm_panda_moveit_config'}
+[0.000786] (-) JobUnselected: {'identifier': 'kinova_gen3_6dof_robotiq_2f_85_moveit_config'}
+[0.000807] (-) JobUnselected: {'identifier': 'kinova_gen3_7dof_robotiq_2f_85_moveit_config'}
+[0.000826] (-) JobUnselected: {'identifier': 'kinova_gen3_lite_moveit_config'}
+[0.000858] (-) JobUnselected: {'identifier': 'kortex_api'}
+[0.000908] (-) JobUnselected: {'identifier': 'kortex_bringup'}
+[0.000928] (-) JobUnselected: {'identifier': 'kortex_description'}
+[0.000951] (-) JobUnselected: {'identifier': 'kortex_driver'}
+[0.000992] (-) JobUnselected: {'identifier': 'learnning_piper'}
+[0.001009] (-) JobUnselected: {'identifier': 'motion_planning_python_api'}
+[0.001037] (-) JobUnselected: {'identifier': 'moveit'}
+[0.001056] (-) JobUnselected: {'identifier': 'moveit2_tutorials'}
+[0.001077] (-) JobUnselected: {'identifier': 'moveit_common'}
+[0.001096] (-) JobUnselected: {'identifier': 'moveit_configs_utils'}
+[0.001142] (-) JobUnselected: {'identifier': 'moveit_core'}
+[0.001165] (-) JobUnselected: {'identifier': 'moveit_hybrid_planning'}
+[0.001187] (-) JobUnselected: {'identifier': 'moveit_kinematics'}
+[0.001331] (-) JobUnselected: {'identifier': 'moveit_msgs'}
+[0.001357] (-) JobUnselected: {'identifier': 'moveit_planners'}
+[0.001406] (-) JobUnselected: {'identifier': 'moveit_planners_chomp'}
+[0.001425] (-) JobUnselected: {'identifier': 'moveit_planners_ompl'}
+[0.001465] (-) JobUnselected: {'identifier': 'moveit_planners_stomp'}
+[0.001493] (-) JobUnselected: {'identifier': 'moveit_plugins'}
+[0.001513] (-) JobUnselected: {'identifier': 'moveit_py'}
+[0.001532] (-) JobUnselected: {'identifier': 'moveit_resources'}
+[0.001557] (-) JobUnselected: {'identifier': 'moveit_resources_fanuc_description'}
+[0.001599] (-) JobUnselected: {'identifier': 'moveit_resources_fanuc_moveit_config'}
+[0.001623] (-) JobUnselected: {'identifier': 'moveit_resources_panda_description'}
+[0.001661] (-) JobUnselected: {'identifier': 'moveit_resources_panda_moveit_config'}
+[0.001689] (-) JobUnselected: {'identifier': 'moveit_resources_pr2_description'}
+[0.001708] (-) JobUnselected: {'identifier': 'moveit_resources_prbt_ikfast_manipulator_plugin'}
+[0.001726] (-) JobUnselected: {'identifier': 'moveit_resources_prbt_moveit_config'}
+[0.001770] (-) JobUnselected: {'identifier': 'moveit_resources_prbt_pg70_support'}
+[0.001789] (-) JobUnselected: {'identifier': 'moveit_resources_prbt_support'}
+[0.001813] (-) JobUnselected: {'identifier': 'moveit_ros'}
+[0.001832] (-) JobUnselected: {'identifier': 'moveit_ros_benchmarks'}
+[0.001951] (-) JobUnselected: {'identifier': 'moveit_ros_control_interface'}
+[0.001971] (-) JobUnselected: {'identifier': 'moveit_ros_move_group'}
+[0.002090] (-) JobUnselected: {'identifier': 'moveit_ros_occupancy_map_monitor'}
+[0.002109] (-) JobUnselected: {'identifier': 'moveit_ros_perception'}
+[0.002204] (-) JobUnselected: {'identifier': 'moveit_ros_planning'}
+[0.002228] (-) JobUnselected: {'identifier': 'moveit_ros_planning_interface'}
+[0.002246] (-) JobUnselected: {'identifier': 'moveit_ros_robot_interaction'}
+[0.002263] (-) JobUnselected: {'identifier': 'moveit_ros_tests'}
+[0.002446] (-) JobUnselected: {'identifier': 'moveit_ros_trajectory_cache'}
+[0.002465] (-) JobUnselected: {'identifier': 'moveit_ros_visualization'}
+[0.002975] (-) JobUnselected: {'identifier': 'moveit_ros_warehouse'}
+[0.002996] (-) JobUnselected: {'identifier': 'moveit_runtime'}
+[0.003017] (-) JobUnselected: {'identifier': 'moveit_servo'}
+[0.003035] (-) JobUnselected: {'identifier': 'moveit_setup_app_plugins'}
+[0.003054] (-) JobUnselected: {'identifier': 'moveit_setup_assistant'}
+[0.003071] (-) JobUnselected: {'identifier': 'moveit_setup_controllers'}
+[0.003089] (-) JobUnselected: {'identifier': 'moveit_setup_core_plugins'}
+[0.003194] (-) JobUnselected: {'identifier': 'moveit_setup_framework'}
+[0.003216] (-) JobUnselected: {'identifier': 'moveit_setup_srdf_plugins'}
+[0.003232] (-) JobUnselected: {'identifier': 'moveit_simple_controller_manager'}
+[0.003248] (-) JobUnselected: {'identifier': 'moveit_task_constructor_capabilities'}
+[0.003264] (-) JobUnselected: {'identifier': 'moveit_task_constructor_demo'}
+[0.003280] (-) JobUnselected: {'identifier': 'moveit_task_constructor_msgs'}
+[0.003298] (-) JobUnselected: {'identifier': 'moveit_task_constructor_visualization'}
+[0.003324] (-) JobUnselected: {'identifier': 'moveit_visual_tools'}
+[0.003342] (-) JobUnselected: {'identifier': 'panda_moveit_config'}
+[0.003360] (-) JobUnselected: {'identifier': 'pilz_industrial_motion_planner'}
+[0.003378] (-) JobUnselected: {'identifier': 'pilz_industrial_motion_planner_testutils'}
+[0.003395] (-) JobUnselected: {'identifier': 'piper'}
+[0.003413] (-) JobUnselected: {'identifier': 'piper_description'}
+[0.003431] (-) JobUnselected: {'identifier': 'piper_gazebo'}
+[0.003449] (-) JobUnselected: {'identifier': 'piper_humble'}
+[0.003467] (-) JobUnselected: {'identifier': 'piper_moveit_config_v4'}
+[0.003485] (-) JobUnselected: {'identifier': 'piper_moveit_config_v5'}
+[0.003511] (-) JobUnselected: {'identifier': 'piper_msgs'}
+[0.003530] (-) JobUnselected: {'identifier': 'piper_mujoco'}
+[0.003556] (-) JobUnselected: {'identifier': 'piper_no_gripper_moveit'}
+[0.003575] (-) JobUnselected: {'identifier': 'piper_with_gripper_moveit'}
+[0.003593] (-) JobUnselected: {'identifier': 'robot_v1'}
+[0.003615] (-) JobUnselected: {'identifier': 'robot_v2'}
+[0.003633] (-) JobUnselected: {'identifier': 'robotiq_controllers'}
+[0.003651] (-) JobUnselected: {'identifier': 'robotiq_description'}
+[0.003668] (-) JobUnselected: {'identifier': 'robotiq_driver'}
+[0.003686] (-) JobUnselected: {'identifier': 'robotiq_hardware_tests'}
+[0.003704] (-) JobUnselected: {'identifier': 'rviz_marker_tools'}
+[0.003730] (-) JobUnselected: {'identifier': 'rviz_visual_tools'}
+[0.003748] (-) JobUnselected: {'identifier': 'serial'}
+[0.003767] (-) JobUnselected: {'identifier': 'yahboomcar_astra'}
+[0.003785] (-) JobUnselected: {'identifier': 'yahboomcar_kcftracker'}
+[0.003804] (-) JobUnselected: {'identifier': 'yahboomcar_mediapipe'}
+[0.003823] (-) JobUnselected: {'identifier': 'yahboomcar_msgs'}
+[0.003840] (-) JobUnselected: {'identifier': 'yahboomcar_slam'}
+[0.003862] (-) JobUnselected: {'identifier': 'yahboomcar_visual'}
+[0.003897] (moveit_task_constructor_core) JobQueued: {'identifier': 'moveit_task_constructor_core', 'dependencies': OrderedDict([('moveit_common', '/home/kyy/ws_moveit/install/moveit_common'), ('moveit_configs_utils', '/home/kyy/ws_moveit/install/moveit_configs_utils'), ('moveit_msgs', '/home/kyy/ws_moveit/install/moveit_msgs'), ('moveit_resources_fanuc_description', '/home/kyy/ws_moveit/install/moveit_resources_fanuc_description'), ('moveit_resources_panda_description', '/home/kyy/ws_moveit/install/moveit_resources_panda_description'), ('moveit_resources_pr2_description', '/home/kyy/ws_moveit/install/moveit_resources_pr2_description'), ('moveit_resources_prbt_support', '/home/kyy/ws_moveit/install/moveit_resources_prbt_support'), ('moveit_resources_fanuc_moveit_config', '/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config'), ('moveit_resources_panda_moveit_config', '/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config'), ('moveit_task_constructor_msgs', '/home/kyy/ws_moveit/install/moveit_task_constructor_msgs'), ('rviz_marker_tools', '/home/kyy/ws_moveit/install/rviz_marker_tools'), ('moveit_core', '/home/kyy/ws_moveit/install/moveit_core'), ('chomp_motion_planner', '/home/kyy/ws_moveit/install/chomp_motion_planner'), ('moveit_planners_stomp', '/home/kyy/ws_moveit/install/moveit_planners_stomp'), ('moveit_resources_prbt_ikfast_manipulator_plugin', '/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin'), ('moveit_ros_occupancy_map_monitor', '/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor'), ('moveit_simple_controller_manager', '/home/kyy/ws_moveit/install/moveit_simple_controller_manager'), ('pilz_industrial_motion_planner_testutils', '/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils'), ('moveit_planners_chomp', '/home/kyy/ws_moveit/install/moveit_planners_chomp'), ('moveit_ros_planning', '/home/kyy/ws_moveit/install/moveit_ros_planning'), ('moveit_kinematics', '/home/kyy/ws_moveit/install/moveit_kinematics'), ('moveit_planners_ompl', '/home/kyy/ws_moveit/install/moveit_planners_ompl'), ('moveit_ros_warehouse', '/home/kyy/ws_moveit/install/moveit_ros_warehouse'), ('moveit_ros_move_group', '/home/kyy/ws_moveit/install/moveit_ros_move_group'), ('moveit_resources_prbt_moveit_config', '/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config'), ('moveit_ros_planning_interface', '/home/kyy/ws_moveit/install/moveit_ros_planning_interface'), ('moveit_resources_prbt_pg70_support', '/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support'), ('pilz_industrial_motion_planner', '/home/kyy/ws_moveit/install/pilz_industrial_motion_planner'), ('moveit_planners', '/home/kyy/ws_moveit/install/moveit_planners')])}
+[0.003961] (moveit_task_constructor_core) JobStarted: {'identifier': 'moveit_task_constructor_core'}
+[0.061600] (moveit_task_constructor_core) JobProgress: {'identifier': 'moveit_task_constructor_core', 'progress': 'cmake'}
+[0.062871] (moveit_task_constructor_core) JobProgress: {'identifier': 'moveit_task_constructor_core', 'progress': 'build'}
+[0.064643] (moveit_task_constructor_core) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/kyy/ws_moveit/build/moveit_task_constructor_core', '--', '-j16', '-l16'], 'cwd': '/home/kyy/ws_moveit/build/moveit_task_constructor_core', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_AU:en'), ('USER', 'kyy'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib:/home/kyy/ws_moveit/install/moveit_ros_planning_interface/lib:/home/kyy/ws_moveit/install/moveit_ros_move_group/lib:/home/kyy/ws_moveit/install/moveit_ros_warehouse/lib:/home/kyy/ws_moveit/install/moveit_planners_ompl/lib:/home/kyy/ws_moveit/install/moveit_kinematics/lib:/home/kyy/ws_moveit/install/moveit_ros_planning/lib:/home/kyy/ws_moveit/install/moveit_planners_chomp/lib:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils/lib:/home/kyy/ws_moveit/install/moveit_simple_controller_manager/lib:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/kyy/ws_moveit/install/moveit_planners_stomp/lib:/home/kyy/ws_moveit/install/chomp_motion_planner/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/rviz_marker_tools/lib:/home/kyy/ws_moveit/install/moveit_task_constructor_msgs/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/kyy'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/kyy/ws_moveit'), ('TERM_PROGRAM_VERSION', '1.103.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1596'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1852'), ('BUNDLED_DEBUGPY_PATH', '/home/kyy/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2448'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'kyy'), ('JOURNAL_STREAM', '8:21555'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'kyy'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/kyy/ws_moveit/install/moveit_core/bin:/home/kyy/.local/bin:/home/kyy/anaconda3/condabin:/opt/ros/humble/bin:/home/kyy/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/kyy/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/kyy:@/tmp/.ICE-unix/1825,unix/kyy:/tmp/.ICE-unix/1825'), ('INVOCATION_ID', '5254c476cf7746d4be969e9bb148e107'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/kyy/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-c236bbbc8bcce615.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c5e8cd61d4.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/kyy/ws_moveit/install/moveit_planners:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner:/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_ros_planning_interface:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_ros_warehouse:/home/kyy/ws_moveit/install/moveit_planners_ompl:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/moveit_planners_chomp:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_simple_controller_manager:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_planners_stomp:/home/kyy/ws_moveit/install/chomp_motion_planner:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/rviz_marker_tools:/home/kyy/ws_moveit/install/moveit_task_constructor_msgs:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/kyy/anaconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/kyy/ws_moveit/build/moveit_task_constructor_core'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/kyy/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/kyy/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/kyy/ws_moveit/install/moveit_planners:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner:/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_ros_planning_interface:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_ros_warehouse:/home/kyy/ws_moveit/install/moveit_planners_ompl:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/moveit_planners_chomp:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_simple_controller_manager:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_planners_stomp:/home/kyy/ws_moveit/install/chomp_motion_planner:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/rviz_marker_tools:/home/kyy/ws_moveit/install/moveit_task_constructor_msgs:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble')]), 'shell': False}
+[0.099798] (-) TimerEvent: {}
+[0.148555] (moveit_task_constructor_core) StdoutLine: {'line': b'[  2%] Built target gtest_main\n'}
+[0.148860] (moveit_task_constructor_core) StdoutLine: {'line': b'[  4%] Built target gtest\n'}
+[0.149020] (moveit_task_constructor_core) StdoutLine: {'line': b'[  8%] Built target gmock\n'}
+[0.151131] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 10%] Built target gmock_main\n'}
+[0.155022] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 10%] Built target ament_cmake_python_symlink_moveit\n'}
+[0.181790] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 28%] Built target moveit_task_constructor_core\n'}
+[0.195178] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target gtest_utils\x1b[0m\n'}
+[0.199891] (-) TimerEvent: {}
+[0.209339] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core_stages\x1b[0m\n'}
+[0.220310] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 29%] \x1b[32m\x1b[1mLinking CXX shared library libgtest_utils.so\x1b[0m\n'}
+[0.269000] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/fixed_cartesian_poses.cpp.o\x1b[0m\n'}
+[0.269403] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/fixed_state.cpp.o\x1b[0m\n'}
+[0.269489] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/current_state.cpp.o\x1b[0m\n'}
+[0.269616] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/modify_planning_scene.cpp.o\x1b[0m\n'}
+[0.269673] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/fix_collision_objects.cpp.o\x1b[0m\n'}
+[0.274029] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/generate_pose.cpp.o\x1b[0m\n'}
+[0.274445] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/generate_random_pose.cpp.o\x1b[0m\n'}
+[0.274566] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/generate_grasp_pose.cpp.o\x1b[0m\n'}
+[0.276167] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/compute_ik.cpp.o\x1b[0m\n'}
+[0.276455] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/generate_place_pose.cpp.o\x1b[0m\n'}
+[0.276626] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/predicate_filter.cpp.o\x1b[0m\n'}
+[0.276754] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/passthrough.cpp.o\x1b[0m\n'}
+[0.285551] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/connect.cpp.o\x1b[0m\n'}
+[0.285895] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/move_to.cpp.o\x1b[0m\n'}
+[0.301250] (-) TimerEvent: {}
+[0.356543] (moveit_task_constructor_core) StdoutLine: {'line': b'running egg_info\n'}
+[0.357199] (moveit_task_constructor_core) StdoutLine: {'line': b'writing moveit.egg-info/PKG-INFO\n'}
+[0.357890] (moveit_task_constructor_core) StdoutLine: {'line': b'writing dependency_links to moveit.egg-info/dependency_links.txt\n'}
+[0.358595] (moveit_task_constructor_core) StdoutLine: {'line': b'writing top-level names to moveit.egg-info/top_level.txt\n'}
+[0.361628] (moveit_task_constructor_core) StdoutLine: {'line': b"reading manifest file 'moveit.egg-info/SOURCES.txt'\n"}
+[0.366041] (moveit_task_constructor_core) StdoutLine: {'line': b"writing manifest file 'moveit.egg-info/SOURCES.txt'\n"}
+[0.403309] (-) TimerEvent: {}
+[0.448536] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 45%] Built target ament_cmake_python_build_moveit_egg\n'}
+[0.463681] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/move_relative.cpp.o\x1b[0m\n'}
+[0.503478] (-) TimerEvent: {}
+[0.553866] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 50%] Built target gtest_utils\n'}
+[0.581277] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/simple_grasp.cpp.o\x1b[0m\n'}
+[0.604296] (-) TimerEvent: {}
+[0.704909] (-) TimerEvent: {}
+[0.807746] (-) TimerEvent: {}
+[0.908927] (-) TimerEvent: {}
+[1.009816] (-) TimerEvent: {}
+[1.112994] (-) TimerEvent: {}
+[1.214905] (-) TimerEvent: {}
+[1.318881] (-) TimerEvent: {}
+[1.419795] (-) TimerEvent: {}
+[1.520697] (-) TimerEvent: {}
+[1.622710] (-) TimerEvent: {}
+[1.725356] (-) TimerEvent: {}
+[1.832354] (-) TimerEvent: {}
+[1.937387] (-) TimerEvent: {}
+[2.042333] (-) TimerEvent: {}
+[2.143117] (-) TimerEvent: {}
+[2.243938] (-) TimerEvent: {}
+[2.344725] (-) TimerEvent: {}
+[2.448510] (-) TimerEvent: {}
+[2.549322] (-) TimerEvent: {}
+[2.650079] (-) TimerEvent: {}
+[2.750810] (-) TimerEvent: {}
+[2.851474] (-) TimerEvent: {}
+[2.956341] (-) TimerEvent: {}
+[3.057136] (-) TimerEvent: {}
+[3.158025] (-) TimerEvent: {}
+[3.258928] (-) TimerEvent: {}
+[3.361397] (-) TimerEvent: {}
+[3.462260] (-) TimerEvent: {}
+[3.565338] (-) TimerEvent: {}
+[3.666275] (-) TimerEvent: {}
+[3.732949] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object src/stages/CMakeFiles/moveit_task_constructor_core_stages.dir/pick.cpp.o\x1b[0m\n'}
+[3.766471] (-) TimerEvent: {}
+[3.867313] (-) TimerEvent: {}
+[3.971336] (-) TimerEvent: {}
+[4.072128] (-) TimerEvent: {}
+[4.172953] (-) TimerEvent: {}
+[4.273850] (-) TimerEvent: {}
+[4.374695] (-) TimerEvent: {}
+[4.475514] (-) TimerEvent: {}
+[4.580525] (-) TimerEvent: {}
+[4.681349] (-) TimerEvent: {}
+[4.785337] (-) TimerEvent: {}
+[4.886204] (-) TimerEvent: {}
+[4.987087] (-) TimerEvent: {}
+[5.087951] (-) TimerEvent: {}
+[5.188822] (-) TimerEvent: {}
+[5.292950] (-) TimerEvent: {}
+[5.396343] (-) TimerEvent: {}
+[5.497031] (-) TimerEvent: {}
+[5.597739] (-) TimerEvent: {}
+[5.698609] (-) TimerEvent: {}
+[5.800343] (-) TimerEvent: {}
+[5.902327] (-) TimerEvent: {}
+[6.002960] (-) TimerEvent: {}
+[6.103630] (-) TimerEvent: {}
+[6.206343] (-) TimerEvent: {}
+[6.307006] (-) TimerEvent: {}
+[6.407902] (-) TimerEvent: {}
+[6.509337] (-) TimerEvent: {}
+[6.612334] (-) TimerEvent: {}
+[6.713198] (-) TimerEvent: {}
+[6.814076] (-) TimerEvent: {}
+[6.915326] (-) TimerEvent: {}
+[7.016322] (-) TimerEvent: {}
+[7.120811] (-) TimerEvent: {}
+[7.221657] (-) TimerEvent: {}
+[7.322526] (-) TimerEvent: {}
+[7.423426] (-) TimerEvent: {}
+[7.524262] (-) TimerEvent: {}
+[7.630341] (-) TimerEvent: {}
+[7.731647] (-) TimerEvent: {}
+[7.832474] (-) TimerEvent: {}
+[7.933321] (-) TimerEvent: {}
+[8.036344] (-) TimerEvent: {}
+[8.137242] (-) TimerEvent: {}
+[8.238103] (-) TimerEvent: {}
+[8.338995] (-) TimerEvent: {}
+[8.441829] (-) TimerEvent: {}
+[8.542717] (-) TimerEvent: {}
+[8.643607] (-) TimerEvent: {}
+[8.747602] (-) TimerEvent: {}
+[8.848448] (-) TimerEvent: {}
+[8.949364] (-) TimerEvent: {}
+[9.051507] (-) TimerEvent: {}
+[9.152363] (-) TimerEvent: {}
+[9.256821] (-) TimerEvent: {}
+[9.357663] (-) TimerEvent: {}
+[9.458509] (-) TimerEvent: {}
+[9.559354] (-) TimerEvent: {}
+[9.660257] (-) TimerEvent: {}
+[9.764346] (-) TimerEvent: {}
+[9.865197] (-) TimerEvent: {}
+[9.966076] (-) TimerEvent: {}
+[10.066902] (-) TimerEvent: {}
+[10.167756] (-) TimerEvent: {}
+[10.268638] (-) TimerEvent: {}
+[10.370780] (-) TimerEvent: {}
+[10.471616] (-) TimerEvent: {}
+[10.576581] (-) TimerEvent: {}
+[10.677284] (-) TimerEvent: {}
+[10.781853] (-) TimerEvent: {}
+[10.882582] (-) TimerEvent: {}
+[10.983433] (-) TimerEvent: {}
+[11.084263] (-) TimerEvent: {}
+[11.185049] (-) TimerEvent: {}
+[11.294401] (-) TimerEvent: {}
+[11.397338] (-) TimerEvent: {}
+[11.498253] (-) TimerEvent: {}
+[11.599089] (-) TimerEvent: {}
+[11.702260] (-) TimerEvent: {}
+[11.802958] (-) TimerEvent: {}
+[11.906343] (-) TimerEvent: {}
+[12.006964] (-) TimerEvent: {}
+[12.107662] (-) TimerEvent: {}
+[12.208387] (-) TimerEvent: {}
+[12.309282] (-) TimerEvent: {}
+[12.413980] (-) TimerEvent: {}
+[12.515020] (-) TimerEvent: {}
+[12.616089] (-) TimerEvent: {}
+[12.716994] (-) TimerEvent: {}
+[12.818228] (-) TimerEvent: {}
+[12.919351] (-) TimerEvent: {}
+[13.020819] (-) TimerEvent: {}
+[13.124326] (-) TimerEvent: {}
+[13.224928] (-) TimerEvent: {}
+[13.325514] (-) TimerEvent: {}
+[13.426143] (-) TimerEvent: {}
+[13.526738] (-) TimerEvent: {}
+[13.628784] (-) TimerEvent: {}
+[13.729583] (-) TimerEvent: {}
+[13.832878] (-) TimerEvent: {}
+[13.933730] (-) TimerEvent: {}
+[14.034521] (-) TimerEvent: {}
+[14.135344] (-) TimerEvent: {}
+[14.237826] (-) TimerEvent: {}
+[14.341460] (-) TimerEvent: {}
+[14.448346] (-) TimerEvent: {}
+[14.549006] (-) TimerEvent: {}
+[14.649648] (-) TimerEvent: {}
+[14.750339] (-) TimerEvent: {}
+[14.852608] (-) TimerEvent: {}
+[14.957530] (-) TimerEvent: {}
+[15.059034] (-) TimerEvent: {}
+[15.159943] (-) TimerEvent: {}
+[15.260931] (-) TimerEvent: {}
+[15.362339] (-) TimerEvent: {}
+[15.466538] (-) TimerEvent: {}
+[15.567448] (-) TimerEvent: {}
+[15.668320] (-) TimerEvent: {}
+[15.769158] (-) TimerEvent: {}
+[15.870074] (-) TimerEvent: {}
+[15.975339] (-) TimerEvent: {}
+[16.076265] (-) TimerEvent: {}
+[16.177143] (-) TimerEvent: {}
+[16.278128] (-) TimerEvent: {}
+[16.385191] (-) TimerEvent: {}
+[16.488465] (-) TimerEvent: {}
+[16.590346] (-) TimerEvent: {}
+[16.691262] (-) TimerEvent: {}
+[16.795887] (-) TimerEvent: {}
+[16.896736] (-) TimerEvent: {}
+[16.997587] (-) TimerEvent: {}
+[17.098456] (-) TimerEvent: {}
+[17.199349] (-) TimerEvent: {}
+[17.301561] (-) TimerEvent: {}
+[17.403345] (-) TimerEvent: {}
+[17.503945] (-) TimerEvent: {}
+[17.606330] (-) TimerEvent: {}
+[17.707663] (-) TimerEvent: {}
+[17.809601] (-) TimerEvent: {}
+[17.911620] (-) TimerEvent: {}
+[18.013320] (-) TimerEvent: {}
+[18.117547] (-) TimerEvent: {}
+[18.218740] (-) TimerEvent: {}
+[18.319956] (-) TimerEvent: {}
+[18.422649] (-) TimerEvent: {}
+[18.523267] (-) TimerEvent: {}
+[18.623832] (-) TimerEvent: {}
+[18.724515] (-) TimerEvent: {}
+[18.825145] (-) TimerEvent: {}
+[18.925781] (-) TimerEvent: {}
+[19.026413] (-) TimerEvent: {}
+[19.127036] (-) TimerEvent: {}
+[19.227960] (-) TimerEvent: {}
+[19.328521] (-) TimerEvent: {}
+[19.429113] (-) TimerEvent: {}
+[19.529768] (-) TimerEvent: {}
+[19.630296] (-) TimerEvent: {}
+[19.730709] (-) TimerEvent: {}
+[19.831158] (-) TimerEvent: {}
+[19.931620] (-) TimerEvent: {}
+[20.032052] (-) TimerEvent: {}
+[20.132615] (-) TimerEvent: {}
+[20.233162] (-) TimerEvent: {}
+[20.333618] (-) TimerEvent: {}
+[20.434034] (-) TimerEvent: {}
+[20.534496] (-) TimerEvent: {}
+[20.634898] (-) TimerEvent: {}
+[20.735401] (-) TimerEvent: {}
+[20.835868] (-) TimerEvent: {}
+[20.936264] (-) TimerEvent: {}
+[21.036652] (-) TimerEvent: {}
+[21.137026] (-) TimerEvent: {}
+[21.237357] (-) TimerEvent: {}
+[21.337645] (-) TimerEvent: {}
+[21.437970] (-) TimerEvent: {}
+[21.538330] (-) TimerEvent: {}
+[21.638574] (-) TimerEvent: {}
+[21.738828] (-) TimerEvent: {}
+[21.839079] (-) TimerEvent: {}
+[21.939332] (-) TimerEvent: {}
+[22.039569] (-) TimerEvent: {}
+[22.139824] (-) TimerEvent: {}
+[22.240082] (-) TimerEvent: {}
+[22.340352] (-) TimerEvent: {}
+[22.440601] (-) TimerEvent: {}
+[22.540839] (-) TimerEvent: {}
+[22.641138] (-) TimerEvent: {}
+[22.741391] (-) TimerEvent: {}
+[22.841646] (-) TimerEvent: {}
+[22.941888] (-) TimerEvent: {}
+[23.042140] (-) TimerEvent: {}
+[23.142437] (-) TimerEvent: {}
+[23.242686] (-) TimerEvent: {}
+[23.342964] (-) TimerEvent: {}
+[23.443282] (-) TimerEvent: {}
+[23.543557] (-) TimerEvent: {}
+[23.643800] (-) TimerEvent: {}
+[23.744099] (-) TimerEvent: {}
+[23.844350] (-) TimerEvent: {}
+[23.944585] (-) TimerEvent: {}
+[24.044816] (-) TimerEvent: {}
+[24.145114] (-) TimerEvent: {}
+[24.245368] (-) TimerEvent: {}
+[24.345638] (-) TimerEvent: {}
+[24.445856] (-) TimerEvent: {}
+[24.546123] (-) TimerEvent: {}
+[24.646357] (-) TimerEvent: {}
+[24.746580] (-) TimerEvent: {}
+[24.846850] (-) TimerEvent: {}
+[24.947127] (-) TimerEvent: {}
+[25.047411] (-) TimerEvent: {}
+[25.147682] (-) TimerEvent: {}
+[25.247945] (-) TimerEvent: {}
+[25.348211] (-) TimerEvent: {}
+[25.448472] (-) TimerEvent: {}
+[25.548748] (-) TimerEvent: {}
+[25.649013] (-) TimerEvent: {}
+[25.749285] (-) TimerEvent: {}
+[25.849514] (-) TimerEvent: {}
+[25.949725] (-) TimerEvent: {}
+[26.049943] (-) TimerEvent: {}
+[26.150166] (-) TimerEvent: {}
+[26.204700] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX shared library libmoveit_task_constructor_core_stages.so\x1b[0m\n'}
+[26.250380] (-) TimerEvent: {}
+[26.350784] (-) TimerEvent: {}
+[26.451021] (-) TimerEvent: {}
+[26.519769] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 54%] Built target moveit_task_constructor_core_stages\n'}
+[26.535657] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-cost-queue\x1b[0m\n'}
+[26.535898] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core_stage_plugins\x1b[0m\n'}
+[26.536027] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-serial\x1b[0m\n'}
+[26.536392] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-pipeline-planner\x1b[0m\n'}
+[26.536711] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-stage\x1b[0m\n'}
+[26.536798] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-move-to\x1b[0m\n'}
+[26.536877] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-pruning\x1b[0m\n'}
+[26.536950] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-container\x1b[0m\n'}
+[26.537021] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-move-relative\x1b[0m\n'}
+[26.537090] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target pick_ur5\x1b[0m\n'}
+[26.537160] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-fallback\x1b[0m\n'}
+[26.537257] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-mockups\x1b[0m\n'}
+[26.537830] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-cost-terms\x1b[0m\n'}
+[26.538520] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-properties\x1b[0m\n'}
+[26.538643] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target moveit_task_constructor_core-test-interface-state\x1b[0m\n'}
+[26.546728] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target pymoveit_mtc\x1b[0m\n'}
+[26.551404] (-) TimerEvent: {}
+[26.560277] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking CXX executable moveit_task_constructor_core-test-properties\x1b[0m\n'}
+[26.560531] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking CXX shared library libmoveit_task_constructor_core_stage_plugins.so\x1b[0m\n'}
+[26.560655] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX executable moveit_task_constructor_core-test-cost-queue\x1b[0m\n'}
+[26.570873] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 59%] \x1b[32m\x1b[1mLinking CXX executable moveit_task_constructor_core-test-move-to\x1b[0m\n'}
+[26.571271] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 59%] \x1b[32m\x1b[1mLinking CXX executable moveit_task_constructor_core-test-interface-state\x1b[0m\n'}
+[26.571378] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX executable moveit_task_constructor_core-test-stage\x1b[0m\n'}
+[26.572924] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX executable moveit_task_constructor_core-test-mockups\x1b[0m\n'}
+[26.573190] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX executable moveit_task_constructor_core-test-serial\x1b[0m\n'}
+[26.574748] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 63%] \x1b[32m\x1b[1mLinking CXX executable moveit_task_constructor_core-test-cost-terms\x1b[0m\n'}
+[26.574995] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 65%] \x1b[32m\x1b[1mLinking CXX executable moveit_task_constructor_core-test-fallback\x1b[0m\n'}
+[26.575085] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX executable moveit_task_constructor_core-test-container\x1b[0m\n'}
+[26.575163] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking CXX executable moveit_task_constructor_core-test-pruning\x1b[0m\n'}
+[26.579840] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking CXX executable moveit_task_constructor_core-test-pipeline-planner\x1b[0m\n'}
+[26.580430] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX executable moveit_task_constructor_core-test-move-relative\x1b[0m\n'}
+[26.585730] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX executable pick_ur5\x1b[0m\n'}
+[26.629625] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared module pymoveit_mtc.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[26.653427] (-) TimerEvent: {}
+[26.754476] (-) TimerEvent: {}
+[26.857566] (-) TimerEvent: {}
+[26.962987] (-) TimerEvent: {}
+[27.064197] (-) TimerEvent: {}
+[27.165512] (-) TimerEvent: {}
+[27.199053] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 73%] Built target moveit_task_constructor_core_stage_plugins\n'}
+[27.268505] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target pick_pr2\x1b[0m\n'}
+[27.269515] (-) TimerEvent: {}
+[27.373472] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX executable pick_pr2\x1b[0m\n'}
+[27.374260] (-) TimerEvent: {}
+[27.474887] (-) TimerEvent: {}
+[27.576650] (-) TimerEvent: {}
+[27.680413] (-) TimerEvent: {}
+[27.781457] (-) TimerEvent: {}
+[27.816587] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 75%] Built target moveit_task_constructor_core-test-properties\n'}
+[27.855204] (moveit_task_constructor_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target pick_pa10\x1b[0m\n'}
+[27.881695] (-) TimerEvent: {}
+[27.924814] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX executable pick_pa10\x1b[0m\n'}
+[27.937062] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 78%] Built target moveit_task_constructor_core-test-mockups\n'}
+[27.948353] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 79%] Built target pick_ur5\n'}
+[27.960643] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 80%] Built target moveit_task_constructor_core-test-serial\n'}
+[27.982007] (-) TimerEvent: {}
+[27.987203] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 81%] Built target moveit_task_constructor_core-test-pipeline-planner\n'}
+[28.035201] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 83%] Built target moveit_task_constructor_core-test-interface-state\n'}
+[28.035699] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 83%] Built target moveit_task_constructor_core-test-fallback\n'}
+[28.076324] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 85%] Built target moveit_task_constructor_core-test-cost-queue\n'}
+[28.082161] (-) TimerEvent: {}
+[28.088030] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 86%] Built target moveit_task_constructor_core-test-stage\n'}
+[28.104825] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 87%] Built target moveit_task_constructor_core-test-move-relative\n'}
+[28.110284] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 88%] Built target moveit_task_constructor_core-test-move-to\n'}
+[28.117407] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 89%] Built target moveit_task_constructor_core-test-container\n'}
+[28.128771] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 90%] Built target moveit_task_constructor_core-test-pruning\n'}
+[28.163469] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 91%] Built target pick_pr2\n'}
+[28.182246] (-) TimerEvent: {}
+[28.199065] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 93%] Built target moveit_task_constructor_core-test-cost-terms\n'}
+[28.272814] (moveit_task_constructor_core) StdoutLine: {'line': b'[ 94%] Built target pick_pa10\n'}
+[28.282308] (-) TimerEvent: {}
+[28.382496] (-) TimerEvent: {}
+[28.482762] (-) TimerEvent: {}
+[28.583007] (-) TimerEvent: {}
+[28.683262] (-) TimerEvent: {}
+[28.783491] (-) TimerEvent: {}
+[28.883726] (-) TimerEvent: {}
+[28.935164] (moveit_task_constructor_core) StderrLine: {'line': b'lto-wrapper: warning: using serial compilation of 13 LTRANS jobs\n'}
+[28.983814] (-) TimerEvent: {}
+[29.084020] (-) TimerEvent: {}
+[29.184216] (-) TimerEvent: {}
+[29.284433] (-) TimerEvent: {}
+[29.384645] (-) TimerEvent: {}
+[29.484899] (-) TimerEvent: {}
+[29.585156] (-) TimerEvent: {}
+[29.685431] (-) TimerEvent: {}
+[29.785654] (-) TimerEvent: {}
+[29.885864] (-) TimerEvent: {}
+[29.986118] (-) TimerEvent: {}
+[30.086344] (-) TimerEvent: {}
+[30.186596] (-) TimerEvent: {}
+[30.286806] (-) TimerEvent: {}
+[30.387025] (-) TimerEvent: {}
+[30.487217] (-) TimerEvent: {}
+[30.587427] (-) TimerEvent: {}
+[30.687637] (-) TimerEvent: {}
+[30.787844] (-) TimerEvent: {}
+[30.888101] (-) TimerEvent: {}
+[30.988320] (-) TimerEvent: {}
+[31.088579] (-) TimerEvent: {}
+[31.188854] (-) TimerEvent: {}
+[31.289121] (-) TimerEvent: {}
+[31.389337] (-) TimerEvent: {}
+[31.489549] (-) TimerEvent: {}
+[31.589764] (-) TimerEvent: {}
+[31.689972] (-) TimerEvent: {}
+[31.790189] (-) TimerEvent: {}
+[31.890403] (-) TimerEvent: {}
+[31.990612] (-) TimerEvent: {}
+[32.090821] (-) TimerEvent: {}
+[32.191037] (-) TimerEvent: {}
+[32.291216] (-) TimerEvent: {}
+[32.391426] (-) TimerEvent: {}
+[32.491631] (-) TimerEvent: {}
+[32.591848] (-) TimerEvent: {}
+[32.692058] (-) TimerEvent: {}
+[32.792270] (-) TimerEvent: {}
+[32.892490] (-) TimerEvent: {}
+[32.992704] (-) TimerEvent: {}
+[33.092923] (-) TimerEvent: {}
+[33.193140] (-) TimerEvent: {}
+[33.293357] (-) TimerEvent: {}
+[33.393570] (-) TimerEvent: {}
+[33.493780] (-) TimerEvent: {}
+[33.593992] (-) TimerEvent: {}
+[33.694216] (-) TimerEvent: {}
+[33.794435] (-) TimerEvent: {}
+[33.894644] (-) TimerEvent: {}
+[33.994898] (-) TimerEvent: {}
+[34.095110] (-) TimerEvent: {}
+[34.195333] (-) TimerEvent: {}
+[34.295552] (-) TimerEvent: {}
+[34.395803] (-) TimerEvent: {}
+[34.496011] (-) TimerEvent: {}
+[34.596213] (-) TimerEvent: {}
+[34.696452] (-) TimerEvent: {}
+[34.796681] (-) TimerEvent: {}
+[34.896922] (-) TimerEvent: {}
+[34.997199] (-) TimerEvent: {}
+[35.097455] (-) TimerEvent: {}
+[35.197681] (-) TimerEvent: {}
+[35.297900] (-) TimerEvent: {}
+[35.398147] (-) TimerEvent: {}
+[35.498378] (-) TimerEvent: {}
+[35.598597] (-) TimerEvent: {}
+[35.698818] (-) TimerEvent: {}
+[35.799034] (-) TimerEvent: {}
+[35.899233] (-) TimerEvent: {}
+[35.999452] (-) TimerEvent: {}
+[36.099671] (-) TimerEvent: {}
+[36.199870] (-) TimerEvent: {}
+[36.300067] (-) TimerEvent: {}
+[36.400299] (-) TimerEvent: {}
+[36.500524] (-) TimerEvent: {}
+[36.600768] (-) TimerEvent: {}
+[36.607184] (moveit_task_constructor_core) StdoutLine: {'line': b'[100%] Built target pymoveit_mtc\n'}
+[36.622039] (moveit_task_constructor_core) CommandEnded: {'returncode': 0}
+[36.624119] (moveit_task_constructor_core) JobProgress: {'identifier': 'moveit_task_constructor_core', 'progress': 'install'}
+[36.633480] (moveit_task_constructor_core) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/kyy/ws_moveit/build/moveit_task_constructor_core'], 'cwd': '/home/kyy/ws_moveit/build/moveit_task_constructor_core', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_AU:en'), ('USER', 'kyy'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/kyy/ws_moveit/install/pilz_industrial_motion_planner/lib:/home/kyy/ws_moveit/install/moveit_ros_planning_interface/lib:/home/kyy/ws_moveit/install/moveit_ros_move_group/lib:/home/kyy/ws_moveit/install/moveit_ros_warehouse/lib:/home/kyy/ws_moveit/install/moveit_planners_ompl/lib:/home/kyy/ws_moveit/install/moveit_kinematics/lib:/home/kyy/ws_moveit/install/moveit_ros_planning/lib:/home/kyy/ws_moveit/install/moveit_planners_chomp/lib:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils/lib:/home/kyy/ws_moveit/install/moveit_simple_controller_manager/lib:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/kyy/ws_moveit/install/moveit_planners_stomp/lib:/home/kyy/ws_moveit/install/chomp_motion_planner/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/rviz_marker_tools/lib:/home/kyy/ws_moveit/install/moveit_task_constructor_msgs/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/kyy'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/kyy/ws_moveit'), ('TERM_PROGRAM_VERSION', '1.103.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1596'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1852'), ('BUNDLED_DEBUGPY_PATH', '/home/kyy/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2448'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'kyy'), ('JOURNAL_STREAM', '8:21555'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'kyy'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/kyy/ws_moveit/install/moveit_core/bin:/home/kyy/.local/bin:/home/kyy/anaconda3/condabin:/opt/ros/humble/bin:/home/kyy/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/kyy/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/kyy:@/tmp/.ICE-unix/1825,unix/kyy:/tmp/.ICE-unix/1825'), ('INVOCATION_ID', '5254c476cf7746d4be969e9bb148e107'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/kyy/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-c236bbbc8bcce615.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c5e8cd61d4.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/kyy/ws_moveit/install/moveit_planners:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner:/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_ros_planning_interface:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_ros_warehouse:/home/kyy/ws_moveit/install/moveit_planners_ompl:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/moveit_planners_chomp:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_simple_controller_manager:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_planners_stomp:/home/kyy/ws_moveit/install/chomp_motion_planner:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/rviz_marker_tools:/home/kyy/ws_moveit/install/moveit_task_constructor_msgs:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/kyy/anaconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/kyy/ws_moveit/build/moveit_task_constructor_core'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/kyy/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/kyy/ws_moveit/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/kyy/ws_moveit/install/moveit_planners:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner:/home/kyy/ws_moveit/install/moveit_resources_prbt_pg70_support:/home/kyy/ws_moveit/install/moveit_ros_planning_interface:/home/kyy/ws_moveit/install/moveit_resources_prbt_moveit_config:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_ros_warehouse:/home/kyy/ws_moveit/install/moveit_planners_ompl:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/moveit_planners_chomp:/home/kyy/ws_moveit/install/pilz_industrial_motion_planner_testutils:/home/kyy/ws_moveit/install/moveit_simple_controller_manager:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/kyy/ws_moveit/install/moveit_planners_stomp:/home/kyy/ws_moveit/install/chomp_motion_planner:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/rviz_marker_tools:/home/kyy/ws_moveit/install/moveit_task_constructor_msgs:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_prbt_support:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble')]), 'shell': False}
+[36.641067] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[36.641842] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[36.641956] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/pythonpath.sh\n'}
+[36.648068] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/pythonpath.dsv\n'}
+[36.656883] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit-0.1.3-py3.10.egg-info/PKG-INFO\n'}
+[36.665580] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit-0.1.3-py3.10.egg-info/SOURCES.txt\n'}
+[36.673878] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit-0.1.3-py3.10.egg-info/dependency_links.txt\n'}
+[36.680452] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit-0.1.3-py3.10.egg-info/top_level.txt\n'}
+[36.687180] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit/__init__.py\n'}
+[36.692928] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit/task_constructor/__init__.py\n'}
+[36.700833] (-) TimerEvent: {}
+[36.701824] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit/task_constructor/core.py\n'}
+[36.716858] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit/task_constructor/stages.py\n'}
+[36.730520] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/attr.h\n'}
+[36.749315] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/buffer_info.h\n'}
+[36.759703] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/cast.h\n'}
+[36.769905] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/chrono.h\n'}
+[36.787869] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/common.h\n'}
+[36.800929] (-) TimerEvent: {}
+[36.802013] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/complex.h\n'}
+[36.817773] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/class.h\n'}
+[36.831935] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/common.h\n'}
+[36.841356] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/descr.h\n'}
+[36.856533] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/dynamic_raw_ptr_cast_if_possible.h\n'}
+[36.864642] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/init.h\n'}
+[36.874131] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/internals.h\n'}
+[36.885653] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/smart_holder_poc.h\n'}
+[36.891611] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/smart_holder_sfinae_hooks_only.h\n'}
+[36.901081] (-) TimerEvent: {}
+[36.902449] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/smart_holder_type_casters.h\n'}
+[36.912828] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/type_caster_base.h\n'}
+[36.924421] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/type_caster_odr_guard.h\n'}
+[36.934718] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/detail/typeid.h\n'}
+[36.946195] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/eigen.h\n'}
+[36.955787] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/eigen/common.h\n'}
+[36.973049] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/eigen/matrix.h\n'}
+[36.986249] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/eigen/tensor.h\n'}
+[36.994860] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/embed.h\n'}
+[37.001184] (-) TimerEvent: {}
+[37.006183] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/eval.h\n'}
+[37.013850] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/functional.h\n'}
+[37.021976] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/gil.h\n'}
+[37.038331] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/gil_safe_call_once.h\n'}
+[37.052892] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/iostream.h\n'}
+[37.063637] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/numpy.h\n'}
+[37.071419] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/operators.h\n'}
+[37.079573] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/options.h\n'}
+[37.085780] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/pybind11.h\n'}
+[37.094698] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/pytypes.h\n'}
+[37.101204] (-) TimerEvent: {}
+[37.102411] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/smart_holder.h\n'}
+[37.113703] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/stl.h\n'}
+[37.130103] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/stl/filesystem.h\n'}
+[37.144934] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/stl_bind.h\n'}
+[37.155458] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/trampoline_self_life_support.h\n'}
+[37.166226] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/type_caster_pyobject_ptr.h\n'}
+[37.180238] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/pybind11/typing.h\n'}
+[37.194591] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/pybind11Config.cmake\n'}
+[37.201317] (-) TimerEvent: {}
+[37.203654] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/pybind11ConfigVersion.cmake\n'}
+[37.221237] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/FindPythonLibsNew.cmake\n'}
+[37.242056] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/pybind11Common.cmake\n'}
+[37.263298] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/pybind11Tools.cmake\n'}
+[37.281637] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/pybind11NewTools.cmake\n'}
+[37.288289] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/pkgconfig//pybind11.pc\n'}
+[37.294277] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/pymoveit_mtc.cpython-310-x86_64-linux-gnu.so\n'}
+[37.301397] (-) TimerEvent: {}
+[37.304603] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/python/task_constructor/properties.h\n'}
+[37.313131] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/container.h\n'}
+[37.326905] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/cost_queue.h\n'}
+[37.340142] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/cost_terms.h\n'}
+[37.355661] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/introspection.h\n'}
+[37.373550] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/marker_tools.h\n'}
+[37.389038] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/merge.h\n'}
+[37.398377] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/moveit_compat.h\n'}
+[37.401468] (-) TimerEvent: {}
+[37.406821] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/properties.h\n'}
+[37.425577] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/solvers.h\n'}
+[37.447215] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/solvers/cartesian_path.h\n'}
+[37.462882] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/solvers/joint_interpolation.h\n'}
+[37.473591] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/solvers/multi_planner.h\n'}
+[37.486022] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/solvers/pipeline_planner.h\n'}
+[37.501571] (-) TimerEvent: {}
+[37.506248] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/solvers/planner_interface.h\n'}
+[37.524334] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stage.h\n'}
+[37.544778] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages.h\n'}
+[37.568780] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/compute_ik.h\n'}
+[37.584230] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/connect.h\n'}
+[37.593531] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/current_state.h\n'}
+[37.601663] (-) TimerEvent: {}
+[37.601893] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/fix_collision_objects.h\n'}
+[37.608443] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/fixed_cartesian_poses.h\n'}
+[37.614145] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/fixed_state.h\n'}
+[37.622885] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/generate_grasp_pose.h\n'}
+[37.632181] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/generate_place_pose.h\n'}
+[37.643031] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/generate_pose.h\n'}
+[37.655024] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/generate_random_pose.h\n'}
+[37.661083] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/modify_planning_scene.h\n'}
+[37.666612] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/move_relative.h\n'}
+[37.671855] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/move_to.h\n'}
+[37.679530] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/noop.h\n'}
+[37.699004] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/passthrough.h\n'}
+[37.701762] (-) TimerEvent: {}
+[37.719288] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/pick.h\n'}
+[37.735280] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/predicate_filter.h\n'}
+[37.754385] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/stages/simple_grasp.h\n'}
+[37.764413] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/storage.h\n'}
+[37.773326] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/task.h\n'}
+[37.785189] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/trajectory_execution_info.h\n'}
+[37.797872] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/type_traits.h\n'}
+[37.801866] (-) TimerEvent: {}
+[37.818484] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/include/moveit/task_constructor/utils.h\n'}
+[37.839535] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core//motion_planning_stages_plugin_description.xml\n'}
+[37.855742] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/library_path.sh\n'}
+[37.862346] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/library_path.dsv\n'}
+[37.869429] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/ament_index/resource_index/package_run_dependencies/moveit_task_constructor_core\n'}
+[37.881956] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/ament_index/resource_index/parent_prefix_path/moveit_task_constructor_core\n'}
+[37.889918] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/ament_prefix_path.sh\n'}
+[37.898849] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/ament_prefix_path.dsv\n'}
+[37.901946] (-) TimerEvent: {}
+[37.910098] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/path.sh\n'}
+[37.922524] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/environment/path.dsv\n'}
+[37.938667] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/local_setup.bash\n'}
+[37.960511] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/local_setup.sh\n'}
+[37.980930] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/local_setup.zsh\n'}
+[37.998772] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/local_setup.dsv\n'}
+[38.002091] (-) TimerEvent: {}
+[38.015920] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/package.dsv\n'}
+[38.035299] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/ament_index/resource_index/packages/moveit_task_constructor_core\n'}
+[38.102372] (-) TimerEvent: {}
+[38.108787] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/ament_index/resource_index/moveit_task_constructor_core__pluginlib__plugin/moveit_task_constructor_core\n'}
+[38.125703] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[38.137320] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[38.152926] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/moveit_task_constructor_coreConfig.cmake\n'}
+[38.173093] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/moveit_task_constructor_coreConfig-version.cmake\n'}
+[38.192645] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Symlinking: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/package.xml\n'}
+[38.202434] (-) TimerEvent: {}
+[38.204468] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Installing: /home/kyy/ws_moveit/install/moveit_task_constructor_core/lib/libmoveit_task_constructor_core_stages.so\n'}
+[38.206225] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Set runtime path of "/home/kyy/ws_moveit/install/moveit_task_constructor_core/lib/libmoveit_task_constructor_core_stages.so" to ""\n'}
+[38.206765] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Installing: /home/kyy/ws_moveit/install/moveit_task_constructor_core/lib/libmoveit_task_constructor_core_stage_plugins.so\n'}
+[38.207259] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Set runtime path of "/home/kyy/ws_moveit/install/moveit_task_constructor_core/lib/libmoveit_task_constructor_core_stage_plugins.so" to ""\n'}
+[38.207818] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Installing: /home/kyy/ws_moveit/install/moveit_task_constructor_core/lib/libmoveit_task_constructor_core.so\n'}
+[38.212350] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Set runtime path of "/home/kyy/ws_moveit/install/moveit_task_constructor_core/lib/libmoveit_task_constructor_core.so" to ""\n'}
+[38.271073] (moveit_task_constructor_core) StdoutLine: {'line': b"Listing '/home/kyy/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit'...\n"}
+[38.271253] (moveit_task_constructor_core) StdoutLine: {'line': b"Listing '/home/kyy/ws_moveit/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages/moveit/task_constructor'...\n"}
+[38.274444] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Up-to-date: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/pybind11Targets.cmake\n'}
+[38.275169] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Up-to-date: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/moveit_task_constructor_coreTargetsExport.cmake\n'}
+[38.275333] (moveit_task_constructor_core) StdoutLine: {'line': b'-- Up-to-date: /home/kyy/ws_moveit/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake/moveit_task_constructor_coreTargetsExport-release.cmake\n'}
+[38.276939] (moveit_task_constructor_core) CommandEnded: {'returncode': 0}
+[38.300416] (moveit_task_constructor_core) JobEnded: {'identifier': 'moveit_task_constructor_core', 'rc': 0}
+[38.300911] (-) EventReactorShutdown: {}

@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_ros_planning/kinematics_plugin_loader/include/moveit_ros_planning/kinematics_parameters.hpp

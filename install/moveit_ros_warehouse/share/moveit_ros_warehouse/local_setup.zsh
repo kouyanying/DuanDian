@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_ros_warehouse/ament_cmake_environment_hooks/local_setup.zsh

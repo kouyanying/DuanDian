@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/kortex_bringup/ament_cmake_core/kortex_bringupConfig-version.cmake

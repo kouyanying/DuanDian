@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_msgs/rosidl_generator_py/moveit_msgs/srv/_delete_robot_state_from_warehouse_s.c

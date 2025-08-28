@@ -1,0 +1,58 @@
+running develop
+Removing /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar-mediapipe.egg-link (link to .)
+running egg_info
+writing ../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/PKG-INFO
+writing dependency_links to ../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/dependency_links.txt
+writing entry points to ../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/entry_points.txt
+writing requirements to ../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/requires.txt
+writing top-level names to ../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/top_level.txt
+reading manifest file '../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/SOURCES.txt'
+writing manifest file '../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+creating /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/05_FaceEyeDetection.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/06_FaceLandmarks.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/03_Holistic.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/09_VirtualPaint.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/11_GestureRecognition.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/test_msg.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/04_FaceMesh.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/__init__.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/07_FaceDetection.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/01_HandDetector.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/02_PoseDetector.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/10_HandCtrl.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/untitled.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+copying /home/kyy/ws_moveit/build/yahboomcar_mediapipe/build/lib/yahboomcar_mediapipe/08_Objectron.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/05_FaceEyeDetection.py to 05_FaceEyeDetection.cpython-310.pyc
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/06_FaceLandmarks.py to 06_FaceLandmarks.cpython-310.pyc
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/03_Holistic.py to 03_Holistic.cpython-310.pyc
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/09_VirtualPaint.py to 09_VirtualPaint.cpython-310.pyc
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/11_GestureRecognition.py to 11_GestureRecognition.cpython-310.pyc
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/test_msg.py to test_msg.cpython-310.pyc
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/04_FaceMesh.py to 04_FaceMesh.cpython-310.pyc
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/07_FaceDetection.py to 07_FaceDetection.cpython-310.pyc
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/01_HandDetector.py to 01_HandDetector.cpython-310.pyc
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/02_PoseDetector.py to 02_PoseDetector.cpython-310.pyc
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/10_HandCtrl.py to 10_HandCtrl.cpython-310.pyc
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/untitled.py to untitled.cpython-310.pyc
+byte-compiling /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe/08_Objectron.py to 08_Objectron.cpython-310.pyc
+running install_data
+copying resource/yahboomcar_mediapipe -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/share/ament_index/resource_index/packages
+copying package.xml -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe
+copying rviz/mediapipe_points.rviz -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/rviz
+copying launch/mediapipe_points.launch.py -> /home/kyy/ws_moveit/install/yahboomcar_mediapipe/share/yahboomcar_mediapipe/launch
+running install_egg_info
+Copying ../../../../build/yahboomcar_mediapipe/yahboomcar_mediapipe.egg-info to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar_mediapipe-0.0.0-py3.10.egg-info
+running install_scripts
+Installing 01_HandDetector script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+Installing 02_PoseDetector script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+Installing 03_Holistic script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+Installing 04_FaceMesh script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+Installing 05_FaceEyeDetection script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+Installing test_msg script to /home/kyy/ws_moveit/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+writing list of installed files to '/home/kyy/ws_moveit/build/yahboomcar_mediapipe/install.log'

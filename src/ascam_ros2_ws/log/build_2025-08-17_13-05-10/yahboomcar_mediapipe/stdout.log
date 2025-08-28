@@ -1,0 +1,20 @@
+running develop
+running egg_info
+writing yahboomcar_mediapipe.egg-info/PKG-INFO
+writing dependency_links to yahboomcar_mediapipe.egg-info/dependency_links.txt
+writing entry points to yahboomcar_mediapipe.egg-info/entry_points.txt
+writing requirements to yahboomcar_mediapipe.egg-info/requires.txt
+writing top-level names to yahboomcar_mediapipe.egg-info/top_level.txt
+reading manifest file 'yahboomcar_mediapipe.egg-info/SOURCES.txt'
+writing manifest file 'yahboomcar_mediapipe.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar-mediapipe.egg-link (link to .)
+Installing 01_HandDetector script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+Installing 02_PoseDetector script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+Installing 03_Holistic script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+Installing 04_FaceMesh script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+Installing 05_FaceEyeDetection script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+Installing test_msg script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+
+Installed /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe
+running symlink_data

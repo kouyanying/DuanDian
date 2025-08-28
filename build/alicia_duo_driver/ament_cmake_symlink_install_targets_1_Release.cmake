@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/kyy/ws_moveit/build/alicia_duo_driver/rosidl_generator_py/alicia_duo_driver/alicia_duo_driver_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" "TARGETS" "alicia_duo_driver__rosidl_typesupport_introspection_c__pyext" "DESTINATION" "local/lib/python3.10/dist-packages/alicia_duo_driver")

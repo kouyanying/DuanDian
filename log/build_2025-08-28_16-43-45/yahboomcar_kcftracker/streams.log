@@ -1,0 +1,23 @@
+[0.309s] Invoking command in '/home/kyy/ws_moveit/build/yahboomcar_kcftracker': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/yahboomcar_kcftracker -- -j16 -l16
+[0.370s] [100%] Built target kcf_tracker
+[0.495s] Invoked command in '/home/kyy/ws_moveit/build/yahboomcar_kcftracker' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/yahboomcar_kcftracker -- -j16 -l16
+[0.496s] Invoking command in '/home/kyy/ws_moveit/build/yahboomcar_kcftracker': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/yahboomcar_kcftracker
+[0.511s] -- Install configuration: "Release"
+[0.511s] -- Execute custom install script
+[0.511s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/lib/yahboomcar_kcftracker/kcf_tracker
+[0.511s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/ament_index/resource_index/package_run_dependencies/yahboomcar_kcftracker
+[0.511s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/ament_index/resource_index/parent_prefix_path/yahboomcar_kcftracker
+[0.511s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/environment/ament_prefix_path.sh
+[0.511s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/environment/ament_prefix_path.dsv
+[0.511s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/environment/path.sh
+[0.511s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/environment/path.dsv
+[0.511s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/local_setup.bash
+[0.511s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/local_setup.sh
+[0.511s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/local_setup.zsh
+[0.511s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/local_setup.dsv
+[0.511s] -- Symlinking: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/package.dsv
+[0.512s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/ament_index/resource_index/packages/yahboomcar_kcftracker
+[0.512s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/cmake/yahboomcar_kcftrackerConfig.cmake
+[0.512s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/cmake/yahboomcar_kcftrackerConfig-version.cmake
+[0.513s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_kcftracker/share/yahboomcar_kcftracker/package.xml
+[0.961s] Invoked command in '/home/kyy/ws_moveit/build/yahboomcar_kcftracker' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/yahboomcar_kcftracker

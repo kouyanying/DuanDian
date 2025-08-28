@@ -1,0 +1,6 @@
+/home/kyy/ws_moveit/install/moveit_ros_move_group/lib/libmoveit_move_group_capabilities_base.so.2.14.0
+/home/kyy/ws_moveit/install/moveit_ros_move_group/lib/libmoveit_move_group_capabilities_base.so
+/home/kyy/ws_moveit/install/moveit_ros_move_group/lib/libmoveit_move_group_default_capabilities.so.2.14.0
+/home/kyy/ws_moveit/install/moveit_ros_move_group/lib/libmoveit_move_group_default_capabilities.so
+/home/kyy/ws_moveit/install/moveit_ros_move_group/share/moveit_ros_move_group/cmake/moveit_ros_move_groupTargetsExport.cmake
+/home/kyy/ws_moveit/install/moveit_ros_move_group/share/moveit_ros_move_group/cmake/moveit_ros_move_groupTargetsExport-release.cmake

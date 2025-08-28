@@ -1,0 +1,6 @@
+Invoking command in '/home/kyy/ws_moveit/build/piper_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/kyy/ws_moveit/src/piper_ros/src/piper_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/install/piper_msgs
+Invoked command in '/home/kyy/ws_moveit/build/piper_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/kyy/ws_moveit/src/piper_ros/src/piper_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/install/piper_msgs
+Invoking command in '/home/kyy/ws_moveit/build/piper_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/kyy/ws_moveit/build/piper_msgs -- -j16 -l16
+Invoked command in '/home/kyy/ws_moveit/build/piper_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/kyy/ws_moveit/build/piper_msgs -- -j16 -l16
+Invoking command in '/home/kyy/ws_moveit/build/piper_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/kyy/ws_moveit/build/piper_msgs
+Invoked command in '/home/kyy/ws_moveit/build/piper_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/kyy/ws_moveit/build/piper_msgs

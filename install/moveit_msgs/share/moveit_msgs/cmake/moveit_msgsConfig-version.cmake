@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_msgs/ament_cmake_core/moveit_msgsConfig-version.cmake

@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_msgs/ament_cmake_environment_hooks/pythonpath.sh

@@ -1,0 +1,3 @@
+/home/kyy/ws_moveit/install/moveit_planners_stomp/lib/libstomp_moveit_plugin.so
+/home/kyy/ws_moveit/install/moveit_planners_stomp/share/moveit_planners_stomp/cmake/moveit_planners_stompTargetsExport.cmake
+/home/kyy/ws_moveit/install/moveit_planners_stomp/share/moveit_planners_stomp/cmake/moveit_planners_stompTargetsExport-release.cmake

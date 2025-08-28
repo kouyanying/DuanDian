@@ -1,0 +1,79 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target"
+		],
+		"files" : 
+		[
+			"/home/kyy/ws_moveit/build/alicia_duo_driver/alicia_duo_driver__py/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 34,
+				"parent" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "alicia_duo_driver::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "alicia_duo_driver__py::@aeb2ceb68fe007c8235f",
+	"name" : "alicia_duo_driver__py",
+	"paths" : 
+	{
+		"build" : "alicia_duo_driver__py",
+		"source" : "/home/kyy/ws_moveit/build/alicia_duo_driver/alicia_duo_driver__py"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "/home/kyy/ws_moveit/build/alicia_duo_driver/alicia_duo_driver__py/CMakeFiles/alicia_duo_driver__py",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/kyy/ws_moveit/build/alicia_duo_driver/alicia_duo_driver__py/CMakeFiles/alicia_duo_driver__py.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/kyy/ws_moveit/build/alicia_duo_driver/rosidl_generator_py/alicia_duo_driver/_alicia_duo_driver_s.ep.rosidl_typesupport_fastrtps_c.c.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

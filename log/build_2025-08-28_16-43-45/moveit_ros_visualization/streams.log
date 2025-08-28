@@ -1,0 +1,28 @@
+[0.025s] Invoking command in '/home/kyy/ws_moveit/build/moveit_ros_visualization': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_planning_interface:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_ros_warehouse:/home/kyy/ws_moveit/install/moveit_ros_robot_interaction:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/moveit_simple_controller_manager:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_planning_interface:/home/kyy/ws_moveit/install/moveit_ros_move_group:/home/kyy/ws_moveit/install/moveit_ros_warehouse:/home/kyy/ws_moveit/install/moveit_ros_robot_interaction:/home/kyy/ws_moveit/install/moveit_kinematics:/home/kyy/ws_moveit/install/moveit_ros_planning:/home/kyy/ws_moveit/install/moveit_simple_controller_manager:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_fanuc_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_resources_fanuc_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_planning_interface/lib:/home/kyy/ws_moveit/install/moveit_ros_move_group/lib:/home/kyy/ws_moveit/install/moveit_ros_warehouse/lib:/home/kyy/ws_moveit/install/moveit_ros_robot_interaction/lib:/home/kyy/ws_moveit/install/moveit_kinematics/lib:/home/kyy/ws_moveit/install/moveit_ros_planning/lib:/home/kyy/ws_moveit/install/moveit_simple_controller_manager/lib:/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kyy/ws_moveit/build/moveit_ros_visualization -- -j16 -l16
+[0.072s] [  1%] [34m[1mAutomatic MOC for target moveit_rviz_plugin_render_tools[0m
+[0.091s] [  1%] Built target moveit_rviz_plugin_render_tools_autogen
+[0.130s] [ 18%] Built target moveit_rviz_plugin_render_tools
+[0.147s] [ 20%] [34m[1mAutomatic MOC for target moveit_robot_state_rviz_plugin_core[0m
+[0.148s] [ 22%] [34m[1mAutomatic MOC for target moveit_planning_scene_rviz_plugin_core[0m
+[0.166s] [ 22%] Built target moveit_planning_scene_rviz_plugin_core_autogen
+[0.167s] [ 22%] Built target moveit_robot_state_rviz_plugin_core_autogen
+[0.206s] [ 27%] Built target moveit_robot_state_rviz_plugin_core
+[0.213s] [ 34%] Built target moveit_planning_scene_rviz_plugin_core
+[0.225s] [ 36%] [34m[1mAutomatic MOC for target moveit_robot_state_rviz_plugin[0m
+[0.235s] [ 37%] [34m[1mAutomatic MOC for target moveit_trajectory_rviz_plugin_core[0m
+[0.236s] [ 39%] [34m[1mAutomatic MOC for target moveit_planning_scene_rviz_plugin[0m
+[0.243s] [ 39%] Built target moveit_robot_state_rviz_plugin_autogen
+[0.250s] [ 39%] Built target moveit_planning_scene_rviz_plugin_autogen
+[0.252s] [ 39%] Built target moveit_trajectory_rviz_plugin_core_autogen
+[0.272s] [ 44%] Built target moveit_robot_state_rviz_plugin
+[0.283s] [ 50%] Built target moveit_planning_scene_rviz_plugin
+[0.284s] [ 55%] Built target moveit_trajectory_rviz_plugin_core
+[0.299s] [ 56%] [34m[1mAutomatic MOC for target moveit_motion_planning_rviz_plugin_core[0m
+[0.300s] [ 58%] [34m[1mAutomatic MOC for target moveit_trajectory_rviz_plugin[0m
+[0.315s] [ 58%] Built target moveit_trajectory_rviz_plugin_autogen
+[0.316s] [ 58%] Built target moveit_motion_planning_rviz_plugin_core_autogen
+[0.343s] [ 63%] Built target moveit_trajectory_rviz_plugin
+[0.373s] [ 93%] Built target moveit_motion_planning_rviz_plugin_core
+[0.388s] [ 94%] [34m[1mAutomatic MOC for target moveit_motion_planning_rviz_plugin[0m
+[0.405s] [ 94%] Built target moveit_motion_planning_rviz_plugin_autogen
+[0.434s] [100%] Built target moveit_motion_planning_rviz_plugin

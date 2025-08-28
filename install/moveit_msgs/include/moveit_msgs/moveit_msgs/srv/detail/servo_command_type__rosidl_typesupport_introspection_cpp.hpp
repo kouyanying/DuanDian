@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_msgs/rosidl_typesupport_introspection_cpp/moveit_msgs/srv/detail/servo_command_type__rosidl_typesupport_introspection_cpp.hpp

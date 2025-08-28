@@ -1,0 +1,3 @@
+/home/kyy/ws_moveit/install/moveit_visual_tools/lib/libmoveit_visual_tools.so
+/home/kyy/ws_moveit/install/moveit_visual_tools/share/moveit_visual_tools/cmake/export_moveit_visual_toolsExport.cmake
+/home/kyy/ws_moveit/install/moveit_visual_tools/share/moveit_visual_tools/cmake/export_moveit_visual_toolsExport-release.cmake

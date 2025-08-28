@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/alicia_duo_driver/ament_cmake_python/alicia_duo_driver/alicia_duo_driver.egg-info/SOURCES.txt

@@ -1,0 +1,24 @@
+[0.796s] Invoking command in '/home/kyy/ws_moveit/src/piper_ros/src/piper': PYTHONPATH=/home/kyy/ws_moveit/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/piper build --build-base /home/kyy/ws_moveit/build/piper/build install --record /home/kyy/ws_moveit/build/piper/install.log --single-version-externally-managed install_data
+[1.121s] running egg_info
+[1.122s] writing ../../../../build/piper/piper.egg-info/PKG-INFO
+[1.122s] writing dependency_links to ../../../../build/piper/piper.egg-info/dependency_links.txt
+[1.122s] writing entry points to ../../../../build/piper/piper.egg-info/entry_points.txt
+[1.130s] writing requirements to ../../../../build/piper/piper.egg-info/requires.txt
+[1.132s] writing top-level names to ../../../../build/piper/piper.egg-info/top_level.txt
+[1.136s] reading manifest file '../../../../build/piper/piper.egg-info/SOURCES.txt'
+[1.138s] adding license file 'LICENSE'
+[1.139s] writing manifest file '../../../../build/piper/piper.egg-info/SOURCES.txt'
+[1.139s] running build
+[1.139s] running build_py
+[1.139s] running install
+[1.139s] running install_lib
+[1.139s] running install_data
+[1.139s] running install_egg_info
+[1.140s] removing '/home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages/piper-0.0.0-py3.10.egg-info' (and everything under it)
+[1.140s] Copying ../../../../build/piper/piper.egg-info to /home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages/piper-0.0.0-py3.10.egg-info
+[1.140s] running install_scripts
+[1.172s] Installing piper_ms_ctrl script to /home/kyy/ws_moveit/install/piper/lib/piper
+[1.172s] Installing piper_read_master script to /home/kyy/ws_moveit/install/piper/lib/piper
+[1.172s] Installing piper_single_ctrl script to /home/kyy/ws_moveit/install/piper/lib/piper
+[1.172s] writing list of installed files to '/home/kyy/ws_moveit/build/piper/install.log'
+[1.342s] Invoked command in '/home/kyy/ws_moveit/src/piper_ros/src/piper' returned '0': PYTHONPATH=/home/kyy/ws_moveit/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/piper/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/piper build --build-base /home/kyy/ws_moveit/build/piper/build install --record /home/kyy/ws_moveit/build/piper/install.log --single-version-externally-managed install_data

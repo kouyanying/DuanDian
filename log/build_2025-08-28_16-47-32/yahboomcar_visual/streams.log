@@ -1,0 +1,24 @@
+[1.089s] Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_visual': PYTHONPATH=/home/kyy/ws_moveit/build/yahboomcar_visual/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/yahboomcar_visual/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/yahboomcar_visual build --build-base /home/kyy/ws_moveit/build/yahboomcar_visual/build install --record /home/kyy/ws_moveit/build/yahboomcar_visual/install.log --single-version-externally-managed install_data
+[1.349s] running egg_info
+[1.349s] writing ../../../../build/yahboomcar_visual/yahboomcar_visual.egg-info/PKG-INFO
+[1.349s] writing dependency_links to ../../../../build/yahboomcar_visual/yahboomcar_visual.egg-info/dependency_links.txt
+[1.349s] writing entry points to ../../../../build/yahboomcar_visual/yahboomcar_visual.egg-info/entry_points.txt
+[1.349s] writing requirements to ../../../../build/yahboomcar_visual/yahboomcar_visual.egg-info/requires.txt
+[1.349s] writing top-level names to ../../../../build/yahboomcar_visual/yahboomcar_visual.egg-info/top_level.txt
+[1.351s] reading manifest file '../../../../build/yahboomcar_visual/yahboomcar_visual.egg-info/SOURCES.txt'
+[1.351s] writing manifest file '../../../../build/yahboomcar_visual/yahboomcar_visual.egg-info/SOURCES.txt'
+[1.351s] running build
+[1.351s] running build_py
+[1.352s] running install
+[1.352s] running install_lib
+[1.353s] running install_data
+[1.353s] running install_egg_info
+[1.354s] removing '/home/kyy/ws_moveit/install/yahboomcar_visual/lib/python3.10/site-packages/yahboomcar_visual-0.0.0-py3.10.egg-info' (and everything under it)
+[1.354s] Copying ../../../../build/yahboomcar_visual/yahboomcar_visual.egg-info to /home/kyy/ws_moveit/install/yahboomcar_visual/lib/python3.10/site-packages/yahboomcar_visual-0.0.0-py3.10.egg-info
+[1.355s] running install_scripts
+[1.370s] Installing QRcode_Parsing script to /home/kyy/ws_moveit/install/yahboomcar_visual/lib/yahboomcar_visual
+[1.370s] Installing ascam_depth_image script to /home/kyy/ws_moveit/install/yahboomcar_visual/lib/yahboomcar_visual
+[1.370s] Installing ascam_rgb_image script to /home/kyy/ws_moveit/install/yahboomcar_visual/lib/yahboomcar_visual
+[1.370s] Installing simple_AR script to /home/kyy/ws_moveit/install/yahboomcar_visual/lib/yahboomcar_visual
+[1.370s] writing list of installed files to '/home/kyy/ws_moveit/build/yahboomcar_visual/install.log'
+[1.398s] Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/src/yahboomcar_visual' returned '0': PYTHONPATH=/home/kyy/ws_moveit/build/yahboomcar_visual/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/install/yahboomcar_visual/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/yahboomcar_visual build --build-base /home/kyy/ws_moveit/build/yahboomcar_visual/build install --record /home/kyy/ws_moveit/build/yahboomcar_visual/install.log --single-version-externally-managed install_data

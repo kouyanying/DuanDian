@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_msgs/rosidl_typesupport_introspection_c/moveit_msgs/msg/detail/collision_object__rosidl_typesupport_introspection_c.h

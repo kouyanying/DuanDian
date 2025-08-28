@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-6588aac451e168f9c9c0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "alicia_duo_driver__py",
+					"jsonFile" : "directory-alicia_duo_driver__py-Release-0d05b010176f5fabd541.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/kyy/ws_moveit/build/alicia_duo_driver/alicia_duo_driver__py",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "alicia_duo_driver",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver-Release-bfe9d03685b79d9e14ad.json",
+					"name" : "alicia_duo_driver",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver__cpp-Release-18524e0fa6dff397a654.json",
+					"name" : "alicia_duo_driver__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "alicia_duo_driver__py::@aeb2ceb68fe007c8235f",
+					"jsonFile" : "target-alicia_duo_driver__py-Release-f430cf8d41a8ac88f83e.json",
+					"name" : "alicia_duo_driver__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver__rosidl_generator_c-Release-a271289ebcf1cb3058fb.json",
+					"name" : "alicia_duo_driver__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver__rosidl_generator_py-Release-86ebcf9b4bced4fc72cf.json",
+					"name" : "alicia_duo_driver__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver__rosidl_typesupport_c-Release-0d70fbd237a8a17944f7.json",
+					"name" : "alicia_duo_driver__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver__rosidl_typesupport_c__pyext-Release-91f8f6f724871a96b5ad.json",
+					"name" : "alicia_duo_driver__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver__rosidl_typesupport_cpp-Release-fad785cd84c848041248.json",
+					"name" : "alicia_duo_driver__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver__rosidl_typesupport_fastrtps_c-Release-b7629c31ea551aeb7886.json",
+					"name" : "alicia_duo_driver__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver__rosidl_typesupport_fastrtps_c__pyext-Release-6393086e56692969992c.json",
+					"name" : "alicia_duo_driver__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver__rosidl_typesupport_fastrtps_cpp-Release-8ee6551a877b632aa44a.json",
+					"name" : "alicia_duo_driver__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver__rosidl_typesupport_introspection_c-Release-00e26daeb6ae9ede8f3a.json",
+					"name" : "alicia_duo_driver__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver__rosidl_typesupport_introspection_c__pyext-Release-43cafd5f54f547defcf1.json",
+					"name" : "alicia_duo_driver__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver__rosidl_typesupport_introspection_cpp-Release-c52fed9ad01534e97942.json",
+					"name" : "alicia_duo_driver__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver_node-Release-1b79622c157fc1ab7fcb.json",
+					"name" : "alicia_duo_driver_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "alicia_duo_driver_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alicia_duo_driver_uninstall-Release-d28ba06b11107486463f.json",
+					"name" : "alicia_duo_driver_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_alicia_duo_driver_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_alicia_duo_driver_egg-Release-195c14aca3ac688b27ff.json",
+					"name" : "ament_cmake_python_build_alicia_duo_driver_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_alicia_duo_driver::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_alicia_duo_driver-Release-26e6125c012fcee24760.json",
+					"name" : "ament_cmake_python_symlink_alicia_duo_driver",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-fed35107ca51ee278a4e.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/kyy/ws_moveit/build/alicia_duo_driver",
+		"source" : "/home/kyy/ws_moveit/src/Alicia_duo_ros2/alicia_duo_driver"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

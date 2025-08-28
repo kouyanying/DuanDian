@@ -1,0 +1,243 @@
+[0.019s] Invoking command in '/home/kyy/ws_moveit/build/moveit_ros_planning': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/build/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/kyy/ws_moveit/src/moveit2/moveit_ros/planning -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/install/moveit_ros_planning
+[0.029s] -- Found moveit_common: 2.14.0 (/home/kyy/ws_moveit/install/moveit_common/share/moveit_common/cmake)
+[0.029s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.112s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.158s] -- Found ament_index_cpp: 1.4.0 (/opt/ros/humble/share/ament_index_cpp/cmake)
+[0.159s] -- Found generate_parameter_library: 0.5.0 (/opt/ros/humble/share/generate_parameter_library/cmake)
+[0.160s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.178s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.179s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.183s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.189s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.196s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.216s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.217s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.294s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.328s] -- Found rclcpp_lifecycle: 16.0.14 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[0.338s] -- Found message_filters: 4.3.8 (/opt/ros/humble/share/message_filters/cmake)
+[0.339s] -- Found moveit_core: 2.14.0 (/home/kyy/ws_moveit/install/moveit_core/share/moveit_core/cmake)
+[0.349s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[0.365s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[0.395s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[0.429s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.555s] -- Found moveit_ros_occupancy_map_monitor: 2.14.0 (/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/share/moveit_ros_occupancy_map_monitor/cmake)
+[0.565s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[0.596s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[0.598s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.606s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[0.606s] -- Found ament_cmake_gmock: 1.3.12 (/opt/ros/humble/share/ament_cmake_gmock/cmake)
+[0.607s] -- Found gmock sources under '/opt/ros/humble/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[0.609s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.618s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[0.619s] -- Found ament_cmake_gmock: 1.3.12 (/opt/ros/humble/share/ament_cmake_gmock/cmake)
+[0.619s] -- Found ros_testing: 0.4.0 (/opt/ros/humble/share/ros_testing/cmake)
+[0.619s] -- Found launch_testing_ament_cmake: 1.0.10 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)
+[0.620s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.639s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.639s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.639s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.640s] -- Found gmock sources under '/opt/ros/humble/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[0.640s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.654s] -- Found launch_testing_ament_cmake: 1.0.10 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)
+[0.654s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.671s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.671s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.671s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.684s] -- Configuring done
+[0.916s] -- Generating done
+[0.975s] -- Build files have been written to: /home/kyy/ws_moveit/build/moveit_ros_planning
+[0.990s] Invoked command in '/home/kyy/ws_moveit/build/moveit_ros_planning' returned '0': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/build/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/kyy/ws_moveit/src/moveit2/moveit_ros/planning -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyy/ws_moveit/install/moveit_ros_planning
+[0.991s] Invoking command in '/home/kyy/ws_moveit/build/moveit_ros_planning': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/build/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kyy/ws_moveit/build/moveit_ros_planning -- -j16 -l16
+[1.023s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[1.024s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[1.025s] [35m[1mConsolidate compiler generated dependencies of target gmock_main[0m
+[1.025s] [35m[1mConsolidate compiler generated dependencies of target srdf_publisher[0m
+[1.025s] [35m[1mConsolidate compiler generated dependencies of target moveit_pipeline_test_plugins[0m
+[1.025s] [35m[1mConsolidate compiler generated dependencies of target gmock[0m
+[1.025s] [35m[1mConsolidate compiler generated dependencies of target moveit_rdf_loader[0m
+[1.027s] [35m[1mConsolidate compiler generated dependencies of target moveit_collision_plugin_loader[0m
+[1.027s] [35m[1mConsolidate compiler generated dependencies of target srdf_publisher_node[0m
+[1.032s] [  2%] Built target kinematics_parameters
+[1.032s] [  4%] Built target planning_pipeline_parameters
+[1.033s] [  6%] Built target default_request_adapter_parameters
+[1.034s] [  8%] Built target gtest_main
+[1.034s] [ 11%] Built target default_response_adapter_parameters
+[1.035s] [ 13%] Built target gtest
+[1.039s] [ 15%] Built target gmock_main
+[1.040s] [ 19%] Built target gmock
+[1.041s] [ 21%] Built target srdf_publisher
+[1.045s] [35m[1mConsolidate compiler generated dependencies of target moveit_planning_pipeline[0m
+[1.046s] [ 23%] Built target srdf_publisher_node
+[1.047s] [ 28%] Built target moveit_pipeline_test_plugins
+[1.047s] [ 29%] Built target moveit_rdf_loader
+[1.049s] [35m[1mConsolidate compiler generated dependencies of target moveit_default_planning_response_adapter_plugins[0m
+[1.049s] [35m[1mConsolidate compiler generated dependencies of target moveit_default_planning_request_adapter_plugins[0m
+[1.050s] [ 31%] Built target moveit_collision_plugin_loader
+[1.057s] [35m[1mConsolidate compiler generated dependencies of target moveit_constraint_sampler_manager_loader[0m
+[1.057s] [35m[1mConsolidate compiler generated dependencies of target moveit_kinematics_plugin_loader[0m
+[1.064s] [ 33%] Built target moveit_planning_pipeline
+[1.072s] [ 35%] Built target moveit_kinematics_plugin_loader
+[1.072s] [ 38%] Built target moveit_constraint_sampler_manager_loader
+[1.072s] [35m[1mConsolidate compiler generated dependencies of target moveit_planning_pipeline_test[0m
+[1.077s] [35m[1mConsolidate compiler generated dependencies of target moveit_planning_pipeline_interfaces[0m
+[1.079s] [ 49%] Built target moveit_default_planning_request_adapter_plugins
+[1.079s] [ 50%] Built target moveit_default_planning_response_adapter_plugins
+[1.080s] [35m[1mConsolidate compiler generated dependencies of target moveit_robot_model_loader[0m
+[1.087s] [ 52%] Built target moveit_planning_pipeline_test
+[1.088s] [35m[1mConsolidate compiler generated dependencies of target test_check_start_state_bounds[0m
+[1.093s] [ 55%] Built target moveit_robot_model_loader
+[1.099s] [ 60%] Built target moveit_planning_pipeline_interfaces
+[1.100s] [35m[1mConsolidate compiler generated dependencies of target moveit_print_planning_model_info[0m
+[1.102s] [ 62%] Built target test_check_start_state_bounds
+[1.108s] [35m[1mConsolidate compiler generated dependencies of target moveit_planning_scene_monitor[0m
+[1.113s] [ 65%] Built target moveit_print_planning_model_info
+[1.138s] [ 71%] Built target moveit_planning_scene_monitor
+[1.148s] [35m[1mConsolidate compiler generated dependencies of target demo_scene[0m
+[1.149s] [35m[1mConsolidate compiler generated dependencies of target trajectory_monitor_tests[0m
+[1.149s] [35m[1mConsolidate compiler generated dependencies of target moveit_visualize_robot_collision_volume[0m
+[1.149s] [35m[1mConsolidate compiler generated dependencies of target moveit_print_planning_scene_info[0m
+[1.149s] [35m[1mConsolidate compiler generated dependencies of target planning_scene_monitor_test[0m
+[1.149s] [35m[1mConsolidate compiler generated dependencies of target moveit_display_random_state[0m
+[1.149s] [35m[1mConsolidate compiler generated dependencies of target current_state_monitor_tests[0m
+[1.149s] [35m[1mConsolidate compiler generated dependencies of target moveit_trajectory_execution_manager[0m
+[1.157s] [35m[1mConsolidate compiler generated dependencies of target moveit_publish_scene_from_text[0m
+[1.157s] [35m[1mConsolidate compiler generated dependencies of target moveit_evaluate_collision_checking_speed[0m
+[1.172s] [ 74%] Built target planning_scene_monitor_test
+[1.172s] [ 76%] Built target moveit_visualize_robot_collision_volume
+[1.173s] [ 78%] Built target moveit_trajectory_execution_manager
+[1.174s] [ 80%] Built target moveit_publish_scene_from_text
+[1.174s] [ 84%] Built target moveit_print_planning_scene_info
+[1.174s] [ 85%] Built target demo_scene
+[1.174s] [ 87%] Built target current_state_monitor_tests
+[1.174s] [ 89%] Built target trajectory_monitor_tests
+[1.179s] [ 94%] Built target moveit_display_random_state
+[1.179s] [ 94%] Built target moveit_evaluate_collision_checking_speed
+[1.182s] [35m[1mConsolidate compiler generated dependencies of target moveit_plan_execution[0m
+[1.184s] [35m[1mConsolidate compiler generated dependencies of target moveit_cpp[0m
+[1.202s] [ 96%] Built target moveit_plan_execution
+[1.207s] [100%] Built target moveit_cpp
+[1.216s] Invoked command in '/home/kyy/ws_moveit/build/moveit_ros_planning' returned '0': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/build/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kyy/ws_moveit/build/moveit_ros_planning -- -j16 -l16
+[1.217s] Invoking command in '/home/kyy/ws_moveit/build/moveit_ros_planning': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/build/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/kyy/ws_moveit/build/moveit_ros_planning
+[1.223s] -- Install configuration: "Release"
+[1.224s] -- Execute custom install script
+[1.224s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/collision_plugin_loader/collision_plugin_loader.h
+[1.224s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/collision_plugin_loader/collision_plugin_loader.hpp
+[1.224s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/constraint_sampler_manager_loader/constraint_sampler_manager_loader.h
+[1.224s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/constraint_sampler_manager_loader/constraint_sampler_manager_loader.hpp
+[1.224s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/kinematics_parameters.hpp
+[1.224s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/kinematics_plugin_loader/kinematics_plugin_loader.h
+[1.225s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/kinematics_plugin_loader/kinematics_plugin_loader.hpp
+[1.225s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/moveit_cpp/moveit_cpp.h
+[1.225s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/moveit_cpp/moveit_cpp.hpp
+[1.225s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/moveit_cpp/planning_component.h
+[1.225s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/moveit_cpp/planning_component.hpp
+[1.225s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/plan_execution/plan_execution.h
+[1.225s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/plan_execution/plan_execution.hpp
+[1.225s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/plan_execution/plan_representation.h
+[1.225s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/plan_execution/plan_representation.hpp
+[1.225s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/moveit_ros_planning/moveit_print_planning_model_info
+[1.225s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/moveit_ros_planning/moveit_print_planning_scene_info
+[1.225s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/moveit_ros_planning/moveit_display_random_state
+[1.225s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/moveit_ros_planning/moveit_visualize_robot_collision_volume
+[1.226s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/moveit_ros_planning/moveit_evaluate_collision_checking_speed
+[1.226s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/moveit_ros_planning/moveit_publish_scene_from_text
+[1.226s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_pipeline_interfaces/plan_responses_container.h
+[1.226s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_pipeline_interfaces/plan_responses_container.hpp
+[1.226s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_pipeline_interfaces/planning_pipeline_interfaces.h
+[1.226s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_pipeline_interfaces/planning_pipeline_interfaces.hpp
+[1.226s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_pipeline_interfaces/solution_selection_functions.h
+[1.226s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_pipeline_interfaces/solution_selection_functions.hpp
+[1.226s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_pipeline_interfaces/stopping_criterion_functions.h
+[1.226s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_pipeline_interfaces/stopping_criterion_functions.hpp
+[1.226s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit_planning_pipeline_interfaces_export.h
+[1.226s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/planning_pipeline_parameters.hpp
+[1.226s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_pipeline/planning_pipeline.h
+[1.227s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_pipeline/planning_pipeline.hpp
+[1.227s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit_planning_pipeline_export.h
+[1.227s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/default_request_adapter_parameters.hpp
+[1.227s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/default_response_adapter_parameters.hpp
+[1.227s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/moveit_ros_planning/demo_scene
+[1.227s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_scene_monitor/current_state_monitor.h
+[1.227s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_scene_monitor/current_state_monitor.hpp
+[1.227s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_scene_monitor/current_state_monitor_middleware_handle.h
+[1.227s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_scene_monitor/current_state_monitor_middleware_handle.hpp
+[1.227s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_scene_monitor/planning_scene_monitor.h
+[1.227s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_scene_monitor/planning_scene_monitor.hpp
+[1.227s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_scene_monitor/trajectory_monitor.h
+[1.227s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_scene_monitor/trajectory_monitor.hpp
+[1.228s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_scene_monitor/trajectory_monitor_middleware_handle.h
+[1.228s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/planning_scene_monitor/trajectory_monitor_middleware_handle.hpp
+[1.228s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit_planning_scene_monitor_export.h
+[1.228s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/rdf_loader/rdf_loader.h
+[1.228s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/rdf_loader/rdf_loader.hpp
+[1.228s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/rdf_loader/synchronized_string_parameter.h
+[1.228s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/rdf_loader/synchronized_string_parameter.hpp
+[1.228s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/rdf_loader/test/data/gonzo.srdf
+[1.228s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/rdf_loader/test/data/gonzo.urdf
+[1.228s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/rdf_loader/test/data/kermit.srdf
+[1.228s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/rdf_loader/test/data/kermit.urdf
+[1.228s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/rdf_loader/test/data/robin.srdf.xacro
+[1.228s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/rdf_loader/test/launch/test_rdf_integration.test.py
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/robot_model_loader/robot_model_loader.h
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/robot_model_loader/robot_model_loader.hpp
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/trajectory_execution_manager/trajectory_execution_manager.h
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit/trajectory_execution_manager/trajectory_execution_manager.hpp
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/include/moveit_ros_planning/moveit_trajectory_execution_manager_export.h
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/environment/library_path.sh
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/environment/library_path.dsv
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/moveit_ros_planning/srdf_publisher
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning//default_request_adapters_plugin_description.xml
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning//default_response_adapters_plugin_description.xml
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning//planning_pipeline_test_plugins_description.xml
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/ament_index/resource_index/package_run_dependencies/moveit_ros_planning
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/ament_index/resource_index/parent_prefix_path/moveit_ros_planning
+[1.229s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/environment/ament_prefix_path.sh
+[1.230s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/environment/ament_prefix_path.dsv
+[1.230s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/environment/path.sh
+[1.230s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/environment/path.dsv
+[1.230s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/local_setup.bash
+[1.230s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/local_setup.sh
+[1.230s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/local_setup.zsh
+[1.230s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/local_setup.dsv
+[1.230s] -- Symlinking: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/package.dsv
+[1.237s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/ament_index/resource_index/packages/moveit_ros_planning
+[1.237s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/ament_index/resource_index/moveit_core__pluginlib__plugin/moveit_ros_planning
+[1.237s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/ament_index/resource_index/rclcpp_components/moveit_ros_planning
+[1.237s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/cmake/ConfigExtras.cmake
+[1.237s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/cmake/ament_cmake_export_targets-extras.cmake
+[1.237s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.237s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/cmake/moveit_ros_planningConfig.cmake
+[1.237s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/cmake/moveit_ros_planningConfig-version.cmake
+[1.238s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/package.xml
+[1.239s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_pipeline_test_plugins.so.2.14.0
+[1.239s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_pipeline_test_plugins.so
+[1.241s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_collision_plugin_loader.so.2.14.0
+[1.242s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_collision_plugin_loader.so
+[1.242s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_constraint_sampler_manager_loader.so.2.14.0
+[1.242s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_constraint_sampler_manager_loader.so
+[1.242s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_cpp.so.2.14.0
+[1.242s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_cpp.so
+[1.243s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_kinematics_plugin_loader.so.2.14.0
+[1.243s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_kinematics_plugin_loader.so
+[1.243s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_plan_execution.so.2.14.0
+[1.244s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_plan_execution.so
+[1.245s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_planning_pipeline.so.2.14.0
+[1.246s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_planning_pipeline.so
+[1.246s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_planning_pipeline_interfaces.so.2.14.0
+[1.246s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_planning_pipeline_interfaces.so
+[1.246s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_planning_scene_monitor.so.2.14.0
+[1.246s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_planning_scene_monitor.so
+[1.246s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_rdf_loader.so.2.14.0
+[1.247s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_rdf_loader.so
+[1.247s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_robot_model_loader.so.2.14.0
+[1.247s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_robot_model_loader.so
+[1.248s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_trajectory_execution_manager.so.2.14.0
+[1.248s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_trajectory_execution_manager.so
+[1.248s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libsrdf_publisher_node.so
+[1.250s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_default_planning_response_adapter_plugins.so.2.14.0
+[1.250s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_default_planning_response_adapter_plugins.so
+[1.250s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_default_planning_request_adapter_plugins.so.2.14.0
+[1.250s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/lib/libmoveit_default_planning_request_adapter_plugins.so
+[1.251s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/cmake/moveit_ros_planningTargetsExport.cmake
+[1.251s] -- Up-to-date: /home/kyy/ws_moveit/install/moveit_ros_planning/share/moveit_ros_planning/cmake/moveit_ros_planningTargetsExport-release.cmake
+[1.254s] Invoked command in '/home/kyy/ws_moveit/build/moveit_ros_planning' returned '0': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor:/home/kyy/ws_moveit/install/moveit_core:/home/kyy/ws_moveit/install/moveit_resources_panda_moveit_config:/home/kyy/ws_moveit/install/moveit_resources_pr2_description:/home/kyy/ws_moveit/install/moveit_resources_panda_description:/home/kyy/ws_moveit/install/moveit_msgs:/home/kyy/ws_moveit/install/moveit_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/kyy/ws_moveit/install/moveit_ros_occupancy_map_monitor/lib:/home/kyy/ws_moveit/install/moveit_core/lib:/home/kyy/ws_moveit/install/moveit_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/kyy/ws_moveit/install/moveit_core/bin:${PATH} PYTHONPATH=/home/kyy/ws_moveit/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/kyy/ws_moveit/build/moveit_configs_utils:/home/kyy/ws_moveit/install/moveit_configs_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/kyy/ws_moveit/build/moveit_ros_planning

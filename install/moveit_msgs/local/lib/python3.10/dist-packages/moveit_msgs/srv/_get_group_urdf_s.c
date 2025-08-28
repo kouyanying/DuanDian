@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/moveit_msgs/rosidl_generator_py/moveit_msgs/srv/_get_group_urdf_s.c

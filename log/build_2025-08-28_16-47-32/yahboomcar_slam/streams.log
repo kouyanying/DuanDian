@@ -1,0 +1,38 @@
+[0.265s] Invoking command in '/home/kyy/ws_moveit/build/yahboomcar_slam': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/yahboomcar_slam -- -j16 -l16
+[0.654s] Invoked command in '/home/kyy/ws_moveit/build/yahboomcar_slam' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/yahboomcar_slam -- -j16 -l16
+[0.660s] Invoking command in '/home/kyy/ws_moveit/build/yahboomcar_slam': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/yahboomcar_slam
+[0.667s] -- Install configuration: "Release"
+[0.668s] -- Execute custom install script
+[0.669s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/launch/camera_octomap_launch.py
+[0.669s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/launch/display_octomap_launch.py
+[0.669s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/launch/display_pcl_launch.py
+[0.670s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/launch/octomap_server_launch.py
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/launch/orbslam_base_launch.py
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/launch/orbslam_pcl_map_launch.py
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/launch/orbslam_pcl_octomap_launch.py
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/launch/orbslam_pose_launch.py
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/launch/orbslam_ros_launch.py
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/params/ORBvoc.txt
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/params/mono.yaml
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/params/pointcloud_map.yaml
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/params/pointcloud_octomap.yaml
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/params/rgbd.yaml
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/params/usb_cam_param.yaml
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/rviz/cotomap.rviz
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/rviz/orbslam_pcl.rviz
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/ament_index/resource_index/package_run_dependencies/yahboomcar_slam
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/ament_index/resource_index/parent_prefix_path/yahboomcar_slam
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/environment/ament_prefix_path.sh
+[0.672s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/environment/ament_prefix_path.dsv
+[0.673s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/environment/path.sh
+[0.673s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/environment/path.dsv
+[0.673s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/local_setup.bash
+[0.673s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/local_setup.sh
+[0.673s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/local_setup.zsh
+[0.673s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/local_setup.dsv
+[0.673s] -- Symlinking: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/package.dsv
+[0.675s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/ament_index/resource_index/packages/yahboomcar_slam
+[0.676s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/cmake/yahboomcar_slamConfig.cmake
+[0.676s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/cmake/yahboomcar_slamConfig-version.cmake
+[0.676s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/yahboomcar_slam/share/yahboomcar_slam/package.xml
+[0.698s] Invoked command in '/home/kyy/ws_moveit/build/yahboomcar_slam' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/yahboomcar_slam

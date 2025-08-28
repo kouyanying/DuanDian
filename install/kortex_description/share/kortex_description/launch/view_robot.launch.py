@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/src/ros2_kortex/kortex_description/launch/view_robot.launch.py

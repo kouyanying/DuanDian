@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-2448526e77b6a2ada38e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "learnning_piper",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "learnning_piper_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-learnning_piper_uninstall-Release-ff2c5b222308008d6176.json",
+					"name" : "learnning_piper_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "move_multi_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-move_multi_target-Release-7c8489538a2611ab48e1.json",
+					"name" : "move_multi_target",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "move_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-move_target-Release-efbf37e4469ffe463fc7.json",
+					"name" : "move_target",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "moveit_cpp_tutorial::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-moveit_cpp_tutorial-Release-501682c9b9e8eb3ed77e.json",
+					"name" : "moveit_cpp_tutorial",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-e5c9cbb85a67b5b7b8f4.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/kyy/ws_moveit/build/learnning_piper",
+		"source" : "/home/kyy/ws_moveit/src/agilex_open_class/piper/learnning_piper"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

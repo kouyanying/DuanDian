@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/piper_msgs/ament_cmake_environment_hooks/local_setup.bash

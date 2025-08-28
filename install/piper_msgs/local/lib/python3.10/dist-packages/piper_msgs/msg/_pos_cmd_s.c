@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/piper_msgs/rosidl_generator_py/piper_msgs/msg/_pos_cmd_s.c

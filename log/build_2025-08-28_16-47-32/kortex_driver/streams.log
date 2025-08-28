@@ -1,0 +1,33 @@
+[0.091s] Invoking command in '/home/kyy/ws_moveit/build/kortex_driver': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/kortex_api:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/kortex_api:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/kortex_driver -- -j16 -l16
+[0.335s] [100%] Built target kortex_driver
+[0.370s] Invoked command in '/home/kyy/ws_moveit/build/kortex_driver' returned '0': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/kortex_api:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/kortex_api:/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/kortex_driver -- -j16 -l16
+[0.373s] Invoking command in '/home/kyy/ws_moveit/build/kortex_driver': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/kortex_api:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/kortex_api:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/kortex_driver
+[0.417s] -- Install configuration: "Release"
+[0.417s] -- Execute custom install script
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver//hardware_interface_plugin.xml
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/lib/libkortex_driver.so
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/include/kortex_driver/hardware_interface.hpp
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/include/kortex_driver/kortex_math_util.hpp
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/include/kortex_driver/visibility_control.h
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/environment/library_path.sh
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/environment/library_path.dsv
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/ament_index/resource_index/package_run_dependencies/kortex_driver
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/ament_index/resource_index/parent_prefix_path/kortex_driver
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/environment/ament_prefix_path.sh
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/environment/ament_prefix_path.dsv
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/environment/path.sh
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/environment/path.dsv
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/local_setup.bash
+[0.418s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/local_setup.sh
+[0.419s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/local_setup.zsh
+[0.419s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/local_setup.dsv
+[0.419s] -- Symlinking: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/package.dsv
+[0.419s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/ament_index/resource_index/packages/kortex_driver
+[0.419s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/kortex_driver
+[0.419s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.419s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/cmake/ament_cmake_export_libraries-extras.cmake
+[0.419s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.419s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/cmake/kortex_driverConfig.cmake
+[0.419s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/cmake/kortex_driverConfig-version.cmake
+[0.419s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/kortex_driver/share/kortex_driver/package.xml
+[0.524s] Invoked command in '/home/kyy/ws_moveit/build/kortex_driver' returned '0': AMENT_PREFIX_PATH=/home/kyy/ws_moveit/install/kortex_api:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kyy/ws_moveit/install/kortex_api:/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/kortex_driver

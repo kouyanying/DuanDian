@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/alicia_duo_driver/rosidl_generator_py/alicia_duo_driver/msg/_arm_joint_state.py

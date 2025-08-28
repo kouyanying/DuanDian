@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/yahboomcar_slam/ament_cmake_core/yahboomcar_slamConfig.cmake

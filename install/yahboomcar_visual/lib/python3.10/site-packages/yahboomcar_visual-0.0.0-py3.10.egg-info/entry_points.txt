@@ -1,0 +1,6 @@
+[console_scripts]
+QRcode_Parsing = yahboomcar_visual.QRcode_Parsing:main
+ascam_depth_image = yahboomcar_visual.ascam_depth_image:main
+ascam_rgb_image = yahboomcar_visual.ascam_rgb_image:main
+simple_AR = yahboomcar_visual.simple_AR:main
+

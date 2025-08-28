@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/src/moveit2/moveit_kinematics/ikfast_kinematics_plugin/templates/ikfast61_moveit_plugin_template.cpp

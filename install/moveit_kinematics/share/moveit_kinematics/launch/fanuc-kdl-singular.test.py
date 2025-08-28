@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/src/moveit2/moveit_kinematics/test/launch/fanuc-kdl-singular.test.py

@@ -1,0 +1,6 @@
+{
+  "package_name": "alicia_duo_driver",
+  "non_idl_tuples": [
+    "/home/kyy/ws_moveit/src/Alicia_duo_ros2/alicia_duo_driver:msg/ArmJointState.msg"
+  ]
+}

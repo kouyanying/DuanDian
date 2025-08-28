@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/src/ros2_kortex/kortex_bringup/launch/test_joint_trajectory_controller.launch.py

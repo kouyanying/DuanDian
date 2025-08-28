@@ -1,0 +1,48 @@
+[0.215s] Invoking command in '/home/kyy/ws_moveit/build/alicia_duo_descriptions': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/alicia_duo_descriptions -- -j16 -l16
+[0.485s] Invoked command in '/home/kyy/ws_moveit/build/alicia_duo_descriptions' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/alicia_duo_descriptions -- -j16 -l16
+[0.487s] Invoking command in '/home/kyy/ws_moveit/build/alicia_duo_descriptions': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/alicia_duo_descriptions
+[0.528s] -- Install configuration: "Release"
+[0.528s] -- Execute custom install script
+[0.528s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/config/alicia.rviz
+[0.528s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/launch/display.launch
+[0.528s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/launch/display.launch.py
+[0.528s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Grapper_finger_left.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Grapper_finger_right.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Grasp_base.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link01.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link02.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link03.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link04.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link05.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link06.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link061.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link1.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link2.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link3.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link4.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link5.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link6.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link7.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/Link8.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/meshes/base_link.STL
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/urdf/alicia_duo_with_gripper.urdf
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/urdf/alicia_duo_with_gripper_original.urdf
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/urdf/alicia_gripper.urdf
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/urdf/alicia_gripper_original.urdf
+[0.529s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/lib/alicia_duo_descriptions/display.launch.py
+[0.530s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/ament_index/resource_index/package_run_dependencies/alicia_duo_descriptions
+[0.530s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/ament_index/resource_index/parent_prefix_path/alicia_duo_descriptions
+[0.530s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/environment/ament_prefix_path.sh
+[0.534s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/environment/ament_prefix_path.dsv
+[0.535s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/environment/path.sh
+[0.535s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/environment/path.dsv
+[0.535s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/local_setup.bash
+[0.535s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/local_setup.sh
+[0.535s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/local_setup.zsh
+[0.536s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/local_setup.dsv
+[0.536s] -- Symlinking: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/package.dsv
+[0.536s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/ament_index/resource_index/packages/alicia_duo_descriptions
+[0.536s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/cmake/alicia_duo_descriptionsConfig.cmake
+[0.536s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/cmake/alicia_duo_descriptionsConfig-version.cmake
+[0.536s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_descriptions/share/alicia_duo_descriptions/package.xml
+[0.654s] Invoked command in '/home/kyy/ws_moveit/build/alicia_duo_descriptions' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/alicia_duo_descriptions

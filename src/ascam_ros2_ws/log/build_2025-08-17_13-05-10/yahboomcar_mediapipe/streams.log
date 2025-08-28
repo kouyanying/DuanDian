@@ -1,0 +1,24 @@
+[0.821s] Invoking command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe': PYTHONPATH=/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe/build --no-deps symlink_data
+[0.961s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[0.961s]   warnings.warn(
+[0.980s] running develop
+[1.073s] running egg_info
+[1.073s] writing yahboomcar_mediapipe.egg-info/PKG-INFO
+[1.073s] writing dependency_links to yahboomcar_mediapipe.egg-info/dependency_links.txt
+[1.073s] writing entry points to yahboomcar_mediapipe.egg-info/entry_points.txt
+[1.073s] writing requirements to yahboomcar_mediapipe.egg-info/requires.txt
+[1.074s] writing top-level names to yahboomcar_mediapipe.egg-info/top_level.txt
+[1.075s] reading manifest file 'yahboomcar_mediapipe.egg-info/SOURCES.txt'
+[1.076s] writing manifest file 'yahboomcar_mediapipe.egg-info/SOURCES.txt'
+[1.077s] running build_ext
+[1.077s] Creating /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/python3.10/site-packages/yahboomcar-mediapipe.egg-link (link to .)
+[1.077s] Installing 01_HandDetector script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.077s] Installing 02_PoseDetector script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.078s] Installing 03_Holistic script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.078s] Installing 04_FaceMesh script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.078s] Installing 05_FaceEyeDetection script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.078s] Installing test_msg script to /home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/yahboomcar_mediapipe
+[1.078s] 
+[1.078s] Installed /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe
+[1.078s] running symlink_data
+[1.112s] Invoked command in '/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe' returned '0': PYTHONPATH=/home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyy/ws_moveit/src/ascam_ros2_ws/install/yahboomcar_mediapipe/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyy/ws_moveit/src/ascam_ros2_ws/build/yahboomcar_mediapipe/build --no-deps symlink_data

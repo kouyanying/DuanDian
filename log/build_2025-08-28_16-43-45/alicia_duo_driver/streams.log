@@ -1,0 +1,128 @@
+[0.198s] Invoking command in '/home/kyy/ws_moveit/build/alicia_duo_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/alicia_duo_driver -- -j16 -l16
+[0.429s] [  8%] Built target alicia_duo_driver__rosidl_generator_c
+[0.429s] [ 11%] Built target alicia_duo_driver__cpp
+[0.429s] [ 14%] Built target ament_cmake_python_symlink_alicia_duo_driver
+[0.429s] [ 20%] Built target alicia_duo_driver_node
+[0.429s] [ 38%] Built target alicia_duo_driver__rosidl_typesupport_fastrtps_cpp
+[0.429s] [ 38%] Built target alicia_duo_driver__rosidl_typesupport_cpp
+[0.429s] [ 47%] Built target alicia_duo_driver__rosidl_typesupport_fastrtps_c
+[0.429s] [ 55%] Built target alicia_duo_driver__rosidl_typesupport_introspection_cpp
+[0.429s] [ 64%] Built target alicia_duo_driver__rosidl_typesupport_introspection_c
+[0.429s] [ 73%] Built target alicia_duo_driver__rosidl_typesupport_c
+[0.429s] [ 73%] Built target alicia_duo_driver
+[0.429s] [ 76%] Built target alicia_duo_driver__py
+[0.429s] [ 82%] Built target alicia_duo_driver__rosidl_generator_py
+[0.429s] [ 88%] Built target alicia_duo_driver__rosidl_typesupport_fastrtps_c__pyext
+[0.429s] [ 94%] Built target alicia_duo_driver__rosidl_typesupport_introspection_c__pyext
+[0.429s] [100%] Built target alicia_duo_driver__rosidl_typesupport_c__pyext
+[0.430s] running egg_info
+[0.430s] writing alicia_duo_driver.egg-info/PKG-INFO
+[0.430s] writing dependency_links to alicia_duo_driver.egg-info/dependency_links.txt
+[0.430s] writing top-level names to alicia_duo_driver.egg-info/top_level.txt
+[0.431s] reading manifest file 'alicia_duo_driver.egg-info/SOURCES.txt'
+[0.431s] writing manifest file 'alicia_duo_driver.egg-info/SOURCES.txt'
+[0.452s] [100%] Built target ament_cmake_python_build_alicia_duo_driver_egg
+[0.629s] Invoked command in '/home/kyy/ws_moveit/build/alicia_duo_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kyy/ws_moveit/build/alicia_duo_driver -- -j16 -l16
+[0.629s] Invoking command in '/home/kyy/ws_moveit/build/alicia_duo_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/alicia_duo_driver
+[0.648s] -- Install configuration: "Release"
+[0.648s] -- Execute custom install script
+[0.648s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/ament_index/resource_index/rosidl_interfaces/alicia_duo_driver
+[0.648s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/arm_joint_state.h
+[0.648s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/detail/arm_joint_state__functions.h
+[0.648s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/detail/arm_joint_state__struct.h
+[0.648s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/detail/arm_joint_state__type_support.h
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/rosidl_generator_c__visibility_control.h
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/environment/library_path.sh
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/environment/library_path.dsv
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/detail/arm_joint_state__rosidl_typesupport_fastrtps_c.h
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/arm_joint_state.hpp
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/detail/arm_joint_state__builder.hpp
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/detail/arm_joint_state__struct.hpp
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/detail/arm_joint_state__traits.hpp
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/detail/arm_joint_state__type_support.hpp
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/detail/arm_joint_state__rosidl_typesupport_fastrtps_cpp.hpp
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/detail/arm_joint_state__rosidl_typesupport_introspection_c.h
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/alicia_duo_driver/msg/detail/arm_joint_state__rosidl_typesupport_introspection_cpp.hpp
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/environment/pythonpath.sh
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/environment/pythonpath.dsv
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver-0.1.0-py3.10.egg-info/PKG-INFO
+[0.649s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver-0.1.0-py3.10.egg-info/SOURCES.txt
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver-0.1.0-py3.10.egg-info/dependency_links.txt
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver-0.1.0-py3.10.egg-info/top_level.txt
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/__init__.py
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/_alicia_duo_driver_s.ep.rosidl_typesupport_c.c
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/_alicia_duo_driver_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/_alicia_duo_driver_s.ep.rosidl_typesupport_introspection_c.c
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/alicia_duo_driver_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/alicia_duo_driver_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/alicia_duo_driver_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/libalicia_duo_driver__rosidl_generator_py.so
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/msg/__init__.py
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/msg/_arm_joint_state.py
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/msg/_arm_joint_state_s.c
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/alicia_duo_driver_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/alicia_duo_driver_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/alicia_duo_driver_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/msg/ArmJointState.idl
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/msg/ArmJointState.msg
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/lib/alicia_duo_driver/alicia_duo_driver_node
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/include/alicia_duo_driver/serial_server_node.hpp
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/lib/alicia_duo_driver/serial_dispatcher_node.py
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/lib/alicia_duo_driver/joint_state_publisher_node.py
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/lib/alicia_duo_driver/arm_control_node.py
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/lib/alicia_duo_driver/custom_arm_controller.py
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/launch/serial_driver_launch.py
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/ament_index/resource_index/package_run_dependencies/alicia_duo_driver
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/ament_index/resource_index/parent_prefix_path/alicia_duo_driver
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/environment/ament_prefix_path.sh
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/environment/ament_prefix_path.dsv
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/environment/path.sh
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/environment/path.dsv
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/local_setup.bash
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/local_setup.sh
+[0.650s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/local_setup.zsh
+[0.651s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/local_setup.dsv
+[0.651s] -- Symlinking: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/package.dsv
+[0.651s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/ament_index/resource_index/packages/alicia_duo_driver
+[0.651s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/rosidl_cmake-extras.cmake
+[0.651s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.651s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.651s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/ament_cmake_export_libraries-extras.cmake
+[0.651s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/ament_cmake_export_targets-extras.cmake
+[0.651s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.651s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.651s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/alicia_duo_driverConfig.cmake
+[0.651s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/alicia_duo_driverConfig-version.cmake
+[0.651s] -- Up-to-date symlink: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/package.xml
+[0.651s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/lib/libalicia_duo_driver__rosidl_generator_c.so
+[0.651s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/lib/libalicia_duo_driver__rosidl_typesupport_fastrtps_c.so
+[0.651s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/lib/libalicia_duo_driver__rosidl_typesupport_fastrtps_cpp.so
+[0.651s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/lib/libalicia_duo_driver__rosidl_typesupport_introspection_c.so
+[0.651s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/lib/libalicia_duo_driver__rosidl_typesupport_c.so
+[0.651s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/lib/libalicia_duo_driver__rosidl_typesupport_introspection_cpp.so
+[0.652s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/lib/libalicia_duo_driver__rosidl_typesupport_cpp.so
+[0.675s] Listing '/home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver'...
+[0.675s] Listing '/home/kyy/ws_moveit/install/alicia_duo_driver/local/lib/python3.10/dist-packages/alicia_duo_driver/msg'...
+[0.679s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/lib/libalicia_duo_driver__rosidl_generator_py.so
+[0.679s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/export_alicia_duo_driver__rosidl_generator_cExport.cmake
+[0.679s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/export_alicia_duo_driver__rosidl_generator_cExport-release.cmake
+[0.679s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/export_alicia_duo_driver__rosidl_typesupport_fastrtps_cExport.cmake
+[0.679s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/export_alicia_duo_driver__rosidl_typesupport_fastrtps_cExport-release.cmake
+[0.679s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/export_alicia_duo_driver__rosidl_generator_cppExport.cmake
+[0.679s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/export_alicia_duo_driver__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.679s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/export_alicia_duo_driver__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[0.679s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/alicia_duo_driver__rosidl_typesupport_introspection_cExport.cmake
+[0.679s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/alicia_duo_driver__rosidl_typesupport_introspection_cExport-release.cmake
+[0.679s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/alicia_duo_driver__rosidl_typesupport_cExport.cmake
+[0.680s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/alicia_duo_driver__rosidl_typesupport_cExport-release.cmake
+[0.680s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/alicia_duo_driver__rosidl_typesupport_introspection_cppExport.cmake
+[0.680s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/alicia_duo_driver__rosidl_typesupport_introspection_cppExport-release.cmake
+[0.680s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/alicia_duo_driver__rosidl_typesupport_cppExport.cmake
+[0.680s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/alicia_duo_driver__rosidl_typesupport_cppExport-release.cmake
+[0.680s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/export_alicia_duo_driver__rosidl_generator_pyExport.cmake
+[0.680s] -- Up-to-date: /home/kyy/ws_moveit/install/alicia_duo_driver/share/alicia_duo_driver/cmake/export_alicia_duo_driver__rosidl_generator_pyExport-release.cmake
+[0.768s] Invoked command in '/home/kyy/ws_moveit/build/alicia_duo_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kyy/ws_moveit/build/alicia_duo_driver

@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/src/moveit_msgs/msg/RobotTrajectory.msg

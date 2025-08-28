@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/alicia_duo_driver/ament_cmake_core/alicia_duo_driverConfig-version.cmake

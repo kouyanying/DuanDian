@@ -1,0 +1,1 @@
+/home/kyy/ws_moveit/build/alicia_duo_descriptions/ament_cmake_core/alicia_duo_descriptionsConfig-version.cmake

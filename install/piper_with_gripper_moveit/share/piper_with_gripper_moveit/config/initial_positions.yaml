@@ -1,0 +1,18 @@
+# Default initial positions for piper's ros2_control fake system
+
+# initial_positions:
+#   joint1: 0.1372
+#   joint2: 1.0764
+#   joint3: -1.1754
+#   joint4: -0.1316
+#   joint5: 1.1748
+#   joint6: 0.2420
+#   joint7: 0.0
+initial_positions:
+  joint1: 0.0
+  joint2: 0.0
+  joint3: 0.0
+  joint4: 0.0
+  joint5: 0.0
+  joint6: 0.0
+  joint7: 0.0
