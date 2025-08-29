@@ -1,19 +1,3 @@
-cmake_minimum_required(VERSION 3.22)
-project(motion_planning_python_api)
-
-find_package(ament_cmake REQUIRED)
-
-ament_package()
-
-
-install(PROGRAMS
-  scripts/motion_planning_python_api_tutorial.py
-  scripts/circle.py
-  scripts/di.py
-  scripts/motion_planning_python_api_planning_scene.py
-  DESTINATION lib/${PROJECT_NAME}
-)
-
-install(DIRECTORY config launch
-	DESTINATION share/${PROJECT_NAME}
-	)
+version https://git-lfs.github.com/spec/v1
+oid sha256:a52a93f0f0c34043cec815f23ca484b3728f4c9d439e47e2680e7d32e3f748b0
+size 392

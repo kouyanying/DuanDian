@@ -1,6 +1,3 @@
-[console_scripts]
-QRcode_Parsing = yahboomcar_visual.QRcode_Parsing:main
-ascam_depth_image = yahboomcar_visual.ascam_depth_image:main
-ascam_rgb_image = yahboomcar_visual.ascam_rgb_image:main
-simple_AR = yahboomcar_visual.simple_AR:main
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:627edec560ca228b190a590baf5784a60de6aac23025d6c663fe6082d651dd16
+size 237

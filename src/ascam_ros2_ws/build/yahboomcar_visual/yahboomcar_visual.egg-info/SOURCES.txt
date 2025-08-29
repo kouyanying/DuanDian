@@ -1,16 +1,3 @@
-package.xml
-setup.cfg
-setup.py
-resource/yahboomcar_visual
-yahboomcar_visual/QRcode_Parsing.py
-yahboomcar_visual/__init__.py
-yahboomcar_visual/ascam_depth_image.py
-yahboomcar_visual/ascam_rgb_image.py
-yahboomcar_visual/simple_AR.py
-yahboomcar_visual.egg-info/PKG-INFO
-yahboomcar_visual.egg-info/SOURCES.txt
-yahboomcar_visual.egg-info/dependency_links.txt
-yahboomcar_visual.egg-info/entry_points.txt
-yahboomcar_visual.egg-info/requires.txt
-yahboomcar_visual.egg-info/top_level.txt
-yahboomcar_visual.egg-info/zip-safe
+version https://git-lfs.github.com/spec/v1
+oid sha256:658135dfef054009f6f3ed468538d66bf7341d0ecc0644703b6e39baecd807b3
+size 514

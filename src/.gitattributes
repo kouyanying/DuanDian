@@ -1,0 +1,4 @@
+*.dat filter=lfs diff=lfs merge=lfs -text
+*.txt filter=lfs diff=lfs merge=lfs -text
+src/ascam_ros2_ws/src/yahboomcar_mediapipe/yahboomcar_mediapipe/file/shape_predictor_68_face_landmarks.dat filter=lfs diff=lfs merge=lfs -text
+src/ascam_ros2_ws/src/yahboomcar_slam/params/ORBvoc.txt filter=lfs diff=lfs merge=lfs -text

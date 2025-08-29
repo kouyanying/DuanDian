@@ -1,10 +1,3 @@
-/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera/CMakeFiles/uninstall.dir
-/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera/CMakeFiles/ascamera_uninstall.dir
-/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera/CMakeFiles/ascamera_node.dir
-/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera/CMakeFiles/test.dir
-/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera/CMakeFiles/edit_cache.dir
-/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera/CMakeFiles/rebuild_cache.dir
-/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera/CMakeFiles/list_install_components.dir
-/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera/CMakeFiles/install.dir
-/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera/CMakeFiles/install/local.dir
-/home/kyy/ws_moveit/src/ascam_ros2_ws/build/ascamera/CMakeFiles/install/strip.dir
+version https://git-lfs.github.com/spec/v1
+oid sha256:ae0597ab7bbeeb923d78f3e369de63437eb1ab65af422c3923d7323a0be3aed4
+size 813
